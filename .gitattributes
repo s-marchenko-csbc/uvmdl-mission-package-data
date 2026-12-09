@@ -1,0 +1,2 @@
+# Keep the bytes addressed by the SHA-256 manifest on every checkout.
+* -text

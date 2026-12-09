@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "article-independent-chain-requirement-v0.3",
+  "origin": "DECLARED_RECIPE_BEFORE_EXECUTION_NOT_FROM_GENERATED_CANONICAL_OR_NATIVE",
+  "recipeId": "seq8d1",
+  "requiredTaskIds": [
+    "behavior.task.1.action",
+    "behavior.task.2.action",
+    "behavior.task.3.action",
+    "behavior.task.4.action",
+    "behavior.task.5.action",
+    "behavior.task.6.action",
+    "behavior.task.7.action",
+    "behavior.task.8.action"
+  ],
+  "requiredActions": [
+    "action.inspect",
+    "action.inspect",
+    "action.inspect",
+    "action.inspect",
+    "action.inspect",
+    "action.inspect",
+    "action.inspect",
+    "action.inspect"
+  ],
+  "minimumMs": 2,
+  "maximumMs": 5,
+  "firstArrivalOffsetMs": 3,
+  "expectedStatus": "completed",
+  "expectedActionRequests": 8,
+  "expectedVisits": [
+    "behavior.task.1.action",
+    "behavior.task.2.action",
+    "behavior.task.3.action",
+    "behavior.task.4.action",
+    "behavior.task.5.action",
+    "behavior.task.6.action",
+    "behavior.task.7.action",
+    "behavior.task.8.action"
+  ],
+  "expectedFaultAtMs": null,
+  "expectedTerminalAtMs": 24,
+  "expectedSafe": true,
+  "enteredAtMs": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "exitsAtMs": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "arrivalsAtMs": [
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "humanIndicatorsMeasured": false
+}

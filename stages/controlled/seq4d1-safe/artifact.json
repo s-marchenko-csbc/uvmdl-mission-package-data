@@ -1,0 +1,1102 @@
+{
+  "artifactType": "ExecutableMissionArtifact",
+  "artifactVersion": "0.8",
+  "semanticVersion": "uvmdl-runtime-native-transition-contract-v0.1",
+  "missionId": "mission.scientific.seq4d1",
+  "canonicalSourceDigest": "74425A866CB721D4D3E9D9467CC580B2586D909A93D2F376C66AD529D8EA855C",
+  "executableIrDigest": "A814D058C4C7AD72C507728745E8A838FA709D77BB7F4A9935C8ADD62F7A94BA",
+  "loweringProfile": {
+    "id": "uvmdl-native-transition-temporal-contract-lowering",
+    "version": "0.1.0",
+    "sourceProfile": "executable-full-0.8.1-alpha"
+  },
+  "executionProfile": "UVMDL-NATIVE-TRANSITION-TEMPORAL-CONTRACT-V01",
+  "formalProfileEvidence": {
+    "profileId": "formal-production-profile-1.0",
+    "role": "semantic-consistency-boundary"
+  },
+  "ir": {
+    "irType": "ExecutableMissionIR",
+    "irVersion": "0.7",
+    "executionProfile": "uvmdl-execution-core-1.0",
+    "mission": {
+      "semanticId": "mission.scientific.seq4d1",
+      "runtimeId": "mission.0.mission.scientific.seq4d1",
+      "kind": "MissionState",
+      "sourceCanonicalId": "mission.scientific.seq4d1",
+      "sourceOrder": 0
+    },
+    "types": [
+      {
+        "semanticId": "type.bool",
+        "runtimeId": "t0",
+        "kind": "TypeDecl",
+        "sourceCanonicalId": "type.bool",
+        "sourceOrder": 0,
+        "typeKind": "BoolType"
+      },
+      {
+        "semanticId": "type.int32",
+        "runtimeId": "t1",
+        "kind": "TypeDecl",
+        "sourceCanonicalId": "type.int32",
+        "sourceOrder": 1,
+        "typeKind": "BoundedIntType",
+        "min": -2147483648,
+        "max": 2147483647
+      },
+      {
+        "semanticId": "type.actionOutcome",
+        "runtimeId": "t2",
+        "kind": "TypeDecl",
+        "sourceCanonicalId": "type.actionOutcome",
+        "sourceOrder": 2,
+        "typeKind": "EnumType",
+        "literals": [
+          "succeeded",
+          "failed",
+          "timeout",
+          "cancelled"
+        ]
+      },
+      {
+        "semanticId": "type.real",
+        "runtimeId": "t3",
+        "kind": "TypeDecl",
+        "sourceCanonicalId": "type.real",
+        "sourceOrder": 3,
+        "typeKind": "RealType"
+      },
+      {
+        "semanticId": "type.string",
+        "runtimeId": "t4",
+        "kind": "TypeDecl",
+        "sourceCanonicalId": "type.string",
+        "sourceOrder": 4,
+        "typeKind": "StringType"
+      }
+    ],
+    "values": [],
+    "variables": [],
+    "expressions": [],
+    "states": [
+      {
+        "semanticId": "mission.scientific.seq4d1",
+        "runtimeId": "state.0.mission.scientific.seq4d1",
+        "kind": "MissionState",
+        "sourceCanonicalId": "mission.scientific.seq4d1",
+        "sourceOrder": 0,
+        "stateKind": "MissionState",
+        "ownerId": null,
+        "initialChildId": "behavior.task.1.action",
+        "terminal": false
+      },
+      {
+        "semanticId": "task.1",
+        "runtimeId": "state.0.task.1",
+        "kind": "TaskState",
+        "sourceCanonicalId": "task.1",
+        "sourceOrder": 0,
+        "stateKind": "TaskState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": false
+      },
+      {
+        "semanticId": "task.2",
+        "runtimeId": "state.1.task.2",
+        "kind": "TaskState",
+        "sourceCanonicalId": "task.2",
+        "sourceOrder": 1,
+        "stateKind": "TaskState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": false
+      },
+      {
+        "semanticId": "task.3",
+        "runtimeId": "state.2.task.3",
+        "kind": "TaskState",
+        "sourceCanonicalId": "task.3",
+        "sourceOrder": 2,
+        "stateKind": "TaskState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": false
+      },
+      {
+        "semanticId": "task.4",
+        "runtimeId": "state.3.task.4",
+        "kind": "TaskState",
+        "sourceCanonicalId": "task.4",
+        "sourceOrder": 3,
+        "stateKind": "TaskState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": false
+      },
+      {
+        "semanticId": "behavior.task.1.action",
+        "runtimeId": "state.30000.behavior.task.1.action",
+        "kind": "TaskState",
+        "sourceCanonicalId": "behavior.task.1.action",
+        "sourceOrder": 30000,
+        "stateKind": "TaskState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": false
+      },
+      {
+        "semanticId": "behavior.task.2.action",
+        "runtimeId": "state.30003.behavior.task.2.action",
+        "kind": "TaskState",
+        "sourceCanonicalId": "behavior.task.2.action",
+        "sourceOrder": 30003,
+        "stateKind": "TaskState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": false
+      },
+      {
+        "semanticId": "behavior.task.3.action",
+        "runtimeId": "state.30006.behavior.task.3.action",
+        "kind": "TaskState",
+        "sourceCanonicalId": "behavior.task.3.action",
+        "sourceOrder": 30006,
+        "stateKind": "TaskState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": false
+      },
+      {
+        "semanticId": "behavior.task.4.action",
+        "runtimeId": "state.30009.behavior.task.4.action",
+        "kind": "TaskState",
+        "sourceCanonicalId": "behavior.task.4.action",
+        "sourceOrder": 30009,
+        "stateKind": "TaskState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": false
+      },
+      {
+        "semanticId": "final.phase.phase.0.complete",
+        "runtimeId": "state.100000.final.phase.phase.0.complete",
+        "kind": "FinalState",
+        "sourceCanonicalId": "final.phase.phase.0.complete",
+        "sourceOrder": 100000,
+        "stateKind": "FinalState",
+        "ownerId": "mission.scientific.seq4d1",
+        "initialChildId": null,
+        "terminal": true
+      }
+    ],
+    "triggers": [
+      {
+        "semanticId": "tr.1.trigger",
+        "runtimeId": "trig.1.tr.1.trigger",
+        "kind": "Trigger",
+        "sourceCanonicalId": "tr.1.trigger",
+        "sourceOrder": 1,
+        "triggerKind": "CompletionTrigger",
+        "outcome": "succeeded",
+        "matching": "occurrence-scoped"
+      },
+      {
+        "semanticId": "tr.2.trigger",
+        "runtimeId": "trig.2.tr.2.trigger",
+        "kind": "Trigger",
+        "sourceCanonicalId": "tr.2.trigger",
+        "sourceOrder": 2,
+        "triggerKind": "CompletionTrigger",
+        "outcome": "succeeded",
+        "matching": "occurrence-scoped"
+      },
+      {
+        "semanticId": "tr.3.trigger",
+        "runtimeId": "trig.3.tr.3.trigger",
+        "kind": "Trigger",
+        "sourceCanonicalId": "tr.3.trigger",
+        "sourceOrder": 3,
+        "triggerKind": "CompletionTrigger",
+        "outcome": "succeeded",
+        "matching": "occurrence-scoped"
+      },
+      {
+        "semanticId": "transition.phase.phase.0.complete.0.trigger",
+        "runtimeId": "trig.100000.transition.phase.phase.0.complete.0.trigger",
+        "kind": "Trigger",
+        "sourceCanonicalId": "transition.phase.phase.0.complete.0.trigger",
+        "sourceOrder": 100000,
+        "triggerKind": "CompletionTrigger",
+        "outcome": "succeeded",
+        "matching": "occurrence-scoped"
+      }
+    ],
+    "transitions": [
+      {
+        "semanticId": "tr.1",
+        "runtimeId": "trans.1.tr.1",
+        "kind": "Transition",
+        "sourceCanonicalId": "tr.1",
+        "sourceOrder": 1,
+        "sourceStateId": "behavior.task.1.action",
+        "targetStateId": "behavior.task.2.action",
+        "triggerId": "tr.1.trigger",
+        "guardExprId": null,
+        "priority": 0,
+        "effectSequence": []
+      },
+      {
+        "semanticId": "tr.2",
+        "runtimeId": "trans.2.tr.2",
+        "kind": "Transition",
+        "sourceCanonicalId": "tr.2",
+        "sourceOrder": 2,
+        "sourceStateId": "behavior.task.2.action",
+        "targetStateId": "behavior.task.3.action",
+        "triggerId": "tr.2.trigger",
+        "guardExprId": null,
+        "priority": 0,
+        "effectSequence": []
+      },
+      {
+        "semanticId": "tr.3",
+        "runtimeId": "trans.3.tr.3",
+        "kind": "Transition",
+        "sourceCanonicalId": "tr.3",
+        "sourceOrder": 3,
+        "sourceStateId": "behavior.task.3.action",
+        "targetStateId": "behavior.task.4.action",
+        "triggerId": "tr.3.trigger",
+        "guardExprId": null,
+        "priority": 0,
+        "effectSequence": []
+      },
+      {
+        "semanticId": "transition.phase.phase.0.complete.0",
+        "runtimeId": "trans.100000.transition.phase.phase.0.complete.0",
+        "kind": "Transition",
+        "sourceCanonicalId": "transition.phase.phase.0.complete.0",
+        "sourceOrder": 100000,
+        "sourceStateId": "behavior.task.4.action",
+        "targetStateId": "final.phase.phase.0.complete",
+        "triggerId": "transition.phase.phase.0.complete.0.trigger",
+        "guardExprId": null,
+        "priority": 9007199254740991,
+        "effectSequence": []
+      }
+    ],
+    "effects": [],
+    "actions": [
+      {
+        "semanticId": "action.inspect",
+        "runtimeId": "act.0.action.inspect",
+        "kind": "ActionDecl",
+        "sourceCanonicalId": "action.inspect",
+        "sourceOrder": 0,
+        "capabilityId": "action.inspect",
+        "parameters": [],
+        "terminalOutcomes": [
+          "succeeded",
+          "failed",
+          "timeout",
+          "cancelled"
+        ],
+        "timeoutPolicyId": null,
+        "retryPolicyId": null
+      },
+      {
+        "semanticId": "service.adapter.action.inspect",
+        "runtimeId": "act.0.service.adapter.action.inspect",
+        "kind": "ActionDecl",
+        "sourceCanonicalId": "service.adapter.action.inspect",
+        "sourceOrder": 0,
+        "capabilityId": "action.inspect",
+        "parameters": [],
+        "terminalOutcomes": [
+          "succeeded",
+          "failed",
+          "timeout",
+          "cancelled"
+        ],
+        "timeoutPolicyId": null,
+        "retryPolicyId": null
+      },
+      {
+        "semanticId": "action.alt",
+        "runtimeId": "act.1.action.alt",
+        "kind": "ActionDecl",
+        "sourceCanonicalId": "action.alt",
+        "sourceOrder": 1,
+        "capabilityId": "action.alt",
+        "parameters": [],
+        "terminalOutcomes": [
+          "succeeded",
+          "failed",
+          "timeout",
+          "cancelled"
+        ],
+        "timeoutPolicyId": null,
+        "retryPolicyId": null
+      },
+      {
+        "semanticId": "service.adapter.action.alt",
+        "runtimeId": "act.2.service.adapter.action.alt",
+        "kind": "ActionDecl",
+        "sourceCanonicalId": "service.adapter.action.alt",
+        "sourceOrder": 2,
+        "capabilityId": "action.alt",
+        "parameters": [],
+        "terminalOutcomes": [
+          "succeeded",
+          "failed",
+          "timeout",
+          "cancelled"
+        ],
+        "timeoutPolicyId": null,
+        "retryPolicyId": null
+      },
+      {
+        "semanticId": "graph.adapter.action.inspect",
+        "runtimeId": "act.1000.graph.adapter.action.inspect",
+        "kind": "ActionDecl",
+        "sourceCanonicalId": "graph.adapter.action.inspect",
+        "sourceOrder": 1000,
+        "capabilityId": "action.inspect",
+        "parameters": [],
+        "terminalOutcomes": [
+          "succeeded",
+          "failed",
+          "timeout",
+          "cancelled"
+        ],
+        "timeoutPolicyId": null,
+        "retryPolicyId": null
+      },
+      {
+        "semanticId": "graph.adapter.action.alt",
+        "runtimeId": "act.1002.graph.adapter.action.alt",
+        "kind": "ActionDecl",
+        "sourceCanonicalId": "graph.adapter.action.alt",
+        "sourceOrder": 1002,
+        "capabilityId": "action.alt",
+        "parameters": [],
+        "terminalOutcomes": [
+          "succeeded",
+          "failed",
+          "timeout",
+          "cancelled"
+        ],
+        "timeoutPolicyId": null,
+        "retryPolicyId": null
+      }
+    ],
+    "recovery": {
+      "retryPolicies": [],
+      "timeoutPolicies": [],
+      "fallbackPolicies": [],
+      "cancellationPolicies": [
+        {
+          "semanticId": "invocation.task.1.action.inspect.cancel",
+          "runtimeId": "cancel.30000.invocation.task.1.action.inspect.cancel",
+          "kind": "CancellationPolicy",
+          "sourceCanonicalId": "invocation.task.1.action.inspect.cancel",
+          "sourceOrder": 30000,
+          "ownerInvocationId": "invocation.task.1.action.inspect",
+          "ownerBranchId": null,
+          "targetScope": "ACTION_OCCURRENCE",
+          "initiators": [
+            "SCOPE_CANCEL",
+            "ASM_PREEMPTION",
+            "FAIL_FAST_SIBLING_CANCEL"
+          ],
+          "finalizationPolicy": "CANCELLED_EXACTLY_ONCE",
+          "lateResultPolicy": "REJECT_AFTER_FINALIZATION"
+        },
+        {
+          "semanticId": "invocation.task.2.action.inspect.cancel",
+          "runtimeId": "cancel.30003.invocation.task.2.action.inspect.cancel",
+          "kind": "CancellationPolicy",
+          "sourceCanonicalId": "invocation.task.2.action.inspect.cancel",
+          "sourceOrder": 30003,
+          "ownerInvocationId": "invocation.task.2.action.inspect",
+          "ownerBranchId": null,
+          "targetScope": "ACTION_OCCURRENCE",
+          "initiators": [
+            "SCOPE_CANCEL",
+            "ASM_PREEMPTION",
+            "FAIL_FAST_SIBLING_CANCEL"
+          ],
+          "finalizationPolicy": "CANCELLED_EXACTLY_ONCE",
+          "lateResultPolicy": "REJECT_AFTER_FINALIZATION"
+        },
+        {
+          "semanticId": "invocation.task.3.action.inspect.cancel",
+          "runtimeId": "cancel.30006.invocation.task.3.action.inspect.cancel",
+          "kind": "CancellationPolicy",
+          "sourceCanonicalId": "invocation.task.3.action.inspect.cancel",
+          "sourceOrder": 30006,
+          "ownerInvocationId": "invocation.task.3.action.inspect",
+          "ownerBranchId": null,
+          "targetScope": "ACTION_OCCURRENCE",
+          "initiators": [
+            "SCOPE_CANCEL",
+            "ASM_PREEMPTION",
+            "FAIL_FAST_SIBLING_CANCEL"
+          ],
+          "finalizationPolicy": "CANCELLED_EXACTLY_ONCE",
+          "lateResultPolicy": "REJECT_AFTER_FINALIZATION"
+        },
+        {
+          "semanticId": "invocation.task.4.action.inspect.cancel",
+          "runtimeId": "cancel.30009.invocation.task.4.action.inspect.cancel",
+          "kind": "CancellationPolicy",
+          "sourceCanonicalId": "invocation.task.4.action.inspect.cancel",
+          "sourceOrder": 30009,
+          "ownerInvocationId": "invocation.task.4.action.inspect",
+          "ownerBranchId": null,
+          "targetScope": "ACTION_OCCURRENCE",
+          "initiators": [
+            "SCOPE_CANCEL",
+            "ASM_PREEMPTION",
+            "FAIL_FAST_SIBLING_CANCEL"
+          ],
+          "finalizationPolicy": "CANCELLED_EXACTLY_ONCE",
+          "lateResultPolicy": "REJECT_AFTER_FINALIZATION"
+        }
+      ],
+      "recoveryTargets": [],
+      "ownerPolicy": "ACTION_OR_BRANCH_LOCAL",
+      "stateMachinePolicy": "NO_RECOVERY_RETRY_PENDING_TIMEOUT_FALLBACK_CANCELLED_RECOVERED_FAILED"
+    },
+    "safety": {
+      "precedence": "ASM_GLOBAL_TERMINAL_PREEMPTION",
+      "preemptivePolicies": [],
+      "preemptionPolicy": {
+        "policyKind": "ASM_GLOBAL_TERMINAL_PREEMPTION",
+        "activation": "TERMINAL_POLICY_CONDITION",
+        "preemptedScope": "MISSION",
+        "pendingActionCancellation": "CANCEL_PENDING_ACTION_OCCURRENCES",
+        "branchCancellation": "CANCEL_ACTIVE_BRANCHES",
+        "tentativeEffectSuppression": "SUPPRESS_ORDINARY_TENTATIVE_COMMITS",
+        "terminalBehavior": "MISSION_TERMINAL_PREEMPTED",
+        "idempotence": "IDEMPOTENT_AFTER_FIRST_PREEMPTION",
+        "postPreemptionCommit": "FORBIDDEN"
+      }
+    },
+    "resources": {
+      "entities": [],
+      "owners": [
+        {
+          "semanticId": "resourceOwner.Phase.phase.0",
+          "runtimeId": "rown.0.resourceOwner.Phase.phase.0",
+          "kind": "ResourceOwner",
+          "sourceCanonicalId": "resourceOwner.Phase.phase.0",
+          "sourceOrder": 0,
+          "ownerKind": "Phase",
+          "ownerId": "phase.0"
+        },
+        {
+          "semanticId": "resourceOwner.TaskOccurrence.behavior.task.1.action",
+          "runtimeId": "rown.30000.resourceOwner.TaskOccurrence.behavior.task.1.action",
+          "kind": "ResourceOwner",
+          "sourceCanonicalId": "resourceOwner.TaskOccurrence.behavior.task.1.action",
+          "sourceOrder": 30000,
+          "ownerKind": "TaskOccurrence",
+          "ownerId": "behavior.task.1.action"
+        },
+        {
+          "semanticId": "resourceOwner.TaskOccurrence.behavior.task.2.action",
+          "runtimeId": "rown.30003.resourceOwner.TaskOccurrence.behavior.task.2.action",
+          "kind": "ResourceOwner",
+          "sourceCanonicalId": "resourceOwner.TaskOccurrence.behavior.task.2.action",
+          "sourceOrder": 30003,
+          "ownerKind": "TaskOccurrence",
+          "ownerId": "behavior.task.2.action"
+        },
+        {
+          "semanticId": "resourceOwner.TaskOccurrence.behavior.task.3.action",
+          "runtimeId": "rown.30006.resourceOwner.TaskOccurrence.behavior.task.3.action",
+          "kind": "ResourceOwner",
+          "sourceCanonicalId": "resourceOwner.TaskOccurrence.behavior.task.3.action",
+          "sourceOrder": 30006,
+          "ownerKind": "TaskOccurrence",
+          "ownerId": "behavior.task.3.action"
+        },
+        {
+          "semanticId": "resourceOwner.TaskOccurrence.behavior.task.4.action",
+          "runtimeId": "rown.30009.resourceOwner.TaskOccurrence.behavior.task.4.action",
+          "kind": "ResourceOwner",
+          "sourceCanonicalId": "resourceOwner.TaskOccurrence.behavior.task.4.action",
+          "sourceOrder": 30009,
+          "ownerKind": "TaskOccurrence",
+          "ownerId": "behavior.task.4.action"
+        }
+      ],
+      "relations": [],
+      "access": "read-only-typed-resource-relation-lookup"
+    },
+    "parallel": {
+      "regions": [],
+      "branches": [],
+      "joinPolicy": "ALL_SUCCESS",
+      "conflictPolicy": "SNAPSHOT_RESOLVE_COMMIT_DETERMINISTIC",
+      "maxBranchesPerRegion": 3,
+      "nestedParallel": "OUT_OF_PROFILE",
+      "failFastPolicy": "FAIL_FAST_CANCEL_SIBLINGS",
+      "branchRecoveryPolicy": "BRANCH_LOCAL",
+      "joinParticipants": []
+    },
+    "ordering": {
+      "states": "source-order-then-semantic-id",
+      "transitions": "explicit-priority-then-source-order-then-semantic-id",
+      "effects": "explicit-sequence-order",
+      "events": "logical-time-sequence-semantic-id",
+      "timers": "logical-time-sequence-timer-id",
+      "parallelBranches": "region-source-order-branch-source-order-semantic-id"
+    },
+    "sourceMap": [
+      {
+        "irId": "mission.scientific.seq4d1",
+        "canonicalId": "mission.scientific.seq4d1",
+        "kind": "MissionState"
+      },
+      {
+        "irId": "task.1",
+        "canonicalId": "task.1",
+        "kind": "TaskState"
+      },
+      {
+        "irId": "task.2",
+        "canonicalId": "task.2",
+        "kind": "TaskState"
+      },
+      {
+        "irId": "task.3",
+        "canonicalId": "task.3",
+        "kind": "TaskState"
+      },
+      {
+        "irId": "task.4",
+        "canonicalId": "task.4",
+        "kind": "TaskState"
+      },
+      {
+        "irId": "behavior.task.1.action",
+        "canonicalId": "behavior.task.1.action",
+        "kind": "TaskState"
+      },
+      {
+        "irId": "behavior.task.2.action",
+        "canonicalId": "behavior.task.2.action",
+        "kind": "TaskState"
+      },
+      {
+        "irId": "behavior.task.3.action",
+        "canonicalId": "behavior.task.3.action",
+        "kind": "TaskState"
+      },
+      {
+        "irId": "behavior.task.4.action",
+        "canonicalId": "behavior.task.4.action",
+        "kind": "TaskState"
+      },
+      {
+        "irId": "final.phase.phase.0.complete",
+        "canonicalId": "final.phase.phase.0.complete",
+        "kind": "FinalState"
+      },
+      {
+        "irId": "tr.1.trigger",
+        "canonicalId": "tr.1.trigger",
+        "kind": "Trigger"
+      },
+      {
+        "irId": "tr.2.trigger",
+        "canonicalId": "tr.2.trigger",
+        "kind": "Trigger"
+      },
+      {
+        "irId": "tr.3.trigger",
+        "canonicalId": "tr.3.trigger",
+        "kind": "Trigger"
+      },
+      {
+        "irId": "transition.phase.phase.0.complete.0.trigger",
+        "canonicalId": "transition.phase.phase.0.complete.0.trigger",
+        "kind": "Trigger"
+      },
+      {
+        "irId": "tr.1",
+        "canonicalId": "tr.1",
+        "kind": "Transition"
+      },
+      {
+        "irId": "tr.2",
+        "canonicalId": "tr.2",
+        "kind": "Transition"
+      },
+      {
+        "irId": "tr.3",
+        "canonicalId": "tr.3",
+        "kind": "Transition"
+      },
+      {
+        "irId": "transition.phase.phase.0.complete.0",
+        "canonicalId": "transition.phase.phase.0.complete.0",
+        "kind": "Transition"
+      },
+      {
+        "irId": "action.inspect",
+        "canonicalId": "action.inspect",
+        "kind": "ActionDecl"
+      },
+      {
+        "irId": "service.adapter.action.inspect",
+        "canonicalId": "service.adapter.action.inspect",
+        "kind": "ActionDecl"
+      },
+      {
+        "irId": "action.alt",
+        "canonicalId": "action.alt",
+        "kind": "ActionDecl"
+      },
+      {
+        "irId": "service.adapter.action.alt",
+        "canonicalId": "service.adapter.action.alt",
+        "kind": "ActionDecl"
+      },
+      {
+        "irId": "graph.adapter.action.inspect",
+        "canonicalId": "graph.adapter.action.inspect",
+        "kind": "ActionDecl"
+      },
+      {
+        "irId": "graph.adapter.action.alt",
+        "canonicalId": "graph.adapter.action.alt",
+        "kind": "ActionDecl"
+      },
+      {
+        "irId": "resourceOwner.Phase.phase.0",
+        "canonicalId": "resourceOwner.Phase.phase.0",
+        "kind": "ResourceOwner"
+      },
+      {
+        "irId": "resourceOwner.TaskOccurrence.behavior.task.1.action",
+        "canonicalId": "resourceOwner.TaskOccurrence.behavior.task.1.action",
+        "kind": "ResourceOwner"
+      },
+      {
+        "irId": "resourceOwner.TaskOccurrence.behavior.task.2.action",
+        "canonicalId": "resourceOwner.TaskOccurrence.behavior.task.2.action",
+        "kind": "ResourceOwner"
+      },
+      {
+        "irId": "resourceOwner.TaskOccurrence.behavior.task.3.action",
+        "canonicalId": "resourceOwner.TaskOccurrence.behavior.task.3.action",
+        "kind": "ResourceOwner"
+      },
+      {
+        "irId": "resourceOwner.TaskOccurrence.behavior.task.4.action",
+        "canonicalId": "resourceOwner.TaskOccurrence.behavior.task.4.action",
+        "kind": "ResourceOwner"
+      },
+      {
+        "irId": "invocation.task.1.action.inspect",
+        "canonicalId": "invocation.task.1.action.inspect",
+        "kind": "ActionInvocation"
+      },
+      {
+        "irId": "invocation.task.2.action.inspect",
+        "canonicalId": "invocation.task.2.action.inspect",
+        "kind": "ActionInvocation"
+      },
+      {
+        "irId": "invocation.task.3.action.inspect",
+        "canonicalId": "invocation.task.3.action.inspect",
+        "kind": "ActionInvocation"
+      },
+      {
+        "irId": "invocation.task.4.action.inspect",
+        "canonicalId": "invocation.task.4.action.inspect",
+        "kind": "ActionInvocation"
+      },
+      {
+        "irId": "invocation.task.1.action.inspect.cancel",
+        "canonicalId": "invocation.task.1.action.inspect.cancel",
+        "kind": "CancellationPolicy"
+      },
+      {
+        "irId": "invocation.task.2.action.inspect.cancel",
+        "canonicalId": "invocation.task.2.action.inspect.cancel",
+        "kind": "CancellationPolicy"
+      },
+      {
+        "irId": "invocation.task.3.action.inspect.cancel",
+        "canonicalId": "invocation.task.3.action.inspect.cancel",
+        "kind": "CancellationPolicy"
+      },
+      {
+        "irId": "invocation.task.4.action.inspect.cancel",
+        "canonicalId": "invocation.task.4.action.inspect.cancel",
+        "kind": "CancellationPolicy"
+      }
+    ],
+    "events": [],
+    "actionInvocations": [
+      {
+        "semanticId": "invocation.task.1.action.inspect",
+        "runtimeId": "ainv.30000.invocation.task.1.action.inspect",
+        "kind": "ActionInvocation",
+        "sourceCanonicalId": "invocation.task.1.action.inspect",
+        "sourceOrder": 30000,
+        "taskOccurrenceId": "behavior.task.1.action",
+        "actionDeclId": "action.inspect",
+        "ownerStateId": "behavior.task.1.action",
+        "ownerBranchId": null,
+        "argumentBindings": [],
+        "occurrencePolicyId": "occurrence.action.declaration-owner-branch-logical-attempt",
+        "occurrenceIdentityComponents": "DECLARATION_OWNER_BRANCH_LOGICAL_ATTEMPT",
+        "retryPolicyId": null,
+        "timeoutPolicyId": null,
+        "fallbackPolicyId": null,
+        "cancellationPolicyId": "invocation.task.1.action.inspect.cancel"
+      },
+      {
+        "semanticId": "invocation.task.2.action.inspect",
+        "runtimeId": "ainv.30003.invocation.task.2.action.inspect",
+        "kind": "ActionInvocation",
+        "sourceCanonicalId": "invocation.task.2.action.inspect",
+        "sourceOrder": 30003,
+        "taskOccurrenceId": "behavior.task.2.action",
+        "actionDeclId": "action.inspect",
+        "ownerStateId": "behavior.task.2.action",
+        "ownerBranchId": null,
+        "argumentBindings": [],
+        "occurrencePolicyId": "occurrence.action.declaration-owner-branch-logical-attempt",
+        "occurrenceIdentityComponents": "DECLARATION_OWNER_BRANCH_LOGICAL_ATTEMPT",
+        "retryPolicyId": null,
+        "timeoutPolicyId": null,
+        "fallbackPolicyId": null,
+        "cancellationPolicyId": "invocation.task.2.action.inspect.cancel"
+      },
+      {
+        "semanticId": "invocation.task.3.action.inspect",
+        "runtimeId": "ainv.30006.invocation.task.3.action.inspect",
+        "kind": "ActionInvocation",
+        "sourceCanonicalId": "invocation.task.3.action.inspect",
+        "sourceOrder": 30006,
+        "taskOccurrenceId": "behavior.task.3.action",
+        "actionDeclId": "action.inspect",
+        "ownerStateId": "behavior.task.3.action",
+        "ownerBranchId": null,
+        "argumentBindings": [],
+        "occurrencePolicyId": "occurrence.action.declaration-owner-branch-logical-attempt",
+        "occurrenceIdentityComponents": "DECLARATION_OWNER_BRANCH_LOGICAL_ATTEMPT",
+        "retryPolicyId": null,
+        "timeoutPolicyId": null,
+        "fallbackPolicyId": null,
+        "cancellationPolicyId": "invocation.task.3.action.inspect.cancel"
+      },
+      {
+        "semanticId": "invocation.task.4.action.inspect",
+        "runtimeId": "ainv.30009.invocation.task.4.action.inspect",
+        "kind": "ActionInvocation",
+        "sourceCanonicalId": "invocation.task.4.action.inspect",
+        "sourceOrder": 30009,
+        "taskOccurrenceId": "behavior.task.4.action",
+        "actionDeclId": "action.inspect",
+        "ownerStateId": "behavior.task.4.action",
+        "ownerBranchId": null,
+        "argumentBindings": [],
+        "occurrencePolicyId": "occurrence.action.declaration-owner-branch-logical-attempt",
+        "occurrenceIdentityComponents": "DECLARATION_OWNER_BRANCH_LOGICAL_ATTEMPT",
+        "retryPolicyId": null,
+        "timeoutPolicyId": null,
+        "fallbackPolicyId": null,
+        "cancellationPolicyId": "invocation.task.4.action.inspect.cancel"
+      }
+    ],
+    "targetClasses": [],
+    "confirmationPolicies": [],
+    "outputBindings": [],
+    "occurrencePolicy": {
+      "policyId": "occurrence.action.declaration-owner-branch-logical-attempt",
+      "policyKind": "DECLARATION_OWNER_BRANCH_LOGICAL_ATTEMPT",
+      "components": [
+        "actionDeclId",
+        "ownerStateId",
+        "ownerBranchId",
+        "logicalRequestSequence",
+        "attempt"
+      ],
+      "initialAttemptIndex": 1,
+      "retryAttemptPolicy": "FRESH_OCCURRENCE_PER_ATTEMPT",
+      "finalizationPolicy": "EXACTLY_ONCE_TERMINAL_RESULT",
+      "duplicateTerminalPolicy": "REJECT_DUPLICATE_TERMINAL_RESULT",
+      "staleAttemptPolicy": "REJECT_STALE_ATTEMPT_RESULT",
+      "cancelledLateResultPolicy": "REJECT_AFTER_FINALIZATION"
+    },
+    "occurrenceKinds": [
+      "ActionResultOccurrence",
+      "EventOccurrence",
+      "InternalEventOccurrence",
+      "TimerOccurrence"
+    ],
+    "timerSpecs": [],
+    "temporalExecution": {
+      "profileId": "UVMDL-NATIVE-TRANSITION-TEMPORAL-CONTRACT-V01",
+      "version": "0.1.0",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "domain": "MISSION_LOGICAL_MONOTONIC",
+      "unit": "ms",
+      "resolution": 1,
+      "origin": "MISSION_START",
+      "pausePolicy": "FREEZE_MISSION_TIME",
+      "restartPolicy": "NEW_RUN_EPOCH_FROM_ZERO",
+      "parallelTimerProfile": "UVMDL-SOURCE-ACTIVATION-TIMERS-V01@0.1.0",
+      "taskBounds": [
+        {
+          "stateId": "behavior.task.1.action",
+          "minDurationMs": 0
+        },
+        {
+          "stateId": "behavior.task.2.action",
+          "minDurationMs": 0
+        },
+        {
+          "stateId": "behavior.task.3.action",
+          "minDurationMs": 0
+        },
+        {
+          "stateId": "behavior.task.4.action",
+          "minDurationMs": 0
+        }
+      ],
+      "retryBackoffs": [],
+      "timerDefinitions": [],
+      "timerBindings": [],
+      "transitionContractProfile": "UVMDL-SOURCE-ENTRY-WINDOW-FAULT-V01@0.1.0",
+      "transitionContracts": [
+        {
+          "transitionId": "tr.1",
+          "contractId": "tr.1.timeContract",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "stateId": "behavior.task.1.action"
+        },
+        {
+          "transitionId": "tr.2",
+          "contractId": "tr.2.timeContract",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "stateId": "behavior.task.2.action"
+        },
+        {
+          "transitionId": "tr.3",
+          "contractId": "tr.3.timeContract",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "stateId": "behavior.task.3.action"
+        }
+      ]
+    }
+  },
+  "sourceMap": [
+    {
+      "irId": "mission.scientific.seq4d1",
+      "canonicalId": "mission.scientific.seq4d1",
+      "kind": "MissionState"
+    },
+    {
+      "irId": "task.1",
+      "canonicalId": "task.1",
+      "kind": "TaskState"
+    },
+    {
+      "irId": "task.2",
+      "canonicalId": "task.2",
+      "kind": "TaskState"
+    },
+    {
+      "irId": "task.3",
+      "canonicalId": "task.3",
+      "kind": "TaskState"
+    },
+    {
+      "irId": "task.4",
+      "canonicalId": "task.4",
+      "kind": "TaskState"
+    },
+    {
+      "irId": "behavior.task.1.action",
+      "canonicalId": "behavior.task.1.action",
+      "kind": "TaskState"
+    },
+    {
+      "irId": "behavior.task.2.action",
+      "canonicalId": "behavior.task.2.action",
+      "kind": "TaskState"
+    },
+    {
+      "irId": "behavior.task.3.action",
+      "canonicalId": "behavior.task.3.action",
+      "kind": "TaskState"
+    },
+    {
+      "irId": "behavior.task.4.action",
+      "canonicalId": "behavior.task.4.action",
+      "kind": "TaskState"
+    },
+    {
+      "irId": "final.phase.phase.0.complete",
+      "canonicalId": "final.phase.phase.0.complete",
+      "kind": "FinalState"
+    },
+    {
+      "irId": "tr.1.trigger",
+      "canonicalId": "tr.1.trigger",
+      "kind": "Trigger"
+    },
+    {
+      "irId": "tr.2.trigger",
+      "canonicalId": "tr.2.trigger",
+      "kind": "Trigger"
+    },
+    {
+      "irId": "tr.3.trigger",
+      "canonicalId": "tr.3.trigger",
+      "kind": "Trigger"
+    },
+    {
+      "irId": "transition.phase.phase.0.complete.0.trigger",
+      "canonicalId": "transition.phase.phase.0.complete.0.trigger",
+      "kind": "Trigger"
+    },
+    {
+      "irId": "tr.1",
+      "canonicalId": "tr.1",
+      "kind": "Transition"
+    },
+    {
+      "irId": "tr.2",
+      "canonicalId": "tr.2",
+      "kind": "Transition"
+    },
+    {
+      "irId": "tr.3",
+      "canonicalId": "tr.3",
+      "kind": "Transition"
+    },
+    {
+      "irId": "transition.phase.phase.0.complete.0",
+      "canonicalId": "transition.phase.phase.0.complete.0",
+      "kind": "Transition"
+    },
+    {
+      "irId": "action.inspect",
+      "canonicalId": "action.inspect",
+      "kind": "ActionDecl"
+    },
+    {
+      "irId": "service.adapter.action.inspect",
+      "canonicalId": "service.adapter.action.inspect",
+      "kind": "ActionDecl"
+    },
+    {
+      "irId": "action.alt",
+      "canonicalId": "action.alt",
+      "kind": "ActionDecl"
+    },
+    {
+      "irId": "service.adapter.action.alt",
+      "canonicalId": "service.adapter.action.alt",
+      "kind": "ActionDecl"
+    },
+    {
+      "irId": "graph.adapter.action.inspect",
+      "canonicalId": "graph.adapter.action.inspect",
+      "kind": "ActionDecl"
+    },
+    {
+      "irId": "graph.adapter.action.alt",
+      "canonicalId": "graph.adapter.action.alt",
+      "kind": "ActionDecl"
+    },
+    {
+      "irId": "resourceOwner.Phase.phase.0",
+      "canonicalId": "resourceOwner.Phase.phase.0",
+      "kind": "ResourceOwner"
+    },
+    {
+      "irId": "resourceOwner.TaskOccurrence.behavior.task.1.action",
+      "canonicalId": "resourceOwner.TaskOccurrence.behavior.task.1.action",
+      "kind": "ResourceOwner"
+    },
+    {
+      "irId": "resourceOwner.TaskOccurrence.behavior.task.2.action",
+      "canonicalId": "resourceOwner.TaskOccurrence.behavior.task.2.action",
+      "kind": "ResourceOwner"
+    },
+    {
+      "irId": "resourceOwner.TaskOccurrence.behavior.task.3.action",
+      "canonicalId": "resourceOwner.TaskOccurrence.behavior.task.3.action",
+      "kind": "ResourceOwner"
+    },
+    {
+      "irId": "resourceOwner.TaskOccurrence.behavior.task.4.action",
+      "canonicalId": "resourceOwner.TaskOccurrence.behavior.task.4.action",
+      "kind": "ResourceOwner"
+    },
+    {
+      "irId": "invocation.task.1.action.inspect",
+      "canonicalId": "invocation.task.1.action.inspect",
+      "kind": "ActionInvocation"
+    },
+    {
+      "irId": "invocation.task.2.action.inspect",
+      "canonicalId": "invocation.task.2.action.inspect",
+      "kind": "ActionInvocation"
+    },
+    {
+      "irId": "invocation.task.3.action.inspect",
+      "canonicalId": "invocation.task.3.action.inspect",
+      "kind": "ActionInvocation"
+    },
+    {
+      "irId": "invocation.task.4.action.inspect",
+      "canonicalId": "invocation.task.4.action.inspect",
+      "kind": "ActionInvocation"
+    },
+    {
+      "irId": "invocation.task.1.action.inspect.cancel",
+      "canonicalId": "invocation.task.1.action.inspect.cancel",
+      "kind": "CancellationPolicy"
+    },
+    {
+      "irId": "invocation.task.2.action.inspect.cancel",
+      "canonicalId": "invocation.task.2.action.inspect.cancel",
+      "kind": "CancellationPolicy"
+    },
+    {
+      "irId": "invocation.task.3.action.inspect.cancel",
+      "canonicalId": "invocation.task.3.action.inspect.cancel",
+      "kind": "CancellationPolicy"
+    },
+    {
+      "irId": "invocation.task.4.action.inspect.cancel",
+      "canonicalId": "invocation.task.4.action.inspect.cancel",
+      "kind": "CancellationPolicy"
+    }
+  ],
+  "serialization": {
+    "format": "canonical-json-stable-v1",
+    "fieldOrder": "schema-defined-deterministic",
+    "platformSpecificFields": 0
+  }
+}

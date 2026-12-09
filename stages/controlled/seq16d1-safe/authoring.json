@@ -1,0 +1,4099 @@
+{
+  "document": {
+    "schema": "uvmdl.canonical.authoring.full",
+    "canonicalVersion": "0.8.1-alpha",
+    "profile": "authoring-full-0.8.1-alpha",
+    "sourceLanguage": "UV-MDL 0.8.1-alpha",
+    "executable": false,
+    "missionId": "mission.scientific.seq16d1"
+  },
+  "mission": {
+    "kind": "Mission",
+    "id": "mission.scientific.seq16d1",
+    "name": "seq16d1",
+    "sourceRole": "root",
+    "sourceOrder": 0,
+    "values": [
+      {
+        "name": "timeAuthorityProfileId",
+        "kind": "string",
+        "stringValue": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01"
+      }
+    ],
+    "profiles": [
+      {
+        "profileId": "profile.article.abstract-actions",
+        "versionConstraint": "=0.2.0",
+        "required": true
+      },
+      {
+        "profileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+        "versionConstraint": "=0.1.0",
+        "required": true
+      }
+    ]
+  },
+  "namespaces": [],
+  "imports": [],
+  "declarations": [],
+  "types": [
+    {
+      "kind": "PrimitiveType",
+      "id": "type.real",
+      "name": "Real",
+      "sourceRole": "types",
+      "sourceOrder": 0,
+      "values": [
+        {
+          "name": "primitiveKind",
+          "stringValue": "Real"
+        }
+      ],
+      "refs": [
+        {
+          "kind": "Mission",
+          "id": "mission.scientific.seq16d1",
+          "role": "owner",
+          "sourceOrder": 0
+        }
+      ]
+    },
+    {
+      "kind": "PrimitiveType",
+      "id": "type.int32",
+      "name": "Integer",
+      "sourceRole": "types",
+      "sourceOrder": 1,
+      "values": [
+        {
+          "name": "primitiveKind",
+          "stringValue": "Integer"
+        }
+      ],
+      "refs": [
+        {
+          "kind": "Mission",
+          "id": "mission.scientific.seq16d1",
+          "role": "owner",
+          "sourceOrder": 0
+        }
+      ]
+    }
+  ],
+  "expressions": [
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.1.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.1.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.1.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.2.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.2.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.2.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.3.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.3.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.3.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.4.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.4.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.4.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.5.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.5.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.5.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.6.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.6.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.6.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.7.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.7.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.7.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.8.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.8.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.8.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.9.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.9.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.9.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.10.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.10.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.10.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.11.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.11.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.11.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.12.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.12.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.12.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.13.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.13.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.13.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.14.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.14.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.14.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.15.timeContract.minimumDuration",
+      "literalKind": "Integer",
+      "value": 2,
+      "sourceRole": "timeContract.minimumDuration",
+      "sourceOrder": 0
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.15.timeContract.maximumDuration",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.maximumDuration",
+      "sourceOrder": 1
+    },
+    {
+      "kind": "LiteralExpression",
+      "id": "tr.15.timeContract.deadline",
+      "literalKind": "Integer",
+      "value": 5,
+      "sourceRole": "timeContract.deadline",
+      "sourceOrder": 2
+    }
+  ],
+  "missionVariables": [],
+  "missionNodes": {
+    "phases": [
+      {
+        "kind": "Phase",
+        "id": "phase.0",
+        "name": "Level 0",
+        "sourceRole": "phases",
+        "sourceOrder": 0,
+        "values": [
+          {
+            "name": "level",
+            "kind": "string",
+            "stringValue": "strategic"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.1",
+            "role": "initialNode",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.16",
+            "role": "terminalNodes",
+            "sourceOrder": 16
+          }
+        ],
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.seq16d1"
+        },
+        "children": [
+          {
+            "kind": "Task",
+            "id": "task.1"
+          },
+          {
+            "kind": "Task",
+            "id": "task.2"
+          },
+          {
+            "kind": "Task",
+            "id": "task.3"
+          },
+          {
+            "kind": "Task",
+            "id": "task.4"
+          },
+          {
+            "kind": "Task",
+            "id": "task.5"
+          },
+          {
+            "kind": "Task",
+            "id": "task.6"
+          },
+          {
+            "kind": "Task",
+            "id": "task.7"
+          },
+          {
+            "kind": "Task",
+            "id": "task.8"
+          },
+          {
+            "kind": "Task",
+            "id": "task.9"
+          },
+          {
+            "kind": "Task",
+            "id": "task.10"
+          },
+          {
+            "kind": "Task",
+            "id": "task.11"
+          },
+          {
+            "kind": "Task",
+            "id": "task.12"
+          },
+          {
+            "kind": "Task",
+            "id": "task.13"
+          },
+          {
+            "kind": "Task",
+            "id": "task.14"
+          },
+          {
+            "kind": "Task",
+            "id": "task.15"
+          },
+          {
+            "kind": "Task",
+            "id": "task.16"
+          }
+        ]
+      }
+    ],
+    "tasks": [
+      {
+        "kind": "Task",
+        "id": "task.1",
+        "name": "Task 1",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 0,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.2",
+        "name": "Task 2",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 1,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.3",
+        "name": "Task 3",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 2,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.4",
+        "name": "Task 4",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 3,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.5",
+        "name": "Task 5",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 4,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.6",
+        "name": "Task 6",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 5,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.7",
+        "name": "Task 7",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 6,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.8",
+        "name": "Task 8",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 7,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.9",
+        "name": "Task 9",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 8,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.10",
+        "name": "Task 10",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 9,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.11",
+        "name": "Task 11",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 10,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.12",
+        "name": "Task 12",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 11,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.13",
+        "name": "Task 13",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 12,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.14",
+        "name": "Task 14",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 13,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.15",
+        "name": "Task 15",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 14,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      },
+      {
+        "kind": "Task",
+        "id": "task.16",
+        "name": "Task 16",
+        "sourceRole": "inlineTasks",
+        "sourceOrder": 15,
+        "values": [
+          {
+            "name": "phaseId",
+            "stringValue": "phase.0"
+          }
+        ],
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        }
+      }
+    ],
+    "taskUses": [],
+    "transitions": [
+      {
+        "kind": "Transition",
+        "id": "tr.1",
+        "name": "tr.1",
+        "sourceRole": "transitions",
+        "sourceOrder": 1,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.1"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.2"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.1",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.2",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.1.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.2",
+        "name": "tr.2",
+        "sourceRole": "transitions",
+        "sourceOrder": 2,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.2"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.3"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.2",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.3",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.2.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.3",
+        "name": "tr.3",
+        "sourceRole": "transitions",
+        "sourceOrder": 3,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.3"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.4"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.3",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.4",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.3.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.4",
+        "name": "tr.4",
+        "sourceRole": "transitions",
+        "sourceOrder": 4,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.4"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.5"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.4",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.5",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.4.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.5",
+        "name": "tr.5",
+        "sourceRole": "transitions",
+        "sourceOrder": 5,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.5"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.6"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.5",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.6",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.5.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.6",
+        "name": "tr.6",
+        "sourceRole": "transitions",
+        "sourceOrder": 6,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.6"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.7"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.6",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.7",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.6.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.7",
+        "name": "tr.7",
+        "sourceRole": "transitions",
+        "sourceOrder": 7,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.7"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.8"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.7",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.8",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.7.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.8",
+        "name": "tr.8",
+        "sourceRole": "transitions",
+        "sourceOrder": 8,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.8"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.9"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.8",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.9",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.8.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.9",
+        "name": "tr.9",
+        "sourceRole": "transitions",
+        "sourceOrder": 9,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.9"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.10"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.9",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.10",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.9.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.10",
+        "name": "tr.10",
+        "sourceRole": "transitions",
+        "sourceOrder": 10,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.10"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.11"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.10",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.11",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.10.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.11",
+        "name": "tr.11",
+        "sourceRole": "transitions",
+        "sourceOrder": 11,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.11"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.12"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.11",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.12",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.11.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.12",
+        "name": "tr.12",
+        "sourceRole": "transitions",
+        "sourceOrder": 12,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.12"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.13"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.12",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.13",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.12.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.13",
+        "name": "tr.13",
+        "sourceRole": "transitions",
+        "sourceOrder": 13,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.13"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.14"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.13",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.14",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.13.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.14",
+        "name": "tr.14",
+        "sourceRole": "transitions",
+        "sourceOrder": 14,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.14"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.15"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.14",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.15",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.14.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.15",
+        "name": "tr.15",
+        "sourceRole": "transitions",
+        "sourceOrder": 15,
+        "values": [
+          {
+            "name": "kind",
+            "stringValue": "completion"
+          },
+          {
+            "name": "priority",
+            "numberValue": 0
+          },
+          {
+            "name": "sourceTaskId",
+            "stringValue": "task.15"
+          },
+          {
+            "name": "targetTaskId",
+            "stringValue": "task.16"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.15",
+            "role": "source",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "Task",
+            "id": "task.16",
+            "role": "target",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "TemporalContract",
+            "id": "tr.15.timeContract",
+            "role": "timeContract",
+            "sourceOrder": 3
+          }
+        ]
+      }
+    ]
+  },
+  "actions": {
+    "sections": [],
+    "declarations": [
+      {
+        "kind": "ActionDeclaration",
+        "id": "action.inspect",
+        "name": "Inspect",
+        "sourceRole": "actions.declarations",
+        "sourceOrder": 0
+      },
+      {
+        "kind": "ActionDeclaration",
+        "id": "action.alt",
+        "name": "Alternative",
+        "sourceRole": "actions.declarations",
+        "sourceOrder": 1
+      }
+    ],
+    "parameters": [],
+    "outcomes": [
+      {
+        "kind": "ActionOutcomeSchema",
+        "id": "action.inspect.succeeded",
+        "name": "Succeeded",
+        "sourceRole": "actions.outcomes",
+        "sourceOrder": 0,
+        "values": [
+          {
+            "name": "outcomeKind",
+            "stringValue": "Succeeded"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "ownerAction",
+            "sourceOrder": 0
+          }
+        ]
+      },
+      {
+        "kind": "ActionOutcomeSchema",
+        "id": "action.alt.succeeded",
+        "name": "Succeeded",
+        "sourceRole": "actions.outcomes",
+        "sourceOrder": 0,
+        "values": [
+          {
+            "name": "outcomeKind",
+            "stringValue": "Succeeded"
+          }
+        ],
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.alt",
+            "role": "ownerAction",
+            "sourceOrder": 0
+          }
+        ]
+      }
+    ],
+    "contracts": [],
+    "invocations": [
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.1.action.inspect",
+        "name": "invocation.task.1.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30001,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.1.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.1.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.2.action.inspect",
+        "name": "invocation.task.2.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30004,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.2.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.2.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.3.action.inspect",
+        "name": "invocation.task.3.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30007,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.3.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.3.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.4.action.inspect",
+        "name": "invocation.task.4.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30010,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.4.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.4.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.5.action.inspect",
+        "name": "invocation.task.5.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30013,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.5.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.5.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.6.action.inspect",
+        "name": "invocation.task.6.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30016,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.6.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.6.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.7.action.inspect",
+        "name": "invocation.task.7.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30019,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.7.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.7.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.8.action.inspect",
+        "name": "invocation.task.8.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30022,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.8.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.8.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.9.action.inspect",
+        "name": "invocation.task.9.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30025,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.9.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.9.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.10.action.inspect",
+        "name": "invocation.task.10.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30028,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.10.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.10.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.11.action.inspect",
+        "name": "invocation.task.11.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30031,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.11.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.11.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.12.action.inspect",
+        "name": "invocation.task.12.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30034,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.12.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.12.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.13.action.inspect",
+        "name": "invocation.task.13.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30037,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.13.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.13.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.14.action.inspect",
+        "name": "invocation.task.14.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30040,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.14.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.14.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.15.action.inspect",
+        "name": "invocation.task.15.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30043,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.15.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.15.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      },
+      {
+        "kind": "ActionInvocation",
+        "id": "invocation.task.16.action.inspect",
+        "name": "invocation.task.16.action.inspect",
+        "sourceRole": "actions.invocations",
+        "sourceOrder": 30046,
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect",
+            "role": "action",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "TaskBehavior",
+            "id": "behavior.task.16.action",
+            "role": "owner",
+            "sourceOrder": 1
+          }
+        ],
+        "owner": {
+          "kind": "TaskBehavior",
+          "id": "behavior.task.16.action"
+        },
+        "action": {
+          "kind": "ActionDeclaration",
+          "id": "action.inspect"
+        },
+        "correlationPolicy": "DeterministicFromSemanticId",
+        "arguments": []
+      }
+    ],
+    "bindings": [],
+    "confirmationPolicies": []
+  },
+  "behavior": {
+    "sections": [],
+    "taskBehaviors": [
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.1.action",
+        "name": "Action behavior for Task 1",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30000,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.1",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.1.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.1"
+        },
+        "invocations": [
+          "invocation.task.1.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.2.action",
+        "name": "Action behavior for Task 2",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30003,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.2",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.2.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.2"
+        },
+        "invocations": [
+          "invocation.task.2.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.3.action",
+        "name": "Action behavior for Task 3",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30006,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.3",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.3.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.3"
+        },
+        "invocations": [
+          "invocation.task.3.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.4.action",
+        "name": "Action behavior for Task 4",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30009,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.4",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.4.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.4"
+        },
+        "invocations": [
+          "invocation.task.4.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.5.action",
+        "name": "Action behavior for Task 5",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30012,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.5",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.5.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.5"
+        },
+        "invocations": [
+          "invocation.task.5.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.6.action",
+        "name": "Action behavior for Task 6",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30015,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.6",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.6.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.6"
+        },
+        "invocations": [
+          "invocation.task.6.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.7.action",
+        "name": "Action behavior for Task 7",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30018,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.7",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.7.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.7"
+        },
+        "invocations": [
+          "invocation.task.7.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.8.action",
+        "name": "Action behavior for Task 8",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30021,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.8",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.8.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.8"
+        },
+        "invocations": [
+          "invocation.task.8.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.9.action",
+        "name": "Action behavior for Task 9",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30024,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.9",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.9.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.9"
+        },
+        "invocations": [
+          "invocation.task.9.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.10.action",
+        "name": "Action behavior for Task 10",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30027,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.10",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.10.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.10"
+        },
+        "invocations": [
+          "invocation.task.10.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.11.action",
+        "name": "Action behavior for Task 11",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30030,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.11",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.11.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.11"
+        },
+        "invocations": [
+          "invocation.task.11.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.12.action",
+        "name": "Action behavior for Task 12",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30033,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.12",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.12.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.12"
+        },
+        "invocations": [
+          "invocation.task.12.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.13.action",
+        "name": "Action behavior for Task 13",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30036,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.13",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.13.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.13"
+        },
+        "invocations": [
+          "invocation.task.13.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.14.action",
+        "name": "Action behavior for Task 14",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30039,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.14",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.14.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.14"
+        },
+        "invocations": [
+          "invocation.task.14.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.15.action",
+        "name": "Action behavior for Task 15",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30042,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.15",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.15.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.15"
+        },
+        "invocations": [
+          "invocation.task.15.action.inspect"
+        ]
+      },
+      {
+        "kind": "TaskBehavior",
+        "id": "behavior.task.16.action",
+        "name": "Action behavior for Task 16",
+        "sourceRole": "behavior.taskBehaviors",
+        "sourceOrder": 30045,
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.16",
+            "role": "node",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "ActionInvocation",
+            "id": "invocation.task.16.action.inspect",
+            "role": "invocation",
+            "sourceOrder": 1
+          }
+        ],
+        "task": {
+          "kind": "Task",
+          "id": "task.16"
+        },
+        "invocations": [
+          "invocation.task.16.action.inspect"
+        ]
+      }
+    ],
+    "parallelRegions": [],
+    "parallelBranches": [],
+    "transitions": [],
+    "events": [],
+    "eventParameters": [],
+    "timers": [],
+    "triggers": [],
+    "conditions": [],
+    "effects": [],
+    "eventBindings": [],
+    "temporalContracts": [
+      {
+        "kind": "TemporalContract",
+        "id": "tr.1.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 1,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.1.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.1.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.1.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.2.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 2,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.2.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.2.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.2.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.3.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 3,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.3.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.3.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.3.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.4.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 4,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.4.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.4.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.4.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.5.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 5,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.5.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.5.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.5.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.6.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 6,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.6.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.6.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.6.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.7.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 7,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.7.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.7.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.7.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.8.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 8,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.8.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.8.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.8.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.9.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 9,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.9.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.9.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.9.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.10.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 10,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.10.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.10.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.10.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.11.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 11,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.11.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.11.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.11.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.12.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 12,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.12.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.12.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.12.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.13.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 13,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.13.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.13.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.13.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.14.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 14,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.14.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.14.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.14.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      },
+      {
+        "kind": "TemporalContract",
+        "id": "tr.15.timeContract",
+        "name": "Transition time contract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 15,
+        "refs": [
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.15.timeContract.minimumDuration",
+            "role": "minimumDuration",
+            "sourceOrder": 0
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.15.timeContract.maximumDuration",
+            "role": "maximumDuration",
+            "sourceOrder": 1
+          },
+          {
+            "kind": "LiteralExpression",
+            "id": "tr.15.timeContract.deadline",
+            "role": "deadline",
+            "sourceOrder": 2
+          }
+        ],
+        "values": [
+          {
+            "name": "timeoutPolicy",
+            "kind": "string",
+            "stringValue": "Fault"
+          }
+        ]
+      }
+    ],
+    "outputBindings": []
+  },
+  "data": [],
+  "platforms": [],
+  "perception": [],
+  "assurance": [],
+  "experiments": [],
+  "sourceMap": {
+    "version": "0.8.1-alpha",
+    "entries": [
+      {
+        "canonicalId": "mission.scientific.seq16d1",
+        "sourceSemanticId": "mission.scientific.seq16d1",
+        "canonicalKind": "Mission",
+        "sourceConcept": "uvmdl.intent.Mission",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "phase.0",
+        "sourceSemanticId": "phase.0",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Phase",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "task.1",
+        "sourceSemanticId": "task.1",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "task.2",
+        "sourceSemanticId": "task.2",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 3
+      },
+      {
+        "canonicalId": "task.3",
+        "sourceSemanticId": "task.3",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 4
+      },
+      {
+        "canonicalId": "task.4",
+        "sourceSemanticId": "task.4",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 5
+      },
+      {
+        "canonicalId": "task.5",
+        "sourceSemanticId": "task.5",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 6
+      },
+      {
+        "canonicalId": "task.6",
+        "sourceSemanticId": "task.6",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 7
+      },
+      {
+        "canonicalId": "task.7",
+        "sourceSemanticId": "task.7",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 8
+      },
+      {
+        "canonicalId": "task.8",
+        "sourceSemanticId": "task.8",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 9
+      },
+      {
+        "canonicalId": "task.9",
+        "sourceSemanticId": "task.9",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 10
+      },
+      {
+        "canonicalId": "task.10",
+        "sourceSemanticId": "task.10",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 11
+      },
+      {
+        "canonicalId": "task.11",
+        "sourceSemanticId": "task.11",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 12
+      },
+      {
+        "canonicalId": "task.12",
+        "sourceSemanticId": "task.12",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 13
+      },
+      {
+        "canonicalId": "task.13",
+        "sourceSemanticId": "task.13",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 14
+      },
+      {
+        "canonicalId": "task.14",
+        "sourceSemanticId": "task.14",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 15
+      },
+      {
+        "canonicalId": "task.15",
+        "sourceSemanticId": "task.15",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 16
+      },
+      {
+        "canonicalId": "task.16",
+        "sourceSemanticId": "task.16",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.intent.Task",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 17
+      },
+      {
+        "canonicalId": "tr.1",
+        "sourceSemanticId": "tr.1",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 18
+      },
+      {
+        "canonicalId": "tr.2",
+        "sourceSemanticId": "tr.2",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 19
+      },
+      {
+        "canonicalId": "tr.3",
+        "sourceSemanticId": "tr.3",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 20
+      },
+      {
+        "canonicalId": "tr.4",
+        "sourceSemanticId": "tr.4",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 21
+      },
+      {
+        "canonicalId": "tr.5",
+        "sourceSemanticId": "tr.5",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 22
+      },
+      {
+        "canonicalId": "tr.6",
+        "sourceSemanticId": "tr.6",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 23
+      },
+      {
+        "canonicalId": "tr.7",
+        "sourceSemanticId": "tr.7",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 24
+      },
+      {
+        "canonicalId": "tr.8",
+        "sourceSemanticId": "tr.8",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 25
+      },
+      {
+        "canonicalId": "tr.9",
+        "sourceSemanticId": "tr.9",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 26
+      },
+      {
+        "canonicalId": "tr.10",
+        "sourceSemanticId": "tr.10",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 27
+      },
+      {
+        "canonicalId": "tr.11",
+        "sourceSemanticId": "tr.11",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 28
+      },
+      {
+        "canonicalId": "tr.12",
+        "sourceSemanticId": "tr.12",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 29
+      },
+      {
+        "canonicalId": "tr.13",
+        "sourceSemanticId": "tr.13",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 30
+      },
+      {
+        "canonicalId": "tr.14",
+        "sourceSemanticId": "tr.14",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 31
+      },
+      {
+        "canonicalId": "tr.15",
+        "sourceSemanticId": "tr.15",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.Transition",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 32
+      },
+      {
+        "canonicalId": "tr.1.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.1.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.1.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.1.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.1.timeContract.deadline",
+        "sourceSemanticId": "tr.1.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.2.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.2.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.2.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.2.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.2.timeContract.deadline",
+        "sourceSemanticId": "tr.2.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.3.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.3.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.3.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.3.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.3.timeContract.deadline",
+        "sourceSemanticId": "tr.3.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.4.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.4.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.4.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.4.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.4.timeContract.deadline",
+        "sourceSemanticId": "tr.4.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.5.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.5.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.5.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.5.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.5.timeContract.deadline",
+        "sourceSemanticId": "tr.5.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.6.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.6.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.6.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.6.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.6.timeContract.deadline",
+        "sourceSemanticId": "tr.6.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.7.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.7.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.7.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.7.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.7.timeContract.deadline",
+        "sourceSemanticId": "tr.7.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.8.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.8.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.8.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.8.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.8.timeContract.deadline",
+        "sourceSemanticId": "tr.8.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.9.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.9.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.9.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.9.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.9.timeContract.deadline",
+        "sourceSemanticId": "tr.9.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.10.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.10.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.10.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.10.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.10.timeContract.deadline",
+        "sourceSemanticId": "tr.10.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.11.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.11.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.11.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.11.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.11.timeContract.deadline",
+        "sourceSemanticId": "tr.11.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.12.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.12.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.12.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.12.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.12.timeContract.deadline",
+        "sourceSemanticId": "tr.12.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.13.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.13.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.13.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.13.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.13.timeContract.deadline",
+        "sourceSemanticId": "tr.13.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.14.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.14.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.14.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.14.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.14.timeContract.deadline",
+        "sourceSemanticId": "tr.14.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.15.timeContract.minimumDuration",
+        "sourceSemanticId": "tr.15.timeContract.minimumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.minimumDuration",
+        "sourceOrder": 0
+      },
+      {
+        "canonicalId": "tr.15.timeContract.maximumDuration",
+        "sourceSemanticId": "tr.15.timeContract.maximumDuration",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.maximumDuration",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.15.timeContract.deadline",
+        "sourceSemanticId": "tr.15.timeContract.deadline",
+        "canonicalKind": "LiteralExpression",
+        "sourceConcept": "uvmdl.fnd.LiteralExpression",
+        "sourceRole": "timeContract.deadline",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "type.real",
+        "sourceSemanticId": "type.real",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.fnd.PrimitiveType",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 78
+      },
+      {
+        "canonicalId": "type.int32",
+        "sourceSemanticId": "type.int32",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.fnd.PrimitiveType",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 79
+      },
+      {
+        "canonicalId": "action.inspect",
+        "sourceSemanticId": "action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionDeclaration",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 80
+      },
+      {
+        "canonicalId": "action.alt",
+        "sourceSemanticId": "action.alt",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionDeclaration",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 81
+      },
+      {
+        "canonicalId": "action.inspect.succeeded",
+        "sourceSemanticId": "action.inspect.succeeded",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionOutcomeSchema",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 82
+      },
+      {
+        "canonicalId": "action.alt.succeeded",
+        "sourceSemanticId": "action.alt.succeeded",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionOutcomeSchema",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 83
+      },
+      {
+        "canonicalId": "invocation.task.1.action.inspect",
+        "sourceSemanticId": "invocation.task.1.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 84
+      },
+      {
+        "canonicalId": "invocation.task.2.action.inspect",
+        "sourceSemanticId": "invocation.task.2.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 85
+      },
+      {
+        "canonicalId": "invocation.task.3.action.inspect",
+        "sourceSemanticId": "invocation.task.3.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 86
+      },
+      {
+        "canonicalId": "invocation.task.4.action.inspect",
+        "sourceSemanticId": "invocation.task.4.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 87
+      },
+      {
+        "canonicalId": "invocation.task.5.action.inspect",
+        "sourceSemanticId": "invocation.task.5.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 88
+      },
+      {
+        "canonicalId": "invocation.task.6.action.inspect",
+        "sourceSemanticId": "invocation.task.6.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 89
+      },
+      {
+        "canonicalId": "invocation.task.7.action.inspect",
+        "sourceSemanticId": "invocation.task.7.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 90
+      },
+      {
+        "canonicalId": "invocation.task.8.action.inspect",
+        "sourceSemanticId": "invocation.task.8.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 91
+      },
+      {
+        "canonicalId": "invocation.task.9.action.inspect",
+        "sourceSemanticId": "invocation.task.9.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 92
+      },
+      {
+        "canonicalId": "invocation.task.10.action.inspect",
+        "sourceSemanticId": "invocation.task.10.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 93
+      },
+      {
+        "canonicalId": "invocation.task.11.action.inspect",
+        "sourceSemanticId": "invocation.task.11.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 94
+      },
+      {
+        "canonicalId": "invocation.task.12.action.inspect",
+        "sourceSemanticId": "invocation.task.12.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 95
+      },
+      {
+        "canonicalId": "invocation.task.13.action.inspect",
+        "sourceSemanticId": "invocation.task.13.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 96
+      },
+      {
+        "canonicalId": "invocation.task.14.action.inspect",
+        "sourceSemanticId": "invocation.task.14.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 97
+      },
+      {
+        "canonicalId": "invocation.task.15.action.inspect",
+        "sourceSemanticId": "invocation.task.15.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 98
+      },
+      {
+        "canonicalId": "invocation.task.16.action.inspect",
+        "sourceSemanticId": "invocation.task.16.action.inspect",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.act.ActionInvocation",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 99
+      },
+      {
+        "canonicalId": "behavior.task.1.action",
+        "sourceSemanticId": "behavior.task.1.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 100
+      },
+      {
+        "canonicalId": "behavior.task.2.action",
+        "sourceSemanticId": "behavior.task.2.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 101
+      },
+      {
+        "canonicalId": "behavior.task.3.action",
+        "sourceSemanticId": "behavior.task.3.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 102
+      },
+      {
+        "canonicalId": "behavior.task.4.action",
+        "sourceSemanticId": "behavior.task.4.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 103
+      },
+      {
+        "canonicalId": "behavior.task.5.action",
+        "sourceSemanticId": "behavior.task.5.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 104
+      },
+      {
+        "canonicalId": "behavior.task.6.action",
+        "sourceSemanticId": "behavior.task.6.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 105
+      },
+      {
+        "canonicalId": "behavior.task.7.action",
+        "sourceSemanticId": "behavior.task.7.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 106
+      },
+      {
+        "canonicalId": "behavior.task.8.action",
+        "sourceSemanticId": "behavior.task.8.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 107
+      },
+      {
+        "canonicalId": "behavior.task.9.action",
+        "sourceSemanticId": "behavior.task.9.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 108
+      },
+      {
+        "canonicalId": "behavior.task.10.action",
+        "sourceSemanticId": "behavior.task.10.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 109
+      },
+      {
+        "canonicalId": "behavior.task.11.action",
+        "sourceSemanticId": "behavior.task.11.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 110
+      },
+      {
+        "canonicalId": "behavior.task.12.action",
+        "sourceSemanticId": "behavior.task.12.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 111
+      },
+      {
+        "canonicalId": "behavior.task.13.action",
+        "sourceSemanticId": "behavior.task.13.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 112
+      },
+      {
+        "canonicalId": "behavior.task.14.action",
+        "sourceSemanticId": "behavior.task.14.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 113
+      },
+      {
+        "canonicalId": "behavior.task.15.action",
+        "sourceSemanticId": "behavior.task.15.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 114
+      },
+      {
+        "canonicalId": "behavior.task.16.action",
+        "sourceSemanticId": "behavior.task.16.action",
+        "canonicalKind": "Entity",
+        "sourceConcept": "uvmdl.rea.TaskBehavior",
+        "sourceRole": "canonicalStudioPreview",
+        "sourceOrder": 115
+      },
+      {
+        "canonicalId": "tr.1.timeContract",
+        "sourceSemanticId": "tr.1.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 1
+      },
+      {
+        "canonicalId": "tr.2.timeContract",
+        "sourceSemanticId": "tr.2.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 2
+      },
+      {
+        "canonicalId": "tr.3.timeContract",
+        "sourceSemanticId": "tr.3.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 3
+      },
+      {
+        "canonicalId": "tr.4.timeContract",
+        "sourceSemanticId": "tr.4.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 4
+      },
+      {
+        "canonicalId": "tr.5.timeContract",
+        "sourceSemanticId": "tr.5.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 5
+      },
+      {
+        "canonicalId": "tr.6.timeContract",
+        "sourceSemanticId": "tr.6.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 6
+      },
+      {
+        "canonicalId": "tr.7.timeContract",
+        "sourceSemanticId": "tr.7.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 7
+      },
+      {
+        "canonicalId": "tr.8.timeContract",
+        "sourceSemanticId": "tr.8.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 8
+      },
+      {
+        "canonicalId": "tr.9.timeContract",
+        "sourceSemanticId": "tr.9.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 9
+      },
+      {
+        "canonicalId": "tr.10.timeContract",
+        "sourceSemanticId": "tr.10.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 10
+      },
+      {
+        "canonicalId": "tr.11.timeContract",
+        "sourceSemanticId": "tr.11.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 11
+      },
+      {
+        "canonicalId": "tr.12.timeContract",
+        "sourceSemanticId": "tr.12.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 12
+      },
+      {
+        "canonicalId": "tr.13.timeContract",
+        "sourceSemanticId": "tr.13.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 13
+      },
+      {
+        "canonicalId": "tr.14.timeContract",
+        "sourceSemanticId": "tr.14.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 14
+      },
+      {
+        "canonicalId": "tr.15.timeContract",
+        "sourceSemanticId": "tr.15.timeContract",
+        "canonicalKind": "TemporalContract",
+        "sourceConcept": "uvmdl.rea.TemporalContract",
+        "sourceRole": "timeContract",
+        "sourceOrder": 15
+      }
+    ]
+  }
+}

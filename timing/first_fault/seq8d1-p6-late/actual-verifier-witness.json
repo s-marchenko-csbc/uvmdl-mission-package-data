@@ -1,0 +1,6 @@
+{
+  "missionTimeMs": 24,
+  "raw": "( Mission.Fault )\r\nnow=24 index=6 done=0 failed=1 quantum=0\r\n\u001b[2K",
+  "rawSha256": "c2d41f0de0eaaf6ed45c63c0f1823092f2d052d8757f27a7d88a28d16a9d18cd",
+  "roundedOrInvented": false
+}

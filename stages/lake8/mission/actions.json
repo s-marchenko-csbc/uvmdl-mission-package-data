@@ -1,0 +1,50 @@
+[
+  {
+    "sourceTaskId": "task.1",
+    "invocationId": "invocation.task.1.action.readRaster",
+    "action": "action.readRaster",
+    "window": 0
+  },
+  {
+    "sourceTaskId": "task.2",
+    "invocationId": "invocation.task.2.action.prepareTensor",
+    "action": "action.prepareTensor",
+    "window": 0
+  },
+  {
+    "sourceTaskId": "task.3",
+    "invocationId": "invocation.task.3.action.classifyLandCover",
+    "action": "action.classifyLandCover",
+    "window": 0
+  },
+  {
+    "sourceTaskId": "task.4",
+    "invocationId": "invocation.task.4.action.writeObservation",
+    "action": "action.writeObservation",
+    "window": 0
+  },
+  {
+    "sourceTaskId": "task.5",
+    "invocationId": "invocation.task.5.action.readRaster",
+    "action": "action.readRaster",
+    "window": 1
+  },
+  {
+    "sourceTaskId": "task.6",
+    "invocationId": "invocation.task.6.action.prepareTensor",
+    "action": "action.prepareTensor",
+    "window": 1
+  },
+  {
+    "sourceTaskId": "task.7",
+    "invocationId": "invocation.task.7.action.classifyLandCover",
+    "action": "action.classifyLandCover",
+    "window": 1
+  },
+  {
+    "sourceTaskId": "task.8",
+    "invocationId": "invocation.task.8.action.writeObservation",
+    "action": "action.writeObservation",
+    "window": 1
+  }
+]

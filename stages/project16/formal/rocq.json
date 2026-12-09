@@ -1,0 +1,31 @@
+{
+  "subjectSha256": "7ce452f94d4bb10e4a058d1f8b8e1fdf21782860c43034c956f0f62397b4a874",
+  "status": "PASS",
+  "baseStatus": "PASS",
+  "compilation": {
+    "executable": "rocq.exe",
+    "executableSha256": "4a9ec6ed73744e81853d0fa334226f67eb8e2934b6e6d379193c68bfb71eeaf5",
+    "arguments": [
+      "compile",
+      "-q",
+      "ConcreteSurvey.v"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "recursiveCheck": {
+    "executable": "rocqchk.exe",
+    "executableSha256": "9430c6fb123c3444b00f00fe746a811bf61fe66f39879141653eb9587e5c73ff",
+    "arguments": [
+      "-silent",
+      "MissionFacts",
+      "MissionObligations",
+      "ConcreteSurvey"
+    ],
+    "exit": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "scope": "Identity and order of the declared tasks and action identifiers. Model scores and field accuracy are outside the proof."
+}

@@ -1,0 +1,14 @@
+{
+  "dataset": "unified-20261122-r01",
+  "id": "guard4d3-late",
+  "group": "db2bbe386aa078186305",
+  "repetition": 0,
+  "artifactSha256": "c964e9bafa962b323427f9b194b277537412108e694abac62ebc1316d5e1c361",
+  "commandsSha256": "f98797526f67ec127ac6152ffffa6d9dcfc90a50b6afd712e975405a472fc2a9",
+  "actualVerifierTimestampMs": 6,
+  "actualNativeFaultTimestampMs": 6,
+  "conformant": true,
+  "rawResultsRetained": true,
+  "actualBrowserVersion": "157.0.8103.79",
+  "additionalPublicationAttempts": 0
+}

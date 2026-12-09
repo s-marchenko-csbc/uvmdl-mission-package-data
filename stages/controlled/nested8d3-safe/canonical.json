@@ -1,0 +1,1932 @@
+{
+  "document": {
+    "schema": "uvmdl.canonical.executable.full",
+    "canonicalVersion": "0.8.1-alpha",
+    "profile": "executable-full-0.8.1-alpha",
+    "sourceLanguage": "UV-MDL 0.8.1-alpha",
+    "executable": true
+  },
+  "mission": {
+    "kind": "Mission",
+    "id": "mission.scientific.nested8d3",
+    "name": "nested8d3",
+    "timeAuthorityProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+    "timeAuthorityProfileVersion": "0.1.0"
+  },
+  "executionGraph": {
+    "nodes": [
+      {
+        "kind": "Task",
+        "id": "task.1",
+        "name": "Task 1",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 0
+      },
+      {
+        "kind": "Task",
+        "id": "task.2",
+        "name": "Task 2",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 1
+      },
+      {
+        "kind": "Task",
+        "id": "task.3",
+        "name": "Task 3",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 2
+      },
+      {
+        "kind": "Task",
+        "id": "task.4",
+        "name": "Task 4",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 3
+      },
+      {
+        "kind": "Task",
+        "id": "task.5",
+        "name": "Task 5",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 4
+      },
+      {
+        "kind": "Task",
+        "id": "task.6",
+        "name": "Task 6",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 5
+      },
+      {
+        "kind": "Task",
+        "id": "task.7",
+        "name": "Task 7",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 6
+      },
+      {
+        "kind": "Task",
+        "id": "task.8",
+        "name": "Task 8",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 7
+      }
+    ],
+    "phases": [
+      {
+        "kind": "Phase",
+        "id": "phase.0",
+        "name": "Level 0",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 0,
+        "initialNode": {
+          "kind": "Phase",
+          "id": "phase.1"
+        },
+        "terminalNodes": [
+          {
+            "kind": "Phase",
+            "id": "phase.1"
+          }
+        ]
+      },
+      {
+        "kind": "Phase",
+        "id": "phase.1",
+        "name": "Level 1",
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.0"
+        },
+        "sourceOrder": 1,
+        "initialNode": {
+          "kind": "Phase",
+          "id": "phase.2"
+        },
+        "terminalNodes": [
+          {
+            "kind": "Phase",
+            "id": "phase.2"
+          }
+        ]
+      },
+      {
+        "kind": "Phase",
+        "id": "phase.2",
+        "name": "Level 2",
+        "owner": {
+          "kind": "Phase",
+          "id": "phase.1"
+        },
+        "sourceOrder": 2,
+        "initialNode": {
+          "kind": "Task",
+          "id": "task.1"
+        },
+        "terminalNodes": [
+          {
+            "kind": "Task",
+            "id": "task.8"
+          }
+        ]
+      }
+    ],
+    "taskOccurrences": [
+      {
+        "kind": "TaskOccurrence",
+        "id": "behavior.task.1.action",
+        "name": "Task 1",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.1"
+          },
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 30000,
+        "actionInvocationId": "invocation.task.1.action.inspect"
+      },
+      {
+        "kind": "TaskOccurrence",
+        "id": "behavior.task.2.action",
+        "name": "Task 2",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.2"
+          },
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 30003,
+        "actionInvocationId": "invocation.task.2.action.inspect"
+      },
+      {
+        "kind": "TaskOccurrence",
+        "id": "behavior.task.3.action",
+        "name": "Task 3",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.3"
+          },
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 30006,
+        "actionInvocationId": "invocation.task.3.action.inspect"
+      },
+      {
+        "kind": "TaskOccurrence",
+        "id": "behavior.task.4.action",
+        "name": "Task 4",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.4"
+          },
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 30009,
+        "actionInvocationId": "invocation.task.4.action.inspect"
+      },
+      {
+        "kind": "TaskOccurrence",
+        "id": "behavior.task.5.action",
+        "name": "Task 5",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.5"
+          },
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 30012,
+        "actionInvocationId": "invocation.task.5.action.inspect"
+      },
+      {
+        "kind": "TaskOccurrence",
+        "id": "behavior.task.6.action",
+        "name": "Task 6",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.6"
+          },
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 30015,
+        "actionInvocationId": "invocation.task.6.action.inspect"
+      },
+      {
+        "kind": "TaskOccurrence",
+        "id": "behavior.task.7.action",
+        "name": "Task 7",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.7"
+          },
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 30018,
+        "actionInvocationId": "invocation.task.7.action.inspect"
+      },
+      {
+        "kind": "TaskOccurrence",
+        "id": "behavior.task.8.action",
+        "name": "Task 8",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "Task",
+            "id": "task.8"
+          },
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 30021,
+        "actionInvocationId": "invocation.task.8.action.inspect"
+      }
+    ],
+    "actions": [
+      {
+        "kind": "ActionDeclaration",
+        "id": "action.inspect",
+        "name": "Inspect",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 0
+      },
+      {
+        "kind": "ActionDeclaration",
+        "id": "action.alt",
+        "name": "Alternative",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "sourceOrder": 1
+      },
+      {
+        "kind": "SyntheticActionAdapter",
+        "id": "graph.adapter.action.inspect",
+        "name": "Inspect adapter",
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 1000
+      },
+      {
+        "kind": "SyntheticActionAdapter",
+        "id": "graph.adapter.action.alt",
+        "name": "Alternative adapter",
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.alt"
+          }
+        ],
+        "sourceOrder": 1002
+      }
+    ],
+    "events": [],
+    "timers": [],
+    "transitions": [
+      {
+        "kind": "Transition",
+        "id": "tr.1",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.1.action",
+            "role": "source"
+          },
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.2.action",
+            "role": "target"
+          }
+        ],
+        "sourceOrder": 1,
+        "name": "tr.1",
+        "priority": 0,
+        "timeContract": {
+          "kind": "TemporalContract",
+          "id": "tr.1.timeContract",
+          "referencePoint": "SOURCE_NODE_ENTRY",
+          "timeUnit": "ms",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.2",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.2.action",
+            "role": "source"
+          },
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.3.action",
+            "role": "target"
+          }
+        ],
+        "sourceOrder": 2,
+        "name": "tr.2",
+        "priority": 0,
+        "timeContract": {
+          "kind": "TemporalContract",
+          "id": "tr.2.timeContract",
+          "referencePoint": "SOURCE_NODE_ENTRY",
+          "timeUnit": "ms",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.3",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.3.action",
+            "role": "source"
+          },
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.4.action",
+            "role": "target"
+          }
+        ],
+        "sourceOrder": 3,
+        "name": "tr.3",
+        "priority": 0,
+        "timeContract": {
+          "kind": "TemporalContract",
+          "id": "tr.3.timeContract",
+          "referencePoint": "SOURCE_NODE_ENTRY",
+          "timeUnit": "ms",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.4",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.4.action",
+            "role": "source"
+          },
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.5.action",
+            "role": "target"
+          }
+        ],
+        "sourceOrder": 4,
+        "name": "tr.4",
+        "priority": 0,
+        "timeContract": {
+          "kind": "TemporalContract",
+          "id": "tr.4.timeContract",
+          "referencePoint": "SOURCE_NODE_ENTRY",
+          "timeUnit": "ms",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.5",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.5.action",
+            "role": "source"
+          },
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.6.action",
+            "role": "target"
+          }
+        ],
+        "sourceOrder": 5,
+        "name": "tr.5",
+        "priority": 0,
+        "timeContract": {
+          "kind": "TemporalContract",
+          "id": "tr.5.timeContract",
+          "referencePoint": "SOURCE_NODE_ENTRY",
+          "timeUnit": "ms",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.6",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.6.action",
+            "role": "source"
+          },
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.7.action",
+            "role": "target"
+          }
+        ],
+        "sourceOrder": 6,
+        "name": "tr.6",
+        "priority": 0,
+        "timeContract": {
+          "kind": "TemporalContract",
+          "id": "tr.6.timeContract",
+          "referencePoint": "SOURCE_NODE_ENTRY",
+          "timeUnit": "ms",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "kind": "Transition",
+        "id": "tr.7",
+        "owner": {
+          "kind": "Mission",
+          "id": "mission.scientific.nested8d3"
+        },
+        "refs": [
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.7.action",
+            "role": "source"
+          },
+          {
+            "kind": "TaskOccurrence",
+            "id": "behavior.task.8.action",
+            "role": "target"
+          }
+        ],
+        "sourceOrder": 7,
+        "name": "tr.7",
+        "priority": 0,
+        "timeContract": {
+          "kind": "TemporalContract",
+          "id": "tr.7.timeContract",
+          "referencePoint": "SOURCE_NODE_ENTRY",
+          "timeUnit": "ms",
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      }
+    ],
+    "outputBindings": [],
+    "resourceRelations": [],
+    "initial": {
+      "kind": "TaskOccurrence",
+      "id": "behavior.task.1.action"
+    }
+  },
+  "stateModel": {
+    "variables": [],
+    "pendingActions": [],
+    "latestOutcomes": [],
+    "eventQueue": [],
+    "timerQueue": [],
+    "syntheticClock": {
+      "mode": "deterministic"
+    }
+  },
+  "services": {
+    "actionAdapters": [
+      {
+        "kind": "SyntheticActionAdapter",
+        "id": "service.adapter.action.inspect",
+        "name": "Inspect adapter",
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.inspect"
+          }
+        ],
+        "sourceOrder": 0
+      },
+      {
+        "kind": "SyntheticActionAdapter",
+        "id": "service.adapter.action.alt",
+        "name": "Alternative adapter",
+        "refs": [
+          {
+            "kind": "ActionDeclaration",
+            "id": "action.alt"
+          }
+        ],
+        "sourceOrder": 2
+      }
+    ],
+    "eventService": {
+      "kind": "InMemoryEventService",
+      "determinism": "synthetic-deterministic"
+    },
+    "timerService": {
+      "kind": "SyntheticTimerService",
+      "determinism": "synthetic-deterministic"
+    }
+  },
+  "runtimeSemantics": {
+    "expressionEvaluation": "deterministic-approved-pure-subset",
+    "conditionEvaluation": "deterministic-boolean",
+    "assignmentEffects": "ordered-atomic-rollback-on-failure",
+    "transitionSelection": "trigger-queue-then-priority-then-source-order",
+    "taskUseOccurrences": "normalized-runtime-occurrences",
+    "timeoutPolicy": "explicit-synthetic-service-only",
+    "retryPolicy": "explicit-graph-modeled-or-approved-runtime-rule-only"
+  },
+  "traceContract": {
+    "format": "deterministic-normalized-trace",
+    "ordering": "step-then-event-source-order",
+    "events": [
+      "mission.started",
+      "task.entered",
+      "action.requested",
+      "action.succeeded",
+      "transition.fired",
+      "mission.completed"
+    ]
+  },
+  "richMetadata": {
+    "profile": "executable-rich-metadata-0.8.1-alpha",
+    "semantics": "preservation-only-no-runtime-admission",
+    "entities": [],
+    "capabilityMatrix": [
+      {
+        "featureId": "ASM.Assumption",
+        "family": "ASM",
+        "kind": "Assumption",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.AssuranceDependency",
+        "family": "ASM",
+        "kind": "AssuranceDependency",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.EnforcementClass",
+        "family": "ASM",
+        "kind": "EnforcementClass",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.Guarantee",
+        "family": "ASM",
+        "kind": "Guarantee",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.Hazard",
+        "family": "ASM",
+        "kind": "Hazard",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.QualificationRequirement",
+        "family": "ASM",
+        "kind": "QualificationRequirement",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.RecoveryObligation",
+        "family": "ASM",
+        "kind": "RecoveryObligation",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.SafetyInvariant",
+        "family": "ASM",
+        "kind": "SafetyInvariant",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.SafetyPolicy",
+        "family": "ASM",
+        "kind": "SafetyPolicy",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "ASM.TerminalPolicy",
+        "family": "ASM",
+        "kind": "TerminalPolicy",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": true,
+        "runtimeAccessSemantics": "FAMILY_SPECIFIC",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.AssetLocation",
+        "family": "DAT",
+        "kind": "AssetLocation",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.CalibrationArtifact",
+        "family": "DAT",
+        "kind": "CalibrationArtifact",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.DataAsset",
+        "family": "DAT",
+        "kind": "DataAsset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.ElevationModel",
+        "family": "DAT",
+        "kind": "ElevationModel",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.EnvironmentalDataset",
+        "family": "DAT",
+        "kind": "EnvironmentalDataset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.FeatureBinding",
+        "family": "DAT",
+        "kind": "FeatureBinding",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.FeatureDatasetAsset",
+        "family": "DAT",
+        "kind": "FeatureDatasetAsset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.GeometrySource",
+        "family": "DAT",
+        "kind": "GeometrySource",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.GeospatialAsset",
+        "family": "DAT",
+        "kind": "GeospatialAsset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.IndexArtifact",
+        "family": "DAT",
+        "kind": "IndexArtifact",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.InlineGeometry",
+        "family": "DAT",
+        "kind": "InlineGeometry",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.IntegrityDescriptor",
+        "family": "DAT",
+        "kind": "IntegrityDescriptor",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.MapDefinition",
+        "family": "DAT",
+        "kind": "MapDefinition",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.MapLayer",
+        "family": "DAT",
+        "kind": "MapLayer",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.MissionDataCatalog",
+        "family": "DAT",
+        "kind": "MissionDataCatalog",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.ModelArtifact",
+        "family": "DAT",
+        "kind": "ModelArtifact",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.ObstacleDataset",
+        "family": "DAT",
+        "kind": "ObstacleDataset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.ProvenanceDescriptor",
+        "family": "DAT",
+        "kind": "ProvenanceDescriptor",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.RasterCoverageAsset",
+        "family": "DAT",
+        "kind": "RasterCoverageAsset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.Region",
+        "family": "DAT",
+        "kind": "Region",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.Route",
+        "family": "DAT",
+        "kind": "Route",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.SceneAsset",
+        "family": "DAT",
+        "kind": "SceneAsset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.SpatialContext",
+        "family": "DAT",
+        "kind": "SpatialContext",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.SpatialExtent",
+        "family": "DAT",
+        "kind": "SpatialExtent",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.StyleArtifact",
+        "family": "DAT",
+        "kind": "StyleArtifact",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.TemporalExtent",
+        "family": "DAT",
+        "kind": "TemporalExtent",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.TerrainAsset",
+        "family": "DAT",
+        "kind": "TerrainAsset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.TileSetAsset",
+        "family": "DAT",
+        "kind": "TileSetAsset",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "DAT.Waypoint",
+        "family": "DAT",
+        "kind": "Waypoint",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_IDENTITY_TYPED_VALUE_LOOKUP",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.Actuator",
+        "family": "EMB",
+        "kind": "Actuator",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_EXTERNAL_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.Capability",
+        "family": "EMB",
+        "kind": "Capability",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.CommunicationLink",
+        "family": "EMB",
+        "kind": "CommunicationLink",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_EXTERNAL_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.ComputeUnit",
+        "family": "EMB",
+        "kind": "ComputeUnit",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_EXTERNAL_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.CoordinateFrame",
+        "family": "EMB",
+        "kind": "CoordinateFrame",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.EnergySource",
+        "family": "EMB",
+        "kind": "EnergySource",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_EXTERNAL_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.FrameTransform",
+        "family": "EMB",
+        "kind": "FrameTransform",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_EXTERNAL_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.PlatformComponent",
+        "family": "EMB",
+        "kind": "PlatformComponent",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.PlatformProfile",
+        "family": "EMB",
+        "kind": "PlatformProfile",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.Resource",
+        "family": "EMB",
+        "kind": "Resource",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_EXTERNAL_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.RoboticPlatform",
+        "family": "EMB",
+        "kind": "RoboticPlatform",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EMB.Sensor",
+        "family": "EMB",
+        "kind": "Sensor",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PLATFORM_RESOURCE_FRAME_LOOKUP_WITH_TYPED_ADAPTER_PORT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_EXTERNAL_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.CalibrationProfile",
+        "family": "EPI",
+        "kind": "CalibrationProfile",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.ConfidenceContract",
+        "family": "EPI",
+        "kind": "ConfidenceContract",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.EvidenceType",
+        "family": "EPI",
+        "kind": "EvidenceType",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_PERCEPTION_EVIDENCE_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.ModelPort",
+        "family": "EPI",
+        "kind": "ModelPort",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.ObservationSchema",
+        "family": "EPI",
+        "kind": "ObservationSchema",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.PerceptionBinding",
+        "family": "EPI",
+        "kind": "PerceptionBinding",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_PERCEPTION_EVIDENCE_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.PerceptionModel",
+        "family": "EPI",
+        "kind": "PerceptionModel",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "adapterPortContract": "TYPED_DETERMINISTIC_PERCEPTION_EVIDENCE_ADAPTER",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.PostprocessingProfile",
+        "family": "EPI",
+        "kind": "PostprocessingProfile",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.PreprocessingProfile",
+        "family": "EPI",
+        "kind": "PreprocessingProfile",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EPI.UncertaintyDescriptor",
+        "family": "EPI",
+        "kind": "UncertaintyDescriptor",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "READ_ONLY_PERCEPTION_EVIDENCE_LOOKUP_WITH_TYPED_ADAPTER_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.BackendBinding",
+        "family": "EXP",
+        "kind": "BackendBinding",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.ClockPolicy",
+        "family": "EXP",
+        "kind": "ClockPolicy",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.Disturbance",
+        "family": "EXP",
+        "kind": "Disturbance",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.ExperimentProfile",
+        "family": "EXP",
+        "kind": "ExperimentProfile",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.FaultInjection",
+        "family": "EXP",
+        "kind": "FaultInjection",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.Oracle",
+        "family": "EXP",
+        "kind": "Oracle",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.Scenario",
+        "family": "EXP",
+        "kind": "Scenario",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.SeedPolicy",
+        "family": "EXP",
+        "kind": "SeedPolicy",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      },
+      {
+        "featureId": "EXP.SimulatorBinding",
+        "family": "EXP",
+        "kind": "SimulatorBinding",
+        "authoringPresence": false,
+        "executablePresence": true,
+        "semanticIdPreserved": true,
+        "kindPreserved": true,
+        "referencesPreserved": true,
+        "typedPropertiesPreserved": true,
+        "validatorResult": "validated-by-shared-rich-metadata-gate",
+        "laterRuntimeSemanticsRequired": false,
+        "runtimeAccessSemantics": "EXPERIMENT_HARNESS_CONFIGURATION_WITH_DETERMINISTIC_TEST_DOUBLE",
+        "experimentRunnerContract": "DETERMINISTIC_EXTERNAL_SIMULATOR_HARNESS_REQUEST_RESULT",
+        "productIntegrationRequired": true
+      }
+    ]
+  },
+  "sourceMap": {
+    "version": "0.8.1-alpha",
+    "entries": [
+      {
+        "canonicalId": "mission.scientific.nested8d3",
+        "sourceKind": "Mission",
+        "sourceRole": "mission"
+      },
+      {
+        "canonicalId": "phase.0",
+        "sourceKind": "Phase",
+        "sourceRole": "executionGraph.phases"
+      },
+      {
+        "canonicalId": "phase.1",
+        "sourceKind": "Phase",
+        "sourceRole": "executionGraph.phases"
+      },
+      {
+        "canonicalId": "phase.2",
+        "sourceKind": "Phase",
+        "sourceRole": "executionGraph.phases"
+      },
+      {
+        "canonicalId": "task.1",
+        "sourceKind": "Task",
+        "sourceRole": "executionGraph.nodes"
+      },
+      {
+        "canonicalId": "task.2",
+        "sourceKind": "Task",
+        "sourceRole": "executionGraph.nodes"
+      },
+      {
+        "canonicalId": "task.3",
+        "sourceKind": "Task",
+        "sourceRole": "executionGraph.nodes"
+      },
+      {
+        "canonicalId": "task.4",
+        "sourceKind": "Task",
+        "sourceRole": "executionGraph.nodes"
+      },
+      {
+        "canonicalId": "task.5",
+        "sourceKind": "Task",
+        "sourceRole": "executionGraph.nodes"
+      },
+      {
+        "canonicalId": "task.6",
+        "sourceKind": "Task",
+        "sourceRole": "executionGraph.nodes"
+      },
+      {
+        "canonicalId": "task.7",
+        "sourceKind": "Task",
+        "sourceRole": "executionGraph.nodes"
+      },
+      {
+        "canonicalId": "task.8",
+        "sourceKind": "Task",
+        "sourceRole": "executionGraph.nodes"
+      },
+      {
+        "canonicalId": "behavior.task.1.action",
+        "sourceKind": "TaskOccurrence",
+        "sourceRole": "executionGraph.taskOccurrences"
+      },
+      {
+        "canonicalId": "behavior.task.2.action",
+        "sourceKind": "TaskOccurrence",
+        "sourceRole": "executionGraph.taskOccurrences"
+      },
+      {
+        "canonicalId": "behavior.task.3.action",
+        "sourceKind": "TaskOccurrence",
+        "sourceRole": "executionGraph.taskOccurrences"
+      },
+      {
+        "canonicalId": "behavior.task.4.action",
+        "sourceKind": "TaskOccurrence",
+        "sourceRole": "executionGraph.taskOccurrences"
+      },
+      {
+        "canonicalId": "behavior.task.5.action",
+        "sourceKind": "TaskOccurrence",
+        "sourceRole": "executionGraph.taskOccurrences"
+      },
+      {
+        "canonicalId": "behavior.task.6.action",
+        "sourceKind": "TaskOccurrence",
+        "sourceRole": "executionGraph.taskOccurrences"
+      },
+      {
+        "canonicalId": "behavior.task.7.action",
+        "sourceKind": "TaskOccurrence",
+        "sourceRole": "executionGraph.taskOccurrences"
+      },
+      {
+        "canonicalId": "behavior.task.8.action",
+        "sourceKind": "TaskOccurrence",
+        "sourceRole": "executionGraph.taskOccurrences"
+      },
+      {
+        "canonicalId": "action.inspect",
+        "sourceKind": "ActionDeclaration",
+        "sourceRole": "executionGraph.actions"
+      },
+      {
+        "canonicalId": "action.alt",
+        "sourceKind": "ActionDeclaration",
+        "sourceRole": "executionGraph.actions"
+      },
+      {
+        "canonicalId": "graph.adapter.action.inspect",
+        "sourceKind": "ActionDeclaration",
+        "sourceRole": "executionGraph.actions.syntheticAdapter"
+      },
+      {
+        "canonicalId": "graph.adapter.action.alt",
+        "sourceKind": "ActionDeclaration",
+        "sourceRole": "executionGraph.actions.syntheticAdapter"
+      },
+      {
+        "canonicalId": "tr.1",
+        "sourceKind": "Transition",
+        "sourceRole": "executionGraph.transitions"
+      },
+      {
+        "canonicalId": "tr.2",
+        "sourceKind": "Transition",
+        "sourceRole": "executionGraph.transitions"
+      },
+      {
+        "canonicalId": "tr.3",
+        "sourceKind": "Transition",
+        "sourceRole": "executionGraph.transitions"
+      },
+      {
+        "canonicalId": "tr.4",
+        "sourceKind": "Transition",
+        "sourceRole": "executionGraph.transitions"
+      },
+      {
+        "canonicalId": "tr.5",
+        "sourceKind": "Transition",
+        "sourceRole": "executionGraph.transitions"
+      },
+      {
+        "canonicalId": "tr.6",
+        "sourceKind": "Transition",
+        "sourceRole": "executionGraph.transitions"
+      },
+      {
+        "canonicalId": "tr.7",
+        "sourceKind": "Transition",
+        "sourceRole": "executionGraph.transitions"
+      },
+      {
+        "canonicalId": "service.adapter.action.inspect",
+        "sourceKind": "ActionDeclaration",
+        "sourceRole": "services.actionAdapters"
+      },
+      {
+        "canonicalId": "service.adapter.action.alt",
+        "sourceKind": "ActionDeclaration",
+        "sourceRole": "services.actionAdapters"
+      }
+    ]
+  }
+}

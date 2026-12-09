@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "article-independent-chain-requirement-v0.3",
+  "origin": "DECLARED_RECIPE_BEFORE_EXECUTION_NOT_FROM_GENERATED_CANONICAL_OR_NATIVE",
+  "recipeId": "guard4d3",
+  "requiredTaskIds": [
+    "behavior.task.1.action",
+    "behavior.task.2.action",
+    "behavior.task.3.action",
+    "behavior.task.4.action"
+  ],
+  "requiredActions": [
+    "action.inspect",
+    "action.inspect",
+    "action.inspect",
+    "action.inspect"
+  ],
+  "minimumMs": 2,
+  "maximumMs": 5,
+  "firstArrivalOffsetMs": 3,
+  "expectedStatus": "completed",
+  "expectedActionRequests": 4,
+  "expectedVisits": [
+    "behavior.task.1.action",
+    "behavior.task.2.action",
+    "behavior.task.3.action",
+    "behavior.task.4.action"
+  ],
+  "expectedFaultAtMs": null,
+  "expectedTerminalAtMs": 12,
+  "expectedSafe": true,
+  "enteredAtMs": [
+    0,
+    3,
+    6,
+    9
+  ],
+  "exitsAtMs": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "arrivalsAtMs": [
+    3,
+    6,
+    9,
+    12
+  ],
+  "humanIndicatorsMeasured": false
+}

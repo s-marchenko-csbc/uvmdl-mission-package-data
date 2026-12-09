@@ -1,0 +1,23 @@
+{
+  "capturedAt": "2026-11-22T13:53:27.581Z",
+  "acquisition": "POST_RUN_HOST_DESCRIPTION",
+  "host": {
+    "Processors": [
+      {
+        "Name": "AMD Ryzen 7 260 w/ Radeon 780M Graphics",
+        "NumberOfCores": 8,
+        "NumberOfLogicalProcessors": 16
+      }
+    ],
+    "OS": {
+      "Caption": "Microsoft Windows 11 Pro",
+      "Version": "10.0.26200",
+      "BuildNumber": "26200"
+    },
+    "MemoryBytes": 33617924096
+  },
+  "measurementNode": "24.22.3",
+  "nonexclusiveWorkstation": true,
+  "ownCampaignsSerial": true,
+  "timingInterpretation": "DESCRIPTIVE_ONLY_NOT_HARD_REAL_TIME"
+}

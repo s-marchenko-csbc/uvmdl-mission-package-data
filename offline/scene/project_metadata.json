@@ -1,0 +1,39 @@
+{
+  "id": "project-raster",
+  "kind": "georeferenced 8-bit RGB raster",
+  "width": 104,
+  "height": 104,
+  "crs": "EPSG:32636",
+  "epsg": 32636,
+  "affine": [
+    10.0,
+    0.0,
+    323660.0,
+    0.0,
+    -10.0,
+    5592130.0
+  ],
+  "bounds": [
+    323660.0,
+    5591090.0,
+    324700.0,
+    5592130.0
+  ],
+  "resolutionMetres": [
+    10.0,
+    10.0
+  ],
+  "bands": [
+    "red",
+    "green",
+    "blue",
+    "validity"
+  ],
+  "sha256": "a16f08f735c25c86ff973854c973b9a7bc0cd6d809cebc431db451b4f3335485",
+  "source": {
+    "attribution": "Contains modified Copernicus Sentinel-2 data. Project-frozen RGB derivative.",
+    "sha256": "adcf58576b724fbb8f6b298763791372374a8f3d8aa704e0813ca9a7d69f2635",
+    "catalogSha256": "5e23449c8640e0fb5d5656701f941931c041fb4ece1f5d01366e0ff6fb91aff4",
+    "sourceId": "source.sentinel-tci"
+  }
+}

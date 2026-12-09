@@ -1,0 +1,4405 @@
+[
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "create_failure_detail",
+    "sequence": 0,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.1.action",
+    "terminal": false,
+    "pending": 0,
+    "temporalState": {
+      "enabled": true,
+      "bound": false,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "",
+      "epoch": 0,
+      "missionTimeMs": 0,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.1.action",
+      "pendingActions": 0,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.1",
+          "contractId": "tr.1.timeContract",
+          "stateId": "behavior.task.1.action",
+          "activationId": 0,
+          "dueAtMs": 60001,
+          "unreachable": false,
+          "order": 0
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.1.action",
+          "enteredAtMs": 0,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 1,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.1.action",
+    "terminal": false,
+    "pending": 0,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 0,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.1.action",
+      "pendingActions": 0,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.1",
+          "contractId": "tr.1.timeContract",
+          "stateId": "behavior.task.1.action",
+          "activationId": 0,
+          "dueAtMs": 60001,
+          "unreachable": false,
+          "order": 0
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.1.action",
+          "enteredAtMs": 0,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 2,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.1.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 0,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.1.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.1.action.readRaster#1#1",
+          "invocationId": "invocation.task.1.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.1",
+          "contractId": "tr.1.timeContract",
+          "stateId": "behavior.task.1.action",
+          "activationId": 0,
+          "dueAtMs": 60001,
+          "unreachable": false,
+          "order": 0
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.1.action",
+          "enteredAtMs": 0,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 3,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.1.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 0,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.1.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.1.action.readRaster#1#1",
+          "invocationId": "invocation.task.1.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.1",
+          "contractId": "tr.1.timeContract",
+          "stateId": "behavior.task.1.action",
+          "activationId": 0,
+          "dueAtMs": 60001,
+          "unreachable": false,
+          "order": 0
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.1.action",
+          "enteredAtMs": 0,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.1.action.readRaster#1#1",
+        "actionInvocationId": "invocation.task.1.action.readRaster",
+        "actionDeclarationId": "action.readRaster",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.BIND:offline:0:0",
+      "candidates:0",
+      "action.requested:run:7:offline:epoch:0:invocation.task.1.action.readRaster#1#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 4,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.1.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 64,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.1.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.1.action.readRaster#1#1",
+          "invocationId": "invocation.task.1.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.1",
+          "contractId": "tr.1.timeContract",
+          "stateId": "behavior.task.1.action",
+          "activationId": 0,
+          "dueAtMs": 60001,
+          "unreachable": false,
+          "order": 0
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.1.action",
+          "enteredAtMs": 0,
+          "elapsedMs": 64,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 5,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.1.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 64,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.1.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.1.action.readRaster#1#1",
+          "invocationId": "invocation.task.1.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.1",
+          "contractId": "tr.1.timeContract",
+          "stateId": "behavior.task.1.action",
+          "activationId": 0,
+          "dueAtMs": 60001,
+          "unreachable": false,
+          "order": 0
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.1.action",
+          "enteredAtMs": 0,
+          "elapsedMs": 64,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 6,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.2.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 64,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.2.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.2.action.prepareTensor#2#1",
+          "invocationId": "invocation.task.2.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.2",
+          "contractId": "tr.2.timeContract",
+          "stateId": "behavior.task.2.action",
+          "activationId": 1,
+          "dueAtMs": 60065,
+          "unreachable": false,
+          "order": 2
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.2.action",
+          "enteredAtMs": 64,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 7,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.2.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 64,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.2.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.2.action.prepareTensor#2#1",
+          "invocationId": "invocation.task.2.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.2",
+          "contractId": "tr.2.timeContract",
+          "stateId": "behavior.task.2.action",
+          "activationId": 1,
+          "dueAtMs": 60065,
+          "unreachable": false,
+          "order": 2
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.2.action",
+          "enteredAtMs": 64,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.2.action.prepareTensor#2#1",
+        "actionInvocationId": "invocation.task.2.action.prepareTensor",
+        "actionDeclarationId": "action.prepareTensor",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:64",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.1.action.readRaster#1#1",
+      "candidates:1",
+      "selected:tr.1",
+      "action.requested:run:7:offline:epoch:0:invocation.task.2.action.prepareTensor#2#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 8,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.2.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 107,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.2.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.2.action.prepareTensor#2#1",
+          "invocationId": "invocation.task.2.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.2",
+          "contractId": "tr.2.timeContract",
+          "stateId": "behavior.task.2.action",
+          "activationId": 1,
+          "dueAtMs": 60065,
+          "unreachable": false,
+          "order": 2
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.2.action",
+          "enteredAtMs": 64,
+          "elapsedMs": 43,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 9,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.2.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 107,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.2.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.2.action.prepareTensor#2#1",
+          "invocationId": "invocation.task.2.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.2",
+          "contractId": "tr.2.timeContract",
+          "stateId": "behavior.task.2.action",
+          "activationId": 1,
+          "dueAtMs": 60065,
+          "unreachable": false,
+          "order": 2
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.2.action",
+          "enteredAtMs": 64,
+          "elapsedMs": 43,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 10,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.3.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 107,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.3.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.3.action.classifyLandCover#3#1",
+          "invocationId": "invocation.task.3.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.3",
+          "contractId": "tr.3.timeContract",
+          "stateId": "behavior.task.3.action",
+          "activationId": 2,
+          "dueAtMs": 60108,
+          "unreachable": false,
+          "order": 4
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.3.action",
+          "enteredAtMs": 107,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 11,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.3.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 107,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.3.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.3.action.classifyLandCover#3#1",
+          "invocationId": "invocation.task.3.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.3",
+          "contractId": "tr.3.timeContract",
+          "stateId": "behavior.task.3.action",
+          "activationId": 2,
+          "dueAtMs": 60108,
+          "unreachable": false,
+          "order": 4
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.3.action",
+          "enteredAtMs": 107,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.3.action.classifyLandCover#3#1",
+        "actionInvocationId": "invocation.task.3.action.classifyLandCover",
+        "actionDeclarationId": "action.classifyLandCover",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:107",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.2.action.prepareTensor#2#1",
+      "candidates:1",
+      "selected:tr.2",
+      "action.requested:run:7:offline:epoch:0:invocation.task.3.action.classifyLandCover#3#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 12,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.3.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1457,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.3.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.3.action.classifyLandCover#3#1",
+          "invocationId": "invocation.task.3.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.3",
+          "contractId": "tr.3.timeContract",
+          "stateId": "behavior.task.3.action",
+          "activationId": 2,
+          "dueAtMs": 60108,
+          "unreachable": false,
+          "order": 4
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.3.action",
+          "enteredAtMs": 107,
+          "elapsedMs": 1350,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 13,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.3.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1457,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.3.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.3.action.classifyLandCover#3#1",
+          "invocationId": "invocation.task.3.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.3",
+          "contractId": "tr.3.timeContract",
+          "stateId": "behavior.task.3.action",
+          "activationId": 2,
+          "dueAtMs": 60108,
+          "unreachable": false,
+          "order": 4
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.3.action",
+          "enteredAtMs": 107,
+          "elapsedMs": 1350,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 14,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.4.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1457,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.4.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.4.action.writeObservation#4#1",
+          "invocationId": "invocation.task.4.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.4",
+          "contractId": "tr.4.timeContract",
+          "stateId": "behavior.task.4.action",
+          "activationId": 3,
+          "dueAtMs": 61458,
+          "unreachable": false,
+          "order": 6
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.4.action",
+          "enteredAtMs": 1457,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 15,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.4.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1457,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.4.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.4.action.writeObservation#4#1",
+          "invocationId": "invocation.task.4.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.4",
+          "contractId": "tr.4.timeContract",
+          "stateId": "behavior.task.4.action",
+          "activationId": 3,
+          "dueAtMs": 61458,
+          "unreachable": false,
+          "order": 6
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.4.action",
+          "enteredAtMs": 1457,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.4.action.writeObservation#4#1",
+        "actionInvocationId": "invocation.task.4.action.writeObservation",
+        "actionDeclarationId": "action.writeObservation",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:1457",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.3.action.classifyLandCover#3#1",
+      "candidates:1",
+      "selected:tr.3",
+      "action.requested:run:7:offline:epoch:0:invocation.task.4.action.writeObservation#4#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 16,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.4.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1461,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.4.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.4.action.writeObservation#4#1",
+          "invocationId": "invocation.task.4.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.4",
+          "contractId": "tr.4.timeContract",
+          "stateId": "behavior.task.4.action",
+          "activationId": 3,
+          "dueAtMs": 61458,
+          "unreachable": false,
+          "order": 6
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.4.action",
+          "enteredAtMs": 1457,
+          "elapsedMs": 4,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 17,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.4.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1461,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.4.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.4.action.writeObservation#4#1",
+          "invocationId": "invocation.task.4.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.4",
+          "contractId": "tr.4.timeContract",
+          "stateId": "behavior.task.4.action",
+          "activationId": 3,
+          "dueAtMs": 61458,
+          "unreachable": false,
+          "order": 6
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.4.action",
+          "enteredAtMs": 1457,
+          "elapsedMs": 4,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 18,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.5.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1461,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.5.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.5.action.readRaster#5#1",
+          "invocationId": "invocation.task.5.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.5",
+          "contractId": "tr.5.timeContract",
+          "stateId": "behavior.task.5.action",
+          "activationId": 4,
+          "dueAtMs": 61462,
+          "unreachable": false,
+          "order": 8
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.5.action",
+          "enteredAtMs": 1461,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 19,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.5.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1461,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.5.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.5.action.readRaster#5#1",
+          "invocationId": "invocation.task.5.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.5",
+          "contractId": "tr.5.timeContract",
+          "stateId": "behavior.task.5.action",
+          "activationId": 4,
+          "dueAtMs": 61462,
+          "unreachable": false,
+          "order": 8
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.5.action",
+          "enteredAtMs": 1461,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.5.action.readRaster#5#1",
+        "actionInvocationId": "invocation.task.5.action.readRaster",
+        "actionDeclarationId": "action.readRaster",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:1461",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.4.action.writeObservation#4#1",
+      "candidates:1",
+      "selected:tr.4",
+      "action.requested:run:7:offline:epoch:0:invocation.task.5.action.readRaster#5#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 20,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.5.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1465,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.5.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.5.action.readRaster#5#1",
+          "invocationId": "invocation.task.5.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.5",
+          "contractId": "tr.5.timeContract",
+          "stateId": "behavior.task.5.action",
+          "activationId": 4,
+          "dueAtMs": 61462,
+          "unreachable": false,
+          "order": 8
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.5.action",
+          "enteredAtMs": 1461,
+          "elapsedMs": 4,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 21,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.5.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1465,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.5.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.5.action.readRaster#5#1",
+          "invocationId": "invocation.task.5.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.5",
+          "contractId": "tr.5.timeContract",
+          "stateId": "behavior.task.5.action",
+          "activationId": 4,
+          "dueAtMs": 61462,
+          "unreachable": false,
+          "order": 8
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.5.action",
+          "enteredAtMs": 1461,
+          "elapsedMs": 4,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 22,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.6.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1465,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.6.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.6.action.prepareTensor#6#1",
+          "invocationId": "invocation.task.6.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.6",
+          "contractId": "tr.6.timeContract",
+          "stateId": "behavior.task.6.action",
+          "activationId": 5,
+          "dueAtMs": 61466,
+          "unreachable": false,
+          "order": 10
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.6.action",
+          "enteredAtMs": 1465,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 23,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.6.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1465,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.6.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.6.action.prepareTensor#6#1",
+          "invocationId": "invocation.task.6.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.6",
+          "contractId": "tr.6.timeContract",
+          "stateId": "behavior.task.6.action",
+          "activationId": 5,
+          "dueAtMs": 61466,
+          "unreachable": false,
+          "order": 10
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.6.action",
+          "enteredAtMs": 1465,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.6.action.prepareTensor#6#1",
+        "actionInvocationId": "invocation.task.6.action.prepareTensor",
+        "actionDeclarationId": "action.prepareTensor",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:1465",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.5.action.readRaster#5#1",
+      "candidates:1",
+      "selected:tr.5",
+      "action.requested:run:7:offline:epoch:0:invocation.task.6.action.prepareTensor#6#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 24,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.6.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1498,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.6.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.6.action.prepareTensor#6#1",
+          "invocationId": "invocation.task.6.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.6",
+          "contractId": "tr.6.timeContract",
+          "stateId": "behavior.task.6.action",
+          "activationId": 5,
+          "dueAtMs": 61466,
+          "unreachable": false,
+          "order": 10
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.6.action",
+          "enteredAtMs": 1465,
+          "elapsedMs": 33,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 25,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.6.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1498,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.6.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.6.action.prepareTensor#6#1",
+          "invocationId": "invocation.task.6.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.6",
+          "contractId": "tr.6.timeContract",
+          "stateId": "behavior.task.6.action",
+          "activationId": 5,
+          "dueAtMs": 61466,
+          "unreachable": false,
+          "order": 10
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.6.action",
+          "enteredAtMs": 1465,
+          "elapsedMs": 33,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 26,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.7.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1498,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.7.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.7.action.classifyLandCover#7#1",
+          "invocationId": "invocation.task.7.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.7",
+          "contractId": "tr.7.timeContract",
+          "stateId": "behavior.task.7.action",
+          "activationId": 6,
+          "dueAtMs": 61499,
+          "unreachable": false,
+          "order": 12
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.7.action",
+          "enteredAtMs": 1498,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 27,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.7.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 1498,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.7.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.7.action.classifyLandCover#7#1",
+          "invocationId": "invocation.task.7.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.7",
+          "contractId": "tr.7.timeContract",
+          "stateId": "behavior.task.7.action",
+          "activationId": 6,
+          "dueAtMs": 61499,
+          "unreachable": false,
+          "order": 12
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.7.action",
+          "enteredAtMs": 1498,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.7.action.classifyLandCover#7#1",
+        "actionInvocationId": "invocation.task.7.action.classifyLandCover",
+        "actionDeclarationId": "action.classifyLandCover",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:1498",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.6.action.prepareTensor#6#1",
+      "candidates:1",
+      "selected:tr.6",
+      "action.requested:run:7:offline:epoch:0:invocation.task.7.action.classifyLandCover#7#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 28,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.7.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2075,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.7.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.7.action.classifyLandCover#7#1",
+          "invocationId": "invocation.task.7.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.7",
+          "contractId": "tr.7.timeContract",
+          "stateId": "behavior.task.7.action",
+          "activationId": 6,
+          "dueAtMs": 61499,
+          "unreachable": false,
+          "order": 12
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.7.action",
+          "enteredAtMs": 1498,
+          "elapsedMs": 577,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 29,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.7.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2075,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.7.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.7.action.classifyLandCover#7#1",
+          "invocationId": "invocation.task.7.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.7",
+          "contractId": "tr.7.timeContract",
+          "stateId": "behavior.task.7.action",
+          "activationId": 6,
+          "dueAtMs": 61499,
+          "unreachable": false,
+          "order": 12
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.7.action",
+          "enteredAtMs": 1498,
+          "elapsedMs": 577,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 30,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.8.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2075,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.8.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.8.action.writeObservation#8#1",
+          "invocationId": "invocation.task.8.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.8",
+          "contractId": "tr.8.timeContract",
+          "stateId": "behavior.task.8.action",
+          "activationId": 7,
+          "dueAtMs": 62076,
+          "unreachable": false,
+          "order": 14
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.8.action",
+          "enteredAtMs": 2075,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 31,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.8.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2075,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.8.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.8.action.writeObservation#8#1",
+          "invocationId": "invocation.task.8.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.8",
+          "contractId": "tr.8.timeContract",
+          "stateId": "behavior.task.8.action",
+          "activationId": 7,
+          "dueAtMs": 62076,
+          "unreachable": false,
+          "order": 14
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.8.action",
+          "enteredAtMs": 2075,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.8.action.writeObservation#8#1",
+        "actionInvocationId": "invocation.task.8.action.writeObservation",
+        "actionDeclarationId": "action.writeObservation",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:2075",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.7.action.classifyLandCover#7#1",
+      "candidates:1",
+      "selected:tr.7",
+      "action.requested:run:7:offline:epoch:0:invocation.task.8.action.writeObservation#8#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 32,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.8.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2081,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.8.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.8.action.writeObservation#8#1",
+          "invocationId": "invocation.task.8.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.8",
+          "contractId": "tr.8.timeContract",
+          "stateId": "behavior.task.8.action",
+          "activationId": 7,
+          "dueAtMs": 62076,
+          "unreachable": false,
+          "order": 14
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.8.action",
+          "enteredAtMs": 2075,
+          "elapsedMs": 6,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 33,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.8.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2081,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.8.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.8.action.writeObservation#8#1",
+          "invocationId": "invocation.task.8.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.8",
+          "contractId": "tr.8.timeContract",
+          "stateId": "behavior.task.8.action",
+          "activationId": 7,
+          "dueAtMs": 62076,
+          "unreachable": false,
+          "order": 14
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.8.action",
+          "enteredAtMs": 2075,
+          "elapsedMs": 6,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 34,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.9.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2081,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.9.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.9.action.readRaster#9#1",
+          "invocationId": "invocation.task.9.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.9",
+          "contractId": "tr.9.timeContract",
+          "stateId": "behavior.task.9.action",
+          "activationId": 8,
+          "dueAtMs": 62082,
+          "unreachable": false,
+          "order": 16
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.9.action",
+          "enteredAtMs": 2081,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 35,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.9.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2081,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.9.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.9.action.readRaster#9#1",
+          "invocationId": "invocation.task.9.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.9",
+          "contractId": "tr.9.timeContract",
+          "stateId": "behavior.task.9.action",
+          "activationId": 8,
+          "dueAtMs": 62082,
+          "unreachable": false,
+          "order": 16
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.9.action",
+          "enteredAtMs": 2081,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.9.action.readRaster#9#1",
+        "actionInvocationId": "invocation.task.9.action.readRaster",
+        "actionDeclarationId": "action.readRaster",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:2081",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.8.action.writeObservation#8#1",
+      "candidates:1",
+      "selected:tr.8",
+      "action.requested:run:7:offline:epoch:0:invocation.task.9.action.readRaster#9#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 36,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.9.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2083,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.9.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.9.action.readRaster#9#1",
+          "invocationId": "invocation.task.9.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.9",
+          "contractId": "tr.9.timeContract",
+          "stateId": "behavior.task.9.action",
+          "activationId": 8,
+          "dueAtMs": 62082,
+          "unreachable": false,
+          "order": 16
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.9.action",
+          "enteredAtMs": 2081,
+          "elapsedMs": 2,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 37,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.9.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2083,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.9.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.9.action.readRaster#9#1",
+          "invocationId": "invocation.task.9.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.9",
+          "contractId": "tr.9.timeContract",
+          "stateId": "behavior.task.9.action",
+          "activationId": 8,
+          "dueAtMs": 62082,
+          "unreachable": false,
+          "order": 16
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.9.action",
+          "enteredAtMs": 2081,
+          "elapsedMs": 2,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 38,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.10.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2083,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.10.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.10.action.prepareTensor#10#1",
+          "invocationId": "invocation.task.10.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.10",
+          "contractId": "tr.10.timeContract",
+          "stateId": "behavior.task.10.action",
+          "activationId": 9,
+          "dueAtMs": 62084,
+          "unreachable": false,
+          "order": 18
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.10.action",
+          "enteredAtMs": 2083,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 39,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.10.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2083,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.10.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.10.action.prepareTensor#10#1",
+          "invocationId": "invocation.task.10.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.10",
+          "contractId": "tr.10.timeContract",
+          "stateId": "behavior.task.10.action",
+          "activationId": 9,
+          "dueAtMs": 62084,
+          "unreachable": false,
+          "order": 18
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.10.action",
+          "enteredAtMs": 2083,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.10.action.prepareTensor#10#1",
+        "actionInvocationId": "invocation.task.10.action.prepareTensor",
+        "actionDeclarationId": "action.prepareTensor",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:2083",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.9.action.readRaster#9#1",
+      "candidates:1",
+      "selected:tr.9",
+      "action.requested:run:7:offline:epoch:0:invocation.task.10.action.prepareTensor#10#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 40,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.10.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2095,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.10.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.10.action.prepareTensor#10#1",
+          "invocationId": "invocation.task.10.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.10",
+          "contractId": "tr.10.timeContract",
+          "stateId": "behavior.task.10.action",
+          "activationId": 9,
+          "dueAtMs": 62084,
+          "unreachable": false,
+          "order": 18
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.10.action",
+          "enteredAtMs": 2083,
+          "elapsedMs": 12,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 41,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.10.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2095,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.10.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.10.action.prepareTensor#10#1",
+          "invocationId": "invocation.task.10.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.10",
+          "contractId": "tr.10.timeContract",
+          "stateId": "behavior.task.10.action",
+          "activationId": 9,
+          "dueAtMs": 62084,
+          "unreachable": false,
+          "order": 18
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.10.action",
+          "enteredAtMs": 2083,
+          "elapsedMs": 12,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 42,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.11.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2095,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.11.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.11.action.classifyLandCover#11#1",
+          "invocationId": "invocation.task.11.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.11",
+          "contractId": "tr.11.timeContract",
+          "stateId": "behavior.task.11.action",
+          "activationId": 10,
+          "dueAtMs": 62096,
+          "unreachable": false,
+          "order": 20
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.11.action",
+          "enteredAtMs": 2095,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 43,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.11.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2095,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.11.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.11.action.classifyLandCover#11#1",
+          "invocationId": "invocation.task.11.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.11",
+          "contractId": "tr.11.timeContract",
+          "stateId": "behavior.task.11.action",
+          "activationId": 10,
+          "dueAtMs": 62096,
+          "unreachable": false,
+          "order": 20
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.11.action",
+          "enteredAtMs": 2095,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.11.action.classifyLandCover#11#1",
+        "actionInvocationId": "invocation.task.11.action.classifyLandCover",
+        "actionDeclarationId": "action.classifyLandCover",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:2095",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.10.action.prepareTensor#10#1",
+      "candidates:1",
+      "selected:tr.10",
+      "action.requested:run:7:offline:epoch:0:invocation.task.11.action.classifyLandCover#11#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 44,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.11.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2639,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.11.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.11.action.classifyLandCover#11#1",
+          "invocationId": "invocation.task.11.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.11",
+          "contractId": "tr.11.timeContract",
+          "stateId": "behavior.task.11.action",
+          "activationId": 10,
+          "dueAtMs": 62096,
+          "unreachable": false,
+          "order": 20
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.11.action",
+          "enteredAtMs": 2095,
+          "elapsedMs": 544,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 45,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.11.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2639,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.11.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.11.action.classifyLandCover#11#1",
+          "invocationId": "invocation.task.11.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.11",
+          "contractId": "tr.11.timeContract",
+          "stateId": "behavior.task.11.action",
+          "activationId": 10,
+          "dueAtMs": 62096,
+          "unreachable": false,
+          "order": 20
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.11.action",
+          "enteredAtMs": 2095,
+          "elapsedMs": 544,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 46,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.12.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2639,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.12.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.12.action.writeObservation#12#1",
+          "invocationId": "invocation.task.12.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.12",
+          "contractId": "tr.12.timeContract",
+          "stateId": "behavior.task.12.action",
+          "activationId": 11,
+          "dueAtMs": 62640,
+          "unreachable": false,
+          "order": 22
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.12.action",
+          "enteredAtMs": 2639,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 47,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.12.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2639,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.12.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.12.action.writeObservation#12#1",
+          "invocationId": "invocation.task.12.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.12",
+          "contractId": "tr.12.timeContract",
+          "stateId": "behavior.task.12.action",
+          "activationId": 11,
+          "dueAtMs": 62640,
+          "unreachable": false,
+          "order": 22
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.12.action",
+          "enteredAtMs": 2639,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.12.action.writeObservation#12#1",
+        "actionInvocationId": "invocation.task.12.action.writeObservation",
+        "actionDeclarationId": "action.writeObservation",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:2639",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.11.action.classifyLandCover#11#1",
+      "candidates:1",
+      "selected:tr.11",
+      "action.requested:run:7:offline:epoch:0:invocation.task.12.action.writeObservation#12#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 48,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.12.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2643,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.12.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.12.action.writeObservation#12#1",
+          "invocationId": "invocation.task.12.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.12",
+          "contractId": "tr.12.timeContract",
+          "stateId": "behavior.task.12.action",
+          "activationId": 11,
+          "dueAtMs": 62640,
+          "unreachable": false,
+          "order": 22
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.12.action",
+          "enteredAtMs": 2639,
+          "elapsedMs": 4,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 49,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.12.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2643,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.12.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.12.action.writeObservation#12#1",
+          "invocationId": "invocation.task.12.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.12",
+          "contractId": "tr.12.timeContract",
+          "stateId": "behavior.task.12.action",
+          "activationId": 11,
+          "dueAtMs": 62640,
+          "unreachable": false,
+          "order": 22
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.12.action",
+          "enteredAtMs": 2639,
+          "elapsedMs": 4,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 50,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.13.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2643,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.13.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.13.action.readRaster#13#1",
+          "invocationId": "invocation.task.13.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.13",
+          "contractId": "tr.13.timeContract",
+          "stateId": "behavior.task.13.action",
+          "activationId": 12,
+          "dueAtMs": 62644,
+          "unreachable": false,
+          "order": 24
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.13.action",
+          "enteredAtMs": 2643,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 51,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.13.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2643,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.13.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.13.action.readRaster#13#1",
+          "invocationId": "invocation.task.13.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.13",
+          "contractId": "tr.13.timeContract",
+          "stateId": "behavior.task.13.action",
+          "activationId": 12,
+          "dueAtMs": 62644,
+          "unreachable": false,
+          "order": 24
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.13.action",
+          "enteredAtMs": 2643,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.13.action.readRaster#13#1",
+        "actionInvocationId": "invocation.task.13.action.readRaster",
+        "actionDeclarationId": "action.readRaster",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:2643",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.12.action.writeObservation#12#1",
+      "candidates:1",
+      "selected:tr.12",
+      "action.requested:run:7:offline:epoch:0:invocation.task.13.action.readRaster#13#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 52,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.13.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2645,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.13.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.13.action.readRaster#13#1",
+          "invocationId": "invocation.task.13.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.13",
+          "contractId": "tr.13.timeContract",
+          "stateId": "behavior.task.13.action",
+          "activationId": 12,
+          "dueAtMs": 62644,
+          "unreachable": false,
+          "order": 24
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.13.action",
+          "enteredAtMs": 2643,
+          "elapsedMs": 2,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 53,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.13.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2645,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.13.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.13.action.readRaster#13#1",
+          "invocationId": "invocation.task.13.action.readRaster",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.13",
+          "contractId": "tr.13.timeContract",
+          "stateId": "behavior.task.13.action",
+          "activationId": 12,
+          "dueAtMs": 62644,
+          "unreachable": false,
+          "order": 24
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.13.action",
+          "enteredAtMs": 2643,
+          "elapsedMs": 2,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 54,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.14.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2645,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.14.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.14.action.prepareTensor#14#1",
+          "invocationId": "invocation.task.14.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.14",
+          "contractId": "tr.14.timeContract",
+          "stateId": "behavior.task.14.action",
+          "activationId": 13,
+          "dueAtMs": 62646,
+          "unreachable": false,
+          "order": 26
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.14.action",
+          "enteredAtMs": 2645,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 55,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.14.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2645,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.14.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.14.action.prepareTensor#14#1",
+          "invocationId": "invocation.task.14.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.14",
+          "contractId": "tr.14.timeContract",
+          "stateId": "behavior.task.14.action",
+          "activationId": 13,
+          "dueAtMs": 62646,
+          "unreachable": false,
+          "order": 26
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.14.action",
+          "enteredAtMs": 2645,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.14.action.prepareTensor#14#1",
+        "actionInvocationId": "invocation.task.14.action.prepareTensor",
+        "actionDeclarationId": "action.prepareTensor",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:2645",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.13.action.readRaster#13#1",
+      "candidates:1",
+      "selected:tr.13",
+      "action.requested:run:7:offline:epoch:0:invocation.task.14.action.prepareTensor#14#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 56,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.14.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2658,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.14.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.14.action.prepareTensor#14#1",
+          "invocationId": "invocation.task.14.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.14",
+          "contractId": "tr.14.timeContract",
+          "stateId": "behavior.task.14.action",
+          "activationId": 13,
+          "dueAtMs": 62646,
+          "unreachable": false,
+          "order": 26
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.14.action",
+          "enteredAtMs": 2645,
+          "elapsedMs": 13,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 57,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.14.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2658,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.14.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.14.action.prepareTensor#14#1",
+          "invocationId": "invocation.task.14.action.prepareTensor",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.14",
+          "contractId": "tr.14.timeContract",
+          "stateId": "behavior.task.14.action",
+          "activationId": 13,
+          "dueAtMs": 62646,
+          "unreachable": false,
+          "order": 26
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.14.action",
+          "enteredAtMs": 2645,
+          "elapsedMs": 13,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 58,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.15.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2658,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.15.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.15.action.classifyLandCover#15#1",
+          "invocationId": "invocation.task.15.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.15",
+          "contractId": "tr.15.timeContract",
+          "stateId": "behavior.task.15.action",
+          "activationId": 14,
+          "dueAtMs": 62659,
+          "unreachable": false,
+          "order": 28
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.15.action",
+          "enteredAtMs": 2658,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 59,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.15.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 2658,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.15.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.15.action.classifyLandCover#15#1",
+          "invocationId": "invocation.task.15.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.15",
+          "contractId": "tr.15.timeContract",
+          "stateId": "behavior.task.15.action",
+          "activationId": 14,
+          "dueAtMs": 62659,
+          "unreachable": false,
+          "order": 28
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.15.action",
+          "enteredAtMs": 2658,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.15.action.classifyLandCover#15#1",
+        "actionInvocationId": "invocation.task.15.action.classifyLandCover",
+        "actionDeclarationId": "action.classifyLandCover",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:2658",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.14.action.prepareTensor#14#1",
+      "candidates:1",
+      "selected:tr.14",
+      "action.requested:run:7:offline:epoch:0:invocation.task.15.action.classifyLandCover#15#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 60,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.15.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3232,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.15.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.15.action.classifyLandCover#15#1",
+          "invocationId": "invocation.task.15.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.15",
+          "contractId": "tr.15.timeContract",
+          "stateId": "behavior.task.15.action",
+          "activationId": 14,
+          "dueAtMs": 62659,
+          "unreachable": false,
+          "order": 28
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.15.action",
+          "enteredAtMs": 2658,
+          "elapsedMs": 574,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 61,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.15.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3232,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.15.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.15.action.classifyLandCover#15#1",
+          "invocationId": "invocation.task.15.action.classifyLandCover",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [
+        {
+          "transitionId": "tr.15",
+          "contractId": "tr.15.timeContract",
+          "stateId": "behavior.task.15.action",
+          "activationId": 14,
+          "dueAtMs": 62659,
+          "unreachable": false,
+          "order": 28
+        }
+      ],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.15.action",
+          "enteredAtMs": 2658,
+          "elapsedMs": 574,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 62,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.16.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3232,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.16.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.16.action.writeObservation#16#1",
+          "invocationId": "invocation.task.16.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.16.action",
+          "enteredAtMs": 3232,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 63,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.16.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3232,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.16.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.16.action.writeObservation#16#1",
+          "invocationId": "invocation.task.16.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.16.action",
+          "enteredAtMs": 3232,
+          "elapsedMs": 0,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [
+      {
+        "kind": "MissionActionCommand",
+        "version": "vhp-mission-action-command-v0.1",
+        "occurrenceId": "run:7:offline:epoch:0:invocation.task.16.action.writeObservation#16#1",
+        "actionInvocationId": "invocation.task.16.action.writeObservation",
+        "actionDeclarationId": "action.writeObservation",
+        "attempt": 1,
+        "parameters": []
+      }
+    ],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:3232",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.15.action.classifyLandCover#15#1",
+      "candidates:1",
+      "selected:tr.15",
+      "action.requested:run:7:offline:epoch:0:invocation.task.16.action.writeObservation#16#1"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "time_command",
+    "sequence": 64,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.16.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3236,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.16.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.16.action.writeObservation#16#1",
+          "invocationId": "invocation.task.16.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.16.action",
+          "enteredAtMs": 3232,
+          "elapsedMs": 4,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "push_input",
+    "sequence": 65,
+    "missionStatus": "running",
+    "activeStateId": "behavior.task.16.action",
+    "terminal": false,
+    "pending": 1,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3236,
+      "paused": false,
+      "terminal": false,
+      "finalStatus": "running",
+      "activeStateId": "behavior.task.16.action",
+      "pendingActions": 1,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [
+        {
+          "occurrenceId": "run:7:offline:epoch:0:invocation.task.16.action.writeObservation#16#1",
+          "invocationId": "invocation.task.16.action.writeObservation",
+          "attempt": 1,
+          "timeoutDueAtMs": 0
+        }
+      ],
+      "timers": [],
+      "contractExpiries": [],
+      "taskObservations": [
+        {
+          "stateId": "behavior.task.16.action",
+          "enteredAtMs": 3232,
+          "elapsedMs": 4,
+          "minimumMs": 0,
+          "maximumMs": null,
+          "minimumSatisfied": true,
+          "maximumViolated": false
+        }
+      ]
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "advance",
+    "sequence": 66,
+    "missionStatus": "completed",
+    "activeStateId": "final.phase.phase.0.complete",
+    "terminal": true,
+    "pending": 0,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3236,
+      "paused": false,
+      "terminal": true,
+      "finalStatus": "completed",
+      "activeStateId": "final.phase.phase.0.complete",
+      "pendingActions": 0,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [],
+      "timers": [],
+      "contractExpiries": [],
+      "taskObservations": []
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "drain_output",
+    "sequence": 67,
+    "missionStatus": "completed",
+    "activeStateId": "final.phase.phase.0.complete",
+    "terminal": true,
+    "pending": 0,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3236,
+      "paused": false,
+      "terminal": true,
+      "finalStatus": "completed",
+      "activeStateId": "final.phase.phase.0.complete",
+      "pendingActions": 0,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [],
+      "timers": [],
+      "contractExpiries": [],
+      "taskObservations": []
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [
+      "temporal.clock.ADVANCE:offline:0:3236",
+      "action.succeeded:run:7:offline:epoch:0:invocation.task.16.action.writeObservation#16#1",
+      "candidates:1",
+      "selected:transition.phase.phase.0.complete.0",
+      "mission.completed"
+    ],
+    "diagnostics": []
+  },
+  {
+    "version": "vhp-mission-live-session-result-v0.2-r1",
+    "ok": true,
+    "sessionHandle": 1,
+    "operation": "destroy",
+    "sequence": 68,
+    "missionStatus": "completed",
+    "activeStateId": "final.phase.phase.0.complete",
+    "terminal": true,
+    "pending": 0,
+    "temporalState": {
+      "enabled": true,
+      "bound": true,
+      "missionId": "mission.landcover.n16",
+      "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+      "runId": "offline",
+      "epoch": 0,
+      "missionTimeMs": 3236,
+      "paused": false,
+      "terminal": true,
+      "finalStatus": "completed",
+      "activeStateId": "final.phase.phase.0.complete",
+      "pendingActions": 0,
+      "bufferedInputs": 0,
+      "scheduledRetries": [],
+      "pendingActionDetails": [],
+      "timers": [],
+      "contractExpiries": [],
+      "taskObservations": []
+    },
+    "outputs": [],
+    "actionOutcomes": [],
+    "traceDelta": [],
+    "diagnostics": []
+  }
+]

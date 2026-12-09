@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "article-unified-exact-environment-v0.3",
+  "variant": "SAFE",
+  "profile": "BOUNDED_ACYCLIC_STATIC_TASK_COMPLETION_WINDOWS",
+  "schedule": [
+    {
+      "taskId": "behavior.task.1.action",
+      "invocationId": "invocation.task.1.action.inspect",
+      "enteredAtMs": 0,
+      "readyAtMs": 3,
+      "exitAtMs": 3,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.2.action",
+      "invocationId": "invocation.task.2.action.inspect",
+      "enteredAtMs": 3,
+      "readyAtMs": 6,
+      "exitAtMs": 6,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.3.action",
+      "invocationId": "invocation.task.3.action.inspect",
+      "enteredAtMs": 6,
+      "readyAtMs": 9,
+      "exitAtMs": 9,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.4.action",
+      "invocationId": "invocation.task.4.action.inspect",
+      "enteredAtMs": 9,
+      "readyAtMs": 12,
+      "exitAtMs": 12,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.5.action",
+      "invocationId": "invocation.task.5.action.inspect",
+      "enteredAtMs": 12,
+      "readyAtMs": 15,
+      "exitAtMs": 15,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.6.action",
+      "invocationId": "invocation.task.6.action.inspect",
+      "enteredAtMs": 15,
+      "readyAtMs": 18,
+      "exitAtMs": 18,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.7.action",
+      "invocationId": "invocation.task.7.action.inspect",
+      "enteredAtMs": 18,
+      "readyAtMs": 21,
+      "exitAtMs": 21,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.8.action",
+      "invocationId": "invocation.task.8.action.inspect",
+      "enteredAtMs": 21,
+      "readyAtMs": 24,
+      "exitAtMs": 24,
+      "minimumMs": 0,
+      "maximumMs": null
+    }
+  ],
+  "stopAtMs": 24,
+  "horizonMs": 26,
+  "runId": "article-v03",
+  "observation": "ADVANCE_THEN_STEP_EACH_INTEGER_MS",
+  "missionClock": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01@0.1.0"
+}

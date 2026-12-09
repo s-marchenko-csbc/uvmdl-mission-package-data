@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "subjectSha256": "05defc60e562ca15d0554c8377ffaf9abf5db7f7f15ea457b379d72e2321e3c2",
+  "gates": {
+    "STRUCTURAL": true,
+    "SUBJECT": true,
+    "BINARY_QUALIFIED": true,
+    "ROCQ_LOCAL": true,
+    "ROCQ_SUBJECT": true,
+    "UPPAAL_LOCAL": true,
+    "UPPAAL_SUBJECT": true,
+    "SOURCE_REFINEMENT": true,
+    "ARTIFACT_REFINEMENT": true,
+    "RUNTIME_EQUAL": true,
+    "BROWSER_ACTUAL": true,
+    "REQUIREMENT_CONFORMANCE": true
+  },
+  "sourceClosureSha256": "bc6463005ec642272e1bb51e885764b4ecac4c63ec0b45af0094391b446b5273",
+  "missionPackageProfile": "ARTICLE-UNIFIED-SCRIPT-ACQUISITION-V03",
+  "independentRequirementsSha256": "86fdf3c10ee301a10d5e8d8077cfbc6f1b7c1ac3f3401635446a6ddfc5b379ae"
+}

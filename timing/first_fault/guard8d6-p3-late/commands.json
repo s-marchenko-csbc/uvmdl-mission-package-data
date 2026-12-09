@@ -1,0 +1,272 @@
+{
+  "commands": [
+    {
+      "kind": "MissionTimeCommand",
+      "command": "BIND",
+      "missionTimeMs": 0,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 1,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 2,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 3,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": [
+        {
+          "kind": "ActionResultOccurrence",
+          "id": "run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+          "outcome": "succeeded",
+          "logicalStep": 3
+        }
+      ]
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 4,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 5,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 6,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": [
+        {
+          "kind": "ActionResultOccurrence",
+          "id": "run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1",
+          "outcome": "succeeded",
+          "logicalStep": 6
+        }
+      ]
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 7,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 8,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 9,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": [
+        {
+          "kind": "ActionResultOccurrence",
+          "id": "run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1",
+          "outcome": "succeeded",
+          "logicalStep": 9
+        }
+      ]
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 10,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 11,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 12,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 13,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 14,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 15,
+      "missionId": "mission.scientific.guard8d6",
+      "canonicalSourceDigest": "8EBE2D58CA8C6063753440966898ACAD9D4F8EE4C730534770E06D9EA6ECCE35",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": [
+        {
+          "kind": "ActionResultOccurrence",
+          "id": "run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1",
+          "outcome": "succeeded",
+          "logicalStep": 15
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+variant,expected_valid,configurations,G0_rejected,G1_rejected,G2_rejected
+EARLY,true,6,0,0,0
+SAFE,true,6,0,0,0
+UPPER,true,6,0,0,0
+SOURCE_ACTION,false,6,6,6,6
+CANONICAL_ACTION,false,6,6,6,6
+ARTIFACT_ACTION,false,6,0,6,6
+LATE,false,6,6,6,6
+STALE_ROCQ,false,6,0,6,6
+STALE_UPPAAL,false,6,0,6,6
+SOURCE_BRANCH,false,2,0,0,2

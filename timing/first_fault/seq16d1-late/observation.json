@@ -1,0 +1,14 @@
+{
+  "dataset": "unified-20261122-r01",
+  "id": "seq16d1-late",
+  "group": "b35989b090b899458334",
+  "repetition": 0,
+  "artifactSha256": "a482d2e1005657f10274948ea7431133c22640a2bad2b88e673a557b7ae5886b",
+  "commandsSha256": "ef6f54021d89bcd050be85a548fa96b0f9df771ba8c88aef1f59c0dbf68bd29e",
+  "actualVerifierTimestampMs": 6,
+  "actualNativeFaultTimestampMs": 6,
+  "conformant": true,
+  "rawResultsRetained": true,
+  "actualBrowserVersion": "157.0.8103.79",
+  "additionalPublicationAttempts": 0
+}

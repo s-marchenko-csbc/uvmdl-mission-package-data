@@ -1,0 +1,16 @@
+{
+  "baseStatus": "PASS",
+  "moduleName": "Experiment_48",
+  "subjectSha256": "f4d5ce47899dd93610f6cd1d109116a206f6ee77d07dab45a437d5a5b73b0dd6",
+  "proof": {
+    "path": "proof/Experiment_48.v",
+    "sha256": "b47d298d4eef75fd4c52fa69f812ebd193a3546f052dfc8cc222ca9e3012ed45"
+  },
+  "compile": {
+    "path": "proof/compile.json"
+  },
+  "checker": {
+    "path": "proof/checker.json"
+  },
+  "actualRocqInvoked": true
+}

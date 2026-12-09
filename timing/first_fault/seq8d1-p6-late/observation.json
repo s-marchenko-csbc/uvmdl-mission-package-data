@@ -1,0 +1,14 @@
+{
+  "dataset": "position-20261122-r01",
+  "id": "seq8d1-p6-late",
+  "group": "e68a519d7793d7d7fb4d",
+  "repetition": 0,
+  "artifactSha256": "44c324140cdf46bb71e9ee2dee7c85d433189bbc088309ca5f3f031376113936",
+  "commandsSha256": "3ead38f5564576b035ae29ac8ba3305e6f7e394278f217009ea10fee74834efa",
+  "actualVerifierTimestampMs": 24,
+  "actualNativeFaultTimestampMs": 24,
+  "conformant": true,
+  "rawResultsRetained": true,
+  "actualBrowserVersion": "157.0.8103.79",
+  "additionalPublicationAttempts": 0
+}

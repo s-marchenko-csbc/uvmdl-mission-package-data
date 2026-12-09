@@ -1,0 +1,427 @@
+{
+  "schemaVersion": "web-mission-draft-v0.1",
+  "mission": {
+    "semanticId": "mission.scientific.guard8d6",
+    "name": "guard8d6",
+    "profiles": [
+      {
+        "profileId": "profile.article.abstract-actions",
+        "versionConstraint": "=0.2.0",
+        "required": true
+      },
+      {
+        "profileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+        "versionConstraint": "=0.1.0",
+        "required": true
+      }
+    ]
+  },
+  "domain": {
+    "mode": "SINGLE_DOMAIN",
+    "allowedPlatformKinds": [
+      "Ground"
+    ]
+  },
+  "globalSettings": {
+    "general": {
+      "operator": "",
+      "profile": "authoring-full-0.8.1-alpha"
+    },
+    "time": {
+      "timezone": "UTC",
+      "syntheticClock": true
+    },
+    "logging": {
+      "level": "info"
+    }
+  },
+  "hybridIntelligentControl": {
+    "enabled": false
+  },
+  "actionDeclarations": [
+    {
+      "id": "action.inspect",
+      "name": "Inspect",
+      "sourceOrder": 0,
+      "outcomes": [
+        {
+          "id": "action.inspect.succeeded",
+          "name": "Succeeded",
+          "outcomeKind": "Succeeded",
+          "sourceOrder": 0
+        }
+      ]
+    },
+    {
+      "id": "action.alt",
+      "name": "Alternative",
+      "sourceOrder": 1,
+      "outcomes": [
+        {
+          "id": "action.alt.succeeded",
+          "name": "Succeeded",
+          "outcomeKind": "Succeeded",
+          "sourceOrder": 0
+        }
+      ]
+    }
+  ],
+  "missionVariables": [],
+  "eventDefinitions": [],
+  "assurance": {
+    "policies": []
+  },
+  "experiments": {
+    "entities": [],
+    "results": []
+  },
+  "perceptionEvidence": {
+    "authoring": {
+      "perceptionModels": [],
+      "targetClasses": [],
+      "observationSchemas": [],
+      "calibrationProfiles": [],
+      "perceptionBindings": [],
+      "evidenceTypes": [],
+      "uncertaintyDescriptors": []
+    },
+    "runtimeResults": []
+  },
+  "resourceAssignments": {
+    "schemaVersion": "web-resource-assignments-v0.1",
+    "stageAssignments": []
+  },
+  "missionComponents": {
+    "schemaVersion": "web-mission-components-v0.1",
+    "instances": [],
+    "customDefinitions": []
+  },
+  "missionPlatformPool": [],
+  "graph": {
+    "markers": [
+      {
+        "id": "start.mission",
+        "kind": "start",
+        "name": "Start",
+        "sourceOrder": 0
+      },
+      {
+        "id": "end.mission",
+        "kind": "end",
+        "name": "End",
+        "sourceOrder": 1
+      }
+    ],
+    "phases": [
+      {
+        "id": "phase.0",
+        "name": "Level 0",
+        "level": "strategic",
+        "sourceOrder": 0
+      },
+      {
+        "id": "phase.1",
+        "name": "Level 1",
+        "level": "tactical",
+        "sourceOrder": 1,
+        "parentPhaseId": "phase.0"
+      },
+      {
+        "id": "phase.2",
+        "name": "Level 2",
+        "level": "tactical",
+        "sourceOrder": 2,
+        "parentPhaseId": "phase.1"
+      },
+      {
+        "id": "phase.3",
+        "name": "Level 3",
+        "level": "tactical",
+        "sourceOrder": 3,
+        "parentPhaseId": "phase.2"
+      },
+      {
+        "id": "phase.4",
+        "name": "Level 4",
+        "level": "tactical",
+        "sourceOrder": 4,
+        "parentPhaseId": "phase.3"
+      },
+      {
+        "id": "phase.5",
+        "name": "Level 5",
+        "level": "operational",
+        "sourceOrder": 5,
+        "parentPhaseId": "phase.4"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "task.1",
+        "name": "Task 1",
+        "phaseId": "phase.5",
+        "primaryActionRef": "action.inspect",
+        "platformRequirements": [],
+        "sourceOrder": 0
+      },
+      {
+        "id": "task.2",
+        "name": "Task 2",
+        "phaseId": "phase.5",
+        "primaryActionRef": "action.inspect",
+        "platformRequirements": [],
+        "sourceOrder": 1
+      },
+      {
+        "id": "task.3",
+        "name": "Task 3",
+        "phaseId": "phase.5",
+        "primaryActionRef": "action.inspect",
+        "platformRequirements": [],
+        "sourceOrder": 2
+      },
+      {
+        "id": "task.4",
+        "name": "Task 4",
+        "phaseId": "phase.5",
+        "primaryActionRef": "action.inspect",
+        "platformRequirements": [],
+        "sourceOrder": 3
+      },
+      {
+        "id": "task.5",
+        "name": "Task 5",
+        "phaseId": "phase.5",
+        "primaryActionRef": "action.inspect",
+        "platformRequirements": [],
+        "sourceOrder": 4
+      },
+      {
+        "id": "task.6",
+        "name": "Task 6",
+        "phaseId": "phase.5",
+        "primaryActionRef": "action.inspect",
+        "platformRequirements": [],
+        "sourceOrder": 5
+      },
+      {
+        "id": "task.7",
+        "name": "Task 7",
+        "phaseId": "phase.5",
+        "primaryActionRef": "action.inspect",
+        "platformRequirements": [],
+        "sourceOrder": 6
+      },
+      {
+        "id": "task.8",
+        "name": "Task 8",
+        "phaseId": "phase.5",
+        "primaryActionRef": "action.inspect",
+        "platformRequirements": [],
+        "sourceOrder": 7
+      }
+    ],
+    "transitions": [
+      {
+        "id": "tr.0",
+        "sourceId": "start.mission",
+        "sourceTaskId": "start.mission",
+        "targetId": "task.1",
+        "targetTaskId": "task.1",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 0
+      },
+      {
+        "id": "tr.1",
+        "sourceId": "task.1",
+        "sourceTaskId": "task.1",
+        "targetId": "task.2",
+        "targetTaskId": "task.2",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 1,
+        "timeContractV01": {
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        },
+        "guard": {
+          "kind": "literal",
+          "valueType": "boolean",
+          "value": true
+        }
+      },
+      {
+        "id": "tr.2",
+        "sourceId": "task.2",
+        "sourceTaskId": "task.2",
+        "targetId": "task.3",
+        "targetTaskId": "task.3",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 2,
+        "timeContractV01": {
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "id": "tr.3",
+        "sourceId": "task.3",
+        "sourceTaskId": "task.3",
+        "targetId": "task.4",
+        "targetTaskId": "task.4",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 3,
+        "timeContractV01": {
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "id": "tr.4",
+        "sourceId": "task.4",
+        "sourceTaskId": "task.4",
+        "targetId": "task.5",
+        "targetTaskId": "task.5",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 4,
+        "timeContractV01": {
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "id": "tr.5",
+        "sourceId": "task.5",
+        "sourceTaskId": "task.5",
+        "targetId": "task.6",
+        "targetTaskId": "task.6",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 5,
+        "timeContractV01": {
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "id": "tr.6",
+        "sourceId": "task.6",
+        "sourceTaskId": "task.6",
+        "targetId": "task.7",
+        "targetTaskId": "task.7",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 6,
+        "timeContractV01": {
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "id": "tr.7",
+        "sourceId": "task.7",
+        "sourceTaskId": "task.7",
+        "targetId": "task.8",
+        "targetTaskId": "task.8",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 7,
+        "timeContractV01": {
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "deadlineMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      },
+      {
+        "id": "tr.8",
+        "sourceId": "task.8",
+        "sourceTaskId": "task.8",
+        "targetId": "end.mission",
+        "targetTaskId": "end.mission",
+        "kind": "completion",
+        "priority": 0,
+        "sourceOrder": 8
+      },
+      {
+        "id": "tr.bypass",
+        "sourceId": "task.1",
+        "sourceTaskId": "task.1",
+        "targetId": "task.3",
+        "targetTaskId": "task.3",
+        "kind": "completion",
+        "priority": 1,
+        "sourceOrder": 9,
+        "guard": {
+          "kind": "literal",
+          "valueType": "boolean",
+          "value": false
+        },
+        "timeContractV01": {
+          "minimumElapsedMs": 2,
+          "maximumElapsedMs": 5,
+          "timeoutPolicy": "Fault"
+        }
+      }
+    ],
+    "parallelRegions": [],
+    "layout": {
+      "nodes": {
+        "start.mission": {
+          "x": 60,
+          "y": 80,
+          "z": 0
+        },
+        "end.mission": {
+          "x": 760,
+          "y": 80,
+          "z": 0
+        }
+      },
+      "collapsedPhases": []
+    }
+  },
+  "mapData": {
+    "assets": [],
+    "catalog": {
+      "entities": []
+    }
+  },
+  "verification": {
+    "schemaVersion": "web-verification-state-v0.1",
+    "stages": [
+      {
+        "stageId": "draft-structure",
+        "status": "not-run",
+        "inputStateSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "verifierId": "web.draft.structure",
+        "verifierVersion": "0.1",
+        "errorCount": 0,
+        "warningCount": 0,
+        "confirmationStatus": "unconfirmed"
+      }
+    ]
+  },
+  "migration": {
+    "createdWith": "WEB-VS-01B",
+    "schemaHistory": [
+      "web-mission-draft-v0.1"
+    ]
+  }
+}

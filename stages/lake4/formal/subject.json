@@ -1,0 +1,13 @@
+{
+  "case": "lake4",
+  "missionId": "mission.landcover.n4",
+  "executableIrDigest": "E4DBCCF8CF5A7D5E6CC9CC80E7A0BAAB1AE9EBAE15A954790840DC5CF8409F18",
+  "canonicalSourceDigest": "8488EA82FC062FE05432BC5B6DFB185CBF3E1B699F35C4D64CA1B035A8DAF82A",
+  "canonicalSha256": "5a81395a087f6d689d9ba3f46f1fbff508ccd719f57cd09fa59484e98aa87308",
+  "executableSha256": "dae5444006f28d4f2931b15f0b7add18f80f34b97741be401bee0d6bff261279",
+  "configurationSha256": "2c45639dbd90bb63daecec17319b8b530c738f011f61447ad5baf1e51fb1c413",
+  "modelSha256": "167cdd2e055d4b257ffa58de83bb67d6c8f51c5f11e2e1e4315d1c7c8d54ec0f",
+  "rasterSha256": "73078e5e21aad777121d7e07372a2f99e3a8f1c1ba7906e8f64678de54b177d5",
+  "requirementsSha256": "810f62b09bb9ef22512fad5940722f60a19c9795b71aab757bafe3fd33175c13",
+  "scheduleSha256": "7578fb621bf45bfe69f6ab554f0bdf4987d6065dedd5bc3931f7d8023b9a6851"
+}

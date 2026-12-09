@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bound subject 9c6bb090c0443c73f6f4d917be59bbec750ba92a440f39c231199775d68a2fa6 -->
+<nta><declaration>const int N=8; const int H=29;
+const int READY[N]={6,9,12,15,18,21,24,27};
+const int ENTER[N]={0,6,9,12,15,18,21,24};
+const int LOWER[N]={2,2,2,2,2,2,2,0};
+const int UPPER[N]={5,5,5,5,5,5,5,30};
+int[0,H] now=0; int[0,N-1] index=0; bool done=false, failed=false; clock quantum;
+bool expired(){return now&gt;ENTER[index]+UPPER[index];}
+bool complete(){return now&gt;=READY[index] &amp;&amp; now&gt;=ENTER[index]+LOWER[index] &amp;&amp; !expired();}</declaration><template><name>Mission</name><location id="wait"><name>Waiting</name><label kind="invariant">quantum&lt;=1</label></location><location id="dispatch"><name>Dispatch</name><committed/></location><location id="done"><name>Done</name></location><location id="fault"><name>Fault</name></location><init ref="wait"/><transition><source ref="wait"/><target ref="dispatch"/><label kind="guard">quantum==1 &amp;&amp; now&lt;H</label><label kind="assignment">now=now+1, quantum=0</label></transition><transition><source ref="dispatch"/><target ref="fault"/><label kind="guard">expired()</label><label kind="assignment">failed=true</label></transition><transition><source ref="dispatch"/><target ref="done"/><label kind="guard">index==N-1 &amp;&amp; complete()</label><label kind="assignment">done=true</label></transition><transition><source ref="dispatch"/><target ref="wait"/><label kind="guard">index&lt;N-1 &amp;&amp; complete()</label><label kind="assignment">index=index+1</label></transition><transition><source ref="dispatch"/><target ref="wait"/><label kind="guard">!expired() &amp;&amp; !complete()</label></transition></template><system>system Mission;</system></nta>

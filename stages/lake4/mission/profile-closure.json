@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "uvmdl-mission-profile-closure-v0.1",
+  "closureStatus": "COMPLETE",
+  "compatibilityStatus": "NOT_APPLICABLE",
+  "selected": [
+    {
+      "profileId": "profile.article.land-cover",
+      "profileVersion": "1.0.0",
+      "profileTypeId": "uvmdl.article.raster-inference",
+      "sha256": "ff428b9cbd5e518cfe5187e081a76dae8b82298d9af3f3d9873d6f2326fba579",
+      "relativePath": "profiles/land-cover.json"
+    }
+  ],
+  "compatibilityPairs": [],
+  "missionTimeAuthority": {
+    "profileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+    "profileVersion": "0.1.0",
+    "resolution": "VALIDATED_SEPARATELY"
+  },
+  "diagnostics": []
+}

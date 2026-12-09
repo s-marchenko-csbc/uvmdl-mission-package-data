@@ -1,0 +1,23 @@
+{
+  "checkedModules": [
+    "MissionFacts",
+    "MissionObligations",
+    "Experiment_37",
+    "Experiment_38",
+    "Experiment_39",
+    "Experiment_40",
+    "Experiment_43",
+    "Experiment_44",
+    "Experiment_45"
+  ],
+  "invocation": {
+    "exit": 0,
+    "error": null,
+    "stdout": "",
+    "stderr": "",
+    "durationMs": 27758.985199999996
+  },
+  "baseCanonicalSha256": "db2bbe386aa078186305a69207a1d27865cd572d05e5bcf55b6b7706deb5a161",
+  "fullRecursive": true,
+  "admitOrNorecUsed": false
+}

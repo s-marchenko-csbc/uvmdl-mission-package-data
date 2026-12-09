@@ -1,0 +1,14 @@
+{
+  "dataset": "unified-20261122-r01",
+  "id": "nested8d3-late",
+  "group": "25158265a800cd842398",
+  "repetition": 0,
+  "artifactSha256": "9845b1f59a42c3b037238a8933ffdfc7805499e1d233b523deaee934a4ce69fe",
+  "commandsSha256": "4b28a6a753893ac994c054cea7e067311c3c551ffdfbfdc648a867c184b86380",
+  "actualVerifierTimestampMs": 6,
+  "actualNativeFaultTimestampMs": 6,
+  "conformant": true,
+  "rawResultsRetained": true,
+  "actualBrowserVersion": "157.0.8103.79",
+  "additionalPublicationAttempts": 0
+}

@@ -1,0 +1,42 @@
+{
+  "schedule": [
+    {
+      "taskId": "behavior.task.1.action",
+      "invocationId": "invocation.task.1.action.readRaster",
+      "enteredAtMs": 0,
+      "readyAtMs": 60,
+      "exitAtMs": 60,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.2.action",
+      "invocationId": "invocation.task.2.action.prepareTensor",
+      "enteredAtMs": 60,
+      "readyAtMs": 94,
+      "exitAtMs": 94,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.3.action",
+      "invocationId": "invocation.task.3.action.classifyLandCover",
+      "enteredAtMs": 94,
+      "readyAtMs": 1269,
+      "exitAtMs": 1269,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.4.action",
+      "invocationId": "invocation.task.4.action.writeObservation",
+      "enteredAtMs": 1269,
+      "readyAtMs": 1272,
+      "exitAtMs": 1272,
+      "minimumMs": 0,
+      "maximumMs": null
+    }
+  ],
+  "horizonMs": 1274,
+  "origin": "Monotonic completion times from a separate handler-driven reference execution; the packaged host chooses its own times at run time."
+}

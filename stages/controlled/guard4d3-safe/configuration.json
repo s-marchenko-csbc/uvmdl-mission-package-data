@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "article-unified-exact-environment-v0.3",
+  "variant": "SAFE",
+  "profile": "BOUNDED_ACYCLIC_STATIC_TASK_COMPLETION_WINDOWS",
+  "schedule": [
+    {
+      "taskId": "behavior.task.1.action",
+      "invocationId": "invocation.task.1.action.inspect",
+      "enteredAtMs": 0,
+      "readyAtMs": 3,
+      "exitAtMs": 3,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.2.action",
+      "invocationId": "invocation.task.2.action.inspect",
+      "enteredAtMs": 3,
+      "readyAtMs": 6,
+      "exitAtMs": 6,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.3.action",
+      "invocationId": "invocation.task.3.action.inspect",
+      "enteredAtMs": 6,
+      "readyAtMs": 9,
+      "exitAtMs": 9,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.4.action",
+      "invocationId": "invocation.task.4.action.inspect",
+      "enteredAtMs": 9,
+      "readyAtMs": 12,
+      "exitAtMs": 12,
+      "minimumMs": 0,
+      "maximumMs": null
+    }
+  ],
+  "stopAtMs": 12,
+  "horizonMs": 14,
+  "runId": "article-v03",
+  "observation": "ADVANCE_THEN_STEP_EACH_INTEGER_MS",
+  "missionClock": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01@0.1.0"
+}

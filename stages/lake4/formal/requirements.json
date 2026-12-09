@@ -1,0 +1,14 @@
+{
+  "requiredTaskIds": [
+    "behavior.task.1.action",
+    "behavior.task.2.action",
+    "behavior.task.3.action",
+    "behavior.task.4.action"
+  ],
+  "requiredActions": [
+    "action.readRaster",
+    "action.prepareTensor",
+    "action.classifyLandCover",
+    "action.writeObservation"
+  ]
+}

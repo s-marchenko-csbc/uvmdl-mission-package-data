@@ -1,0 +1,377 @@
+{
+  "packageId": "landcover.lake16",
+  "schemaVersion": "vhp-process-v0.1",
+  "materializationStatus": "MATERIALIZED",
+  "missionCanonical": {
+    "artifactId": "resource.mission-authoring.json",
+    "kind": "CANONICAL_DOCUMENT",
+    "path": "mission/authoring.json",
+    "sha256": "FF623E23E343E45F2D81D0C10DD50B7A4E3177EBFD39F0D5DB6F343E4DBE6C34",
+    "sizeBytes": 120353
+  },
+  "exactConfiguration": {
+    "artifactId": "resource.config.json",
+    "kind": "ASSIGNMENT_RESULT",
+    "path": "config.json",
+    "sha256": "4D40255EED93F8812FBF97A1F0861EEBAE574156CCB53A15E95EDC204D1FB996",
+    "sizeBytes": 3115
+  },
+  "requiredEvidence": [
+    {
+      "artifactId": "resource.evidence-reference.json",
+      "kind": "CONFORMANCE_REPORT",
+      "path": "evidence/reference.json",
+      "sha256": "28C4D34C120A8881B45FDCE6E4AF4203E0B1949C8B3E190F4622F059F27C9FBA",
+      "sizeBytes": 2656
+    },
+    {
+      "artifactId": "resource.formal-rocq.json",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/rocq.json",
+      "sha256": "12ACCED2C3C31EDAF584DC711E1DCF3F883DB18412A82F4D941E42FB35C3E3CB",
+      "sizeBytes": 862
+    },
+    {
+      "artifactId": "resource.formal-uppaal.json",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/uppaal.json",
+      "sha256": "0C41FD8002E298F33D91F2F964F6BEFCC69DD54EBF1A262185875E5D8607DDF6",
+      "sizeBytes": 1510914
+    }
+  ],
+  "artifacts": [
+    {
+      "artifactId": "resource.README.txt",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "README.txt",
+      "sha256": "5FEBAB3A003E06D8F874320EC03C4E9D3B82E1D878AAABC860FA97C30EF057C8",
+      "sizeBytes": 1586
+    },
+    {
+      "artifactId": "resource.evidence-manifest.schema.json",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "evidence/manifest.schema.json",
+      "sha256": "5F86DCBB18E0FB8642B07F1F1B1BE5E5CF199D71FDFA4DA20E15BA917FCD582E",
+      "sizeBytes": 1913
+    },
+    {
+      "artifactId": "resource.evidence-model-provenance.json",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "evidence/model-provenance.json",
+      "sha256": "DF8355C84890D4AF7FC87B4FF9225E9ABC148740C55A1D100C33CCA776337A73",
+      "sizeBytes": 1323
+    },
+    {
+      "artifactId": "resource.evidence-protocol.json",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "evidence/protocol.json",
+      "sha256": "B5D0ACB707D7EF15EC27483EAC9948007E031311D2770502E74BD616DB35A9AC",
+      "sizeBytes": 1216
+    },
+    {
+      "artifactId": "resource.evidence-windows-imports.json",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "evidence/windows-imports.json",
+      "sha256": "DCEF923581A0F98E22576749E444D59B00540E63D016E36BFC19521C01A922F9",
+      "sizeBytes": 698
+    },
+    {
+      "artifactId": "resource.formal-ConcreteSurvey.v",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/ConcreteSurvey.v",
+      "sha256": "941FD60C7B2F6D27DC33F9015EE60E93B3CA728AE8CFBA530163A2BF8F6C3544",
+      "sizeBytes": 2439
+    },
+    {
+      "artifactId": "resource.formal-MissionFacts.v",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/MissionFacts.v",
+      "sha256": "AD73E1F6D92E36F7322DB06271AC3579505CBB4C54169BE23E82F1255C6A868B",
+      "sizeBytes": 4848
+    },
+    {
+      "artifactId": "resource.formal-MissionObligations.v",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/MissionObligations.v",
+      "sha256": "E9741E9A917B09AD0CF682453F36141D3CF589D8B1699901B09CA4F5E95533B8",
+      "sizeBytes": 921
+    },
+    {
+      "artifactId": "resource.formal-mission.xml",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/mission.xml",
+      "sha256": "D1ABDED0A908A838569E6B16CAB33810AC73555F5D829A0078D83A47458F24AF",
+      "sizeBytes": 1977
+    },
+    {
+      "artifactId": "resource.formal-properties.q",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/properties.q",
+      "sha256": "B7F4BCD124598AA692C59ADEDE155213A0ECCDA73BAD903F01F78494CFBDB982",
+      "sizeBytes": 136
+    },
+    {
+      "artifactId": "resource.formal-reference-schedule.json",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/reference-schedule.json",
+      "sha256": "74BDE1C8182399A6FDAA05DDC4FCD6354883F3EB42546A94BEF66FCB11F8255E",
+      "sizeBytes": 4077
+    },
+    {
+      "artifactId": "resource.formal-requirements.json",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/requirements.json",
+      "sha256": "75C14CBB7F61D7EB8ED6B93AA2546FB69B2F5AA961A4638B1E243C28FCC0C3FF",
+      "sizeBytes": 1008
+    },
+    {
+      "artifactId": "resource.formal-subject.json",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "formal/subject.json",
+      "sha256": "6C7368410424B64BFF46B4076E302D1598998036AD952B6E9CECF15C9A92CF1F",
+      "sizeBytes": 873
+    },
+    {
+      "artifactId": "resource.host-actions.cjs",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "host/actions.cjs",
+      "sha256": "16C57DE28ED8640457CBE3F2B069AF41F8BF59EAC8AEC0E4C1AFAB0AECE86AF8",
+      "sizeBytes": 4750
+    },
+    {
+      "artifactId": "resource.host-integrity.cjs",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "host/integrity.cjs",
+      "sha256": "C8C5BF8297C65ACE11D22C1E3CA62764AC695460DF3DC4429328F82935DEB9B9",
+      "sizeBytes": 2094
+    },
+    {
+      "artifactId": "resource.host-offline.cjs",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "host/offline.cjs",
+      "sha256": "FA1F46BD90DD77695234A385F6D3AE054C443E26A5E82B1DEB3C91F9CC70C9B4",
+      "sizeBytes": 490
+    },
+    {
+      "artifactId": "resource.host-run.cjs",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "host/run.cjs",
+      "sha256": "F0837C1C5C7D26F5A20731E65184FB038F3CC3616DE7884A27780F55CF139950",
+      "sizeBytes": 3563
+    },
+    {
+      "artifactId": "resource.host-session.cjs",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "host/session.cjs",
+      "sha256": "454128E10FDC86A988F3EAD908BD505A2D4ACC9A8459ABBFBDA0A4D6A9487FB6",
+      "sizeBytes": 1289
+    },
+    {
+      "artifactId": "resource.licenses-eurosat-model-card.md",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "licenses/eurosat-model-card.md",
+      "sha256": "CBAAC5057990692A22E9DCE0FD9B33FDA06C4D6E9E4E58FB6FCDB0222B41974A",
+      "sizeBytes": 5066
+    },
+    {
+      "artifactId": "resource.licenses-geotiff-LICENSE.txt",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "licenses/geotiff-LICENSE.txt",
+      "sha256": "DA0811089F254E909F69F75FA496CA97E5167A8EAA945D9A6BFFDD8499B47A49",
+      "sizeBytes": 1088
+    },
+    {
+      "artifactId": "resource.licenses-microsoft-runtime.txt",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "licenses/microsoft-runtime.txt",
+      "sha256": "FC2244BD63827CE537910F267A7F73981916EBF2B86E5492B037AB5FD61F2439",
+      "sizeBytes": 182
+    },
+    {
+      "artifactId": "resource.licenses-node-LICENSE.txt",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "licenses/node-LICENSE.txt",
+      "sha256": "ED34DD8E3F0A78DBAF00D0444CE8E285B015B765379C2E17880455F70370F8E9",
+      "sizeBytes": 160555
+    },
+    {
+      "artifactId": "resource.licenses-onnxruntime-LICENSE.txt",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "licenses/onnxruntime-LICENSE.txt",
+      "sha256": "C250D6278F0B47A6439FB7592B08B58A55EB9F535AA49A1DB63211C3F982B674",
+      "sizeBytes": 1094
+    },
+    {
+      "artifactId": "resource.licenses-onnxruntime-ThirdPartyNotices.txt",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "licenses/onnxruntime-ThirdPartyNotices.txt",
+      "sha256": "E00F828E0A33DE591A355AE6606D2625F5758DA7D2C844DB7821C9DD3E3647B6",
+      "sizeBytes": 333022
+    },
+    {
+      "artifactId": "resource.licenses-raster-attribution.txt",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "licenses/raster-attribution.txt",
+      "sha256": "A043964285B946079121D1BEEE917936DC6CB99EFD5EACAD6333AF4ACF58350A",
+      "sizeBytes": 220
+    },
+    {
+      "artifactId": "resource.map-metadata.json",
+      "kind": "SPATIAL_RESOURCE",
+      "path": "map/metadata.json",
+      "sha256": "8E3C8CFCA096B372A0C65B1D95AB3F913424E0B9E4C6B79060240A7A82095841",
+      "sizeBytes": 1144
+    },
+    {
+      "artifactId": "resource.map-raster.tif",
+      "kind": "SPATIAL_RESOURCE",
+      "path": "map/raster.tif",
+      "sha256": "73078E5E21AAD777121D7E07372A2F99E3A8F1C1BA7906E8F64678DE54B177D5",
+      "sizeBytes": 3149172
+    },
+    {
+      "artifactId": "resource.mission-actions.json",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "mission/actions.json",
+      "sha256": "3D3F294EB4AC15092ADB92690B012CCF06BF7A778632A93BBC28075B95CF773E",
+      "sizeBytes": 2529
+    },
+    {
+      "artifactId": "resource.mission-artifact.json",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "mission/artifact.json",
+      "sha256": "D243F6286FF8D54190667B54234B22245541E8AF73B8286D68AB6EC5E35CA945",
+      "sizeBytes": 111570
+    },
+    {
+      "artifactId": "resource.mission-canonical.json",
+      "kind": "CANONICAL_DOCUMENT",
+      "path": "mission/canonical.json",
+      "sha256": "C07881E27D3762E6ECF1E6780274F080132E172E6147FFA646402004E4196017",
+      "sizeBytes": 84280
+    },
+    {
+      "artifactId": "resource.mission-profile-closure.json",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "mission/profile-closure.json",
+      "sha256": "2FCDCCFF4377D2B433C3F7EEB4A38AFEEA915493E389100B85E1C37C6298E63C",
+      "sizeBytes": 652
+    },
+    {
+      "artifactId": "resource.mission-profile.json",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "mission/profile.json",
+      "sha256": "DE98E26D15CD620B2B664B279279672418AF3E8FED3AEA65BB87A060513CE98E",
+      "sizeBytes": 648
+    },
+    {
+      "artifactId": "resource.mission-source.json",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "mission/source.json",
+      "sha256": "0EFDC1719D27B19FC74097A260B5D8141062F46F7BF455DFD4B37B09D7AEE5EE",
+      "sizeBytes": 15246
+    },
+    {
+      "artifactId": "resource.model-config.json",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "model/config.json",
+      "sha256": "B141378A11C991F5E023A3E4E7C97070EE2B95BF40C8405C14EA221115E71D0B",
+      "sizeBytes": 953
+    },
+    {
+      "artifactId": "resource.model-eurosat.onnx",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "model/eurosat.onnx",
+      "sha256": "167CDD2E055D4B257FFA58DE83BB67D6C8F51C5F11E2E1E4315D1C7C8D54EC0F",
+      "sizeBytes": 94032249
+    },
+    {
+      "artifactId": "resource.model-source-config.json",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "model/source-config.json",
+      "sha256": "EA32C45783A5664B4EB4ABD3DE8B93BC9169D055744D46A0F370A08B21E387FE",
+      "sizeBytes": 1018
+    },
+    {
+      "artifactId": "resource.run.cmd",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "run.cmd",
+      "sha256": "55842F58E2528AEA74F03515DEE564D21367F40FDDD7C72137248E1C0904FA3B",
+      "sizeBytes": 130
+    },
+    {
+      "artifactId": "resource.runtime-MSVCP140.dll",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/MSVCP140.dll",
+      "sha256": "7C26614E1D733892C2DEAC7E245CE115504B1D80592DD0A01B08E3E5A55F89CA",
+      "sizeBytes": 643512
+    },
+    {
+      "artifactId": "resource.runtime-VCRUNTIME140.dll",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/VCRUNTIME140.dll",
+      "sha256": "D1F4225DF2CD877DBF130D5668A021DCE3F94118455FF5EC952061C30AFC9CE7",
+      "sizeBytes": 178616
+    },
+    {
+      "artifactId": "resource.runtime-VCRUNTIME140_1.dll",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/VCRUNTIME140_1.dll",
+      "sha256": "A7146C08F89FE5B04541AB507CDB59FF7B44534D4BA3C668A426C6450A03434E",
+      "sizeBytes": 50112
+    },
+    {
+      "artifactId": "resource.runtime-geotiff.cjs",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/geotiff.cjs",
+      "sha256": "FAC31CD48BDF4B0CD0897D275B57770AB70F03C771EB0F7E782434EE0143835B",
+      "sizeBytes": 550977
+    },
+    {
+      "artifactId": "resource.runtime-mission-core.wasm",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/mission-core.wasm",
+      "sha256": "5C618A1797D71F6042E6778D3191A298B4D22C93E6063B5C0C9D518963EEDCA1",
+      "sizeBytes": 1065609
+    },
+    {
+      "artifactId": "resource.runtime-native-replay.exe",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/native-replay.exe",
+      "sha256": "8FD2614F7F6ECE68BD0D9E5C2CF9AF382927D2597F03F6892FD4CFB55FCFB7E3",
+      "sizeBytes": 759808
+    },
+    {
+      "artifactId": "resource.runtime-node.exe",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/node.exe",
+      "sha256": "86FC4785327DB5F5C7558DC6156C543B433C313E813A222E088086222AB4AFA6",
+      "sizeBytes": 93944648
+    },
+    {
+      "artifactId": "resource.runtime-ort-ort-wasm-simd-threaded.mjs",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/ort/ort-wasm-simd-threaded.mjs",
+      "sha256": "E13F7F94FC51B4CA72B12FAEB1EE95F4ACE6DFBC8939BC718AABDC0A27C4299B",
+      "sizeBytes": 24381
+    },
+    {
+      "artifactId": "resource.runtime-ort-ort-wasm-simd-threaded.wasm",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/ort/ort-wasm-simd-threaded.wasm",
+      "sha256": "3398C10D07D229BD91B364548E130E0E51A8E5704B88C7C083EBBEB78842DEE2",
+      "sizeBytes": 14239897
+    },
+    {
+      "artifactId": "resource.runtime-ort-ort.wasm.min.mjs",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/ort/ort.wasm.min.mjs",
+      "sha256": "219E6A1FC8A9938268D18EFCA3C91D310BD2F4A59BBD13744DF5B2B7FC6CEE3B",
+      "sizeBytes": 50126
+    }
+  ],
+  "closureSha256": "FA09D48A01E816D62197F2DC113414933D0FA608EBD44CB28E76D7E3CE3BFF0A",
+  "notes": [
+    "Offline raster inference profile. Mission results are emitted only after the actual host operation returns."
+  ]
+}

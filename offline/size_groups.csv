@@ -1,0 +1,85 @@
+case,build,group,bytes
+lake4,1,"Configuration, evidence and notices",528180
+lake4,1,Action host and launcher,12316
+lake4,1,Subject-bound formal evidence,624502
+lake4,1,Raster pixels,3149172
+lake4,1,Mission representations and bindings,145244
+lake4,1,Model weights,94032249
+lake4,1,Runtime binaries and libraries,111507686
+lake8,1,"Configuration, evidence and notices",528896
+lake8,1,Action host and launcher,12316
+lake8,1,Subject-bound formal evidence,926260
+lake8,1,Raster pixels,3149172
+lake8,1,Mission representations and bindings,208246
+lake8,1,Model weights,94032249
+lake8,1,Runtime binaries and libraries,111507686
+lake16,1,"Configuration, evidence and notices",530338
+lake16,1,Action host and launcher,12316
+lake16,1,Subject-bound formal evidence,1528055
+lake16,1,Raster pixels,3149172
+lake16,1,Mission representations and bindings,335278
+lake16,1,Model weights,94032249
+lake16,1,Runtime binaries and libraries,111507686
+project16,1,"Configuration, evidence and notices",530125
+project16,1,Action host and launcher,12316
+project16,1,Subject-bound formal evidence,1502879
+project16,1,Raster pixels,44104
+project16,1,Mission representations and bindings,335278
+project16,1,Model weights,94032249
+project16,1,Runtime binaries and libraries,111507686
+lake4,2,"Configuration, evidence and notices",528180
+lake4,2,Action host and launcher,12316
+lake4,2,Subject-bound formal evidence,624502
+lake4,2,Raster pixels,3149172
+lake4,2,Mission representations and bindings,145244
+lake4,2,Model weights,94032249
+lake4,2,Runtime binaries and libraries,111507686
+lake8,2,"Configuration, evidence and notices",528896
+lake8,2,Action host and launcher,12316
+lake8,2,Subject-bound formal evidence,926260
+lake8,2,Raster pixels,3149172
+lake8,2,Mission representations and bindings,208246
+lake8,2,Model weights,94032249
+lake8,2,Runtime binaries and libraries,111507686
+lake16,2,"Configuration, evidence and notices",530338
+lake16,2,Action host and launcher,12316
+lake16,2,Subject-bound formal evidence,1528055
+lake16,2,Raster pixels,3149172
+lake16,2,Mission representations and bindings,335278
+lake16,2,Model weights,94032249
+lake16,2,Runtime binaries and libraries,111507686
+project16,2,"Configuration, evidence and notices",530125
+project16,2,Action host and launcher,12316
+project16,2,Subject-bound formal evidence,1502879
+project16,2,Raster pixels,44104
+project16,2,Mission representations and bindings,335278
+project16,2,Model weights,94032249
+project16,2,Runtime binaries and libraries,111507686
+lake4,3,"Configuration, evidence and notices",528180
+lake4,3,Action host and launcher,12316
+lake4,3,Subject-bound formal evidence,624502
+lake4,3,Raster pixels,3149172
+lake4,3,Mission representations and bindings,145244
+lake4,3,Model weights,94032249
+lake4,3,Runtime binaries and libraries,111507686
+lake8,3,"Configuration, evidence and notices",528896
+lake8,3,Action host and launcher,12316
+lake8,3,Subject-bound formal evidence,926260
+lake8,3,Raster pixels,3149172
+lake8,3,Mission representations and bindings,208246
+lake8,3,Model weights,94032249
+lake8,3,Runtime binaries and libraries,111507686
+lake16,3,"Configuration, evidence and notices",530338
+lake16,3,Action host and launcher,12316
+lake16,3,Subject-bound formal evidence,1528055
+lake16,3,Raster pixels,3149172
+lake16,3,Mission representations and bindings,335278
+lake16,3,Model weights,94032249
+lake16,3,Runtime binaries and libraries,111507686
+project16,3,"Configuration, evidence and notices",530125
+project16,3,Action host and launcher,12316
+project16,3,Subject-bound formal evidence,1502879
+project16,3,Raster pixels,44104
+project16,3,Mission representations and bindings,335278
+project16,3,Model weights,94032249
+project16,3,Runtime binaries and libraries,111507686

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "article-unified-candidate-v0.3",
+  "profile": "ARTICLE-UNIFIED-SCRIPT-ACQUISITION-V03",
+  "sourceClosureSha256": "bc6463005ec642272e1bb51e885764b4ecac4c63ec0b45af0094391b446b5273",
+  "files": [
+    {
+      "path": "artifact.json",
+      "sha256": "9845b1f59a42c3b037238a8933ffdfc7805499e1d233b523deaee934a4ce69fe",
+      "bytes": 59510,
+      "role": "artifact"
+    },
+    {
+      "path": "authoring.json",
+      "sha256": "9f6e95a7e930cb7154f7ca28a98f594decbdffbc4a1e3f8fc07d76eec64d522d",
+      "bytes": 60675,
+      "role": "authoring"
+    },
+    {
+      "path": "canonical.json",
+      "sha256": "25158265a800cd84239824e366f673403e323b3c31a11af1baf48ca70eb8621c",
+      "bytes": 64229,
+      "role": "canonical"
+    },
+    {
+      "path": "commands.json",
+      "sha256": "2a45bc8162e8a44626771747f4b4fc9710f2e8f069032953ac52cba12063299c",
+      "bytes": 13210,
+      "role": "commands"
+    },
+    {
+      "path": "configuration.json",
+      "sha256": "f015d91b4744ab74b8d393c178a590d36d9e371f579a77f6d0b87f8591d32226",
+      "bytes": 2152,
+      "role": "configuration"
+    },
+    {
+      "path": "evidence/browser.json",
+      "sha256": "89290633a590161ece0eea7b661d4cae445dfd1b1c2daca35ee07b036d31c680",
+      "bytes": 83305,
+      "role": "browser"
+    },
+    {
+      "path": "evidence/native.json",
+      "sha256": "b9c7d923ccf0209b18596ef4e39c2df582ed56062459e97f12475e57ea078be7",
+      "bytes": 77774,
+      "role": "native"
+    },
+    {
+      "path": "evidence/rocq.json",
+      "sha256": "4f4c173bd83d1f1ccfb1ec8d6c6ab90d8c4807df2950399aa1668bc4afa9d255",
+      "bytes": 418,
+      "role": "rocq"
+    },
+    {
+      "path": "evidence/uppaal.json",
+      "sha256": "48af719fc83dd081e3a777d57b7e10c71a418fd62f6b310d3f3b3a649bf0810e",
+      "bytes": 13734,
+      "role": "uppaal"
+    },
+    {
+      "path": "evidence/wasm.json",
+      "sha256": "b9c7d923ccf0209b18596ef4e39c2df582ed56062459e97f12475e57ea078be7",
+      "bytes": 77774,
+      "role": "wasm"
+    },
+    {
+      "path": "formal/model.xml",
+      "sha256": "a526f09656050a7b00a46a8212a94a4fb138bf40692272e68d81497561096add",
+      "bytes": 1772
+    },
+    {
+      "path": "formal/queries.q",
+      "sha256": "b7f4bcd124598aa692c59adede155213a0eccda73bad903f01f78494cfbdb982",
+      "bytes": 136
+    },
+    {
+      "path": "proof/checker.json",
+      "sha256": "58626525ab6e7d8f9c797a941b43d132dcfb6b5883739ed1971be7f527e44c01",
+      "bytes": 498
+    },
+    {
+      "path": "proof/compile.json",
+      "sha256": "98bc3c6410de5e449a5d749cb2dac70147166af861c607e632e26410bdc414a3",
+      "bytes": 101
+    },
+    {
+      "path": "proof/Experiment_29.v",
+      "sha256": "e0183f159bf5ceb524c8c06667d2a877d581fa71a8867ffbefa41b8855ecb3e0",
+      "bytes": 1497
+    },
+    {
+      "path": "proof/MissionFacts.v",
+      "sha256": "6512e1f71e315211ead505d3de5ff47c5ef7725c831159238b529264a6030cd2",
+      "bytes": 2941
+    },
+    {
+      "path": "proof/MissionObligations.v",
+      "sha256": "b88077e90ce645a1416d49cba6b173aa329db755939db0b26c230222553a99d7",
+      "bytes": 927
+    },
+    {
+      "path": "requirements.json",
+      "sha256": "15d79131cdf3f65c58b8778d9d1c65b66b5bccb314eced539f589ceb01c866bd",
+      "bytes": 1416,
+      "role": "requirements"
+    },
+    {
+      "path": "runtime/core.wasm",
+      "sha256": "5c618a1797d71f6042e6778d3191a298b4d22c93e6063b5c0c9d518963eedca1",
+      "bytes": 1065609,
+      "role": "wasmBinary"
+    },
+    {
+      "path": "runtime/native.exe",
+      "sha256": "912e107d46156ca400b879ace79d57ac64a1b166ed991355a1383a7ba1fb73ae",
+      "bytes": 685056,
+      "role": "nativeBinary"
+    },
+    {
+      "path": "source.json",
+      "sha256": "d4c1a578bbf06b29251502e821b75d428502998ea10316831d17f4dbca9c16e1",
+      "bytes": 8926,
+      "role": "source"
+    },
+    {
+      "path": "subject.json",
+      "sha256": "a1b225b0f7b170916ef6159bd70b9c5fe39a7cb0d8e8fe905c36f826083d85a8",
+      "bytes": 946,
+      "role": "subject"
+    }
+  ]
+}

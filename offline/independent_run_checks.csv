@@ -1,0 +1,13 @@
+status,package,files,verifiedActions,verifiedObservations,maxAbsoluteLogitDifference
+PASS,landcover.lake4,53,4,1,1.9073486328125e-06
+PASS,landcover.lake8,53,8,2,1.9073486328125e-06
+PASS,landcover.lake16,53,16,4,3.874301910400391e-06
+PASS,landcover.project16,53,16,4,7.152557373046875e-06
+PASS,landcover.lake4,53,4,1,1.9073486328125e-06
+PASS,landcover.lake8,53,8,2,1.9073486328125e-06
+PASS,landcover.lake16,53,16,4,3.874301910400391e-06
+PASS,landcover.project16,53,16,4,7.152557373046875e-06
+PASS,landcover.lake4,53,4,1,1.9073486328125e-06
+PASS,landcover.lake8,53,8,2,1.9073486328125e-06
+PASS,landcover.lake16,53,16,4,3.874301910400391e-06
+PASS,landcover.project16,53,16,4,7.152557373046875e-06

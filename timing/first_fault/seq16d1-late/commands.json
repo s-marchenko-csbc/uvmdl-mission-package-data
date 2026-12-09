@@ -1,0 +1,116 @@
+{
+  "commands": [
+    {
+      "kind": "MissionTimeCommand",
+      "command": "BIND",
+      "missionTimeMs": 0,
+      "missionId": "mission.scientific.seq16d1",
+      "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 1,
+      "missionId": "mission.scientific.seq16d1",
+      "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 2,
+      "missionId": "mission.scientific.seq16d1",
+      "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 3,
+      "missionId": "mission.scientific.seq16d1",
+      "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 4,
+      "missionId": "mission.scientific.seq16d1",
+      "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 5,
+      "missionId": "mission.scientific.seq16d1",
+      "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": []
+    },
+    {
+      "kind": "MissionTimeCommand",
+      "command": "ADVANCE",
+      "missionTimeMs": 6,
+      "missionId": "mission.scientific.seq16d1",
+      "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+      "clockProfileId": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01",
+      "clockProfileVersion": "0.1.0",
+      "runId": "article-v03",
+      "epoch": 0
+    },
+    {
+      "kind": "Step",
+      "inputs": [
+        {
+          "kind": "ActionResultOccurrence",
+          "id": "run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+          "outcome": "succeeded",
+          "logicalStep": 6
+        }
+      ]
+    }
+  ]
+}

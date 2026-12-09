@@ -1,0 +1,44 @@
+{
+  "composition": {
+    "distinctRecipes": 56,
+    "supportedRecipes": 54,
+    "measuredSlots": 280,
+    "plannedMeasuredSlots": 280,
+    "warmupSlots": 56,
+    "supportedPass": 270,
+    "supportedDenominator": 270,
+    "observedProfileLimit": 10,
+    "profileLimitDenominator": 10,
+    "browserConformant": 54,
+    "browserDenominator": 54,
+    "formalPass": 12,
+    "formalDenominator": 12,
+    "toolErrors": 0,
+    "disagreements": 0
+  },
+  "repairs": {
+    "pairedAttempts": 36,
+    "denominator": 36,
+    "originalRejected": 36,
+    "republished": 36,
+    "delivered": 36,
+    "sourceAndConfigurationUnchanged": 36,
+    "actualNativeWasmFromDeliveredPackageReruns": 72
+  },
+  "linux": {
+    "rows": 420,
+    "exactMatches": 420,
+    "denominator": 420,
+    "distinctInputPairs": 140,
+    "linuxChildPeakResidentKiB": 34124,
+    "WSL": true,
+    "hardRealtimeOrHardwareClaim": false
+  },
+  "replay": {
+    "rawReplayCases": 72,
+    "denominator": 72,
+    "conformant": 72,
+    "nativeNodeWasmBrowserExecutions": 216,
+    "roundingUsed": false
+  }
+}

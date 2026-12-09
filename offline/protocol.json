@@ -1,0 +1,23 @@
+{
+  "design": "Sealed static land-cover survey",
+  "profiles": {
+    "lake4": 1,
+    "lake8": 2,
+    "lake16": 4,
+    "project16": 4
+  },
+  "repetitions": 3,
+  "inputs": "64 x 64 native pixels, lake at quarter and three-quarter centres in row-major order; project near each corner with the closest all-valid window, tie break by row then column",
+  "scale": "one window requires four live actions, 4/8/16 total",
+  "repeatability": "rebuild and extract separately; compare all ZIP bytes, request order, each handler's content digests and georeferenced observations",
+  "reference": "Independent Rasterio + Pillow bicubic RGB 232 centre crop 224 + ONNX Runtime CPU; require same top-1 class and max absolute difference <= 0.001 across ten logits for every window",
+  "adversarialChecks": [
+    "missing map",
+    "one changed weight byte",
+    "missing inference engine",
+    "unbound edited model identity despite updated manifest",
+    "out-of-bounds window with updated manifest"
+  ],
+  "timing": "monotonic elapsed wall clock, 60000 ms maximum on task-to-task transitions; no timing or classification accuracy claim",
+  "scope": "Offline stationary raster classification; no physical platform or human subjects"
+}

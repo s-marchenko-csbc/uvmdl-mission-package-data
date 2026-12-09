@@ -1,0 +1,165 @@
+{
+  "artifacts": [
+    {
+      "artifactId": "unified.artifact",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "artifact.json",
+      "sha256": "44C324140CDF46BB71E9EE2DEE7C85D433189BBC088309CA5F3F031376113936"
+    },
+    {
+      "artifactId": "unified.canonical",
+      "kind": "CANONICAL_DOCUMENT",
+      "path": "canonical.json",
+      "sha256": "E68A519D7793D7D7FB4D83D0E9227AA6D7BDAAF121806E0442F9B6DC3CCC2B1B"
+    },
+    {
+      "artifactId": "unified.commands",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "commands.json",
+      "sha256": "D238D84D4AA01E066C572B192D9778BA2A80E79D421F3BBF816F994C557FE123"
+    },
+    {
+      "artifactId": "unified.browser",
+      "kind": "TRACE",
+      "path": "evidence/browser.json",
+      "sha256": "C702AC1633CEF32ED4DBA0AD83A92380611AAFBCDB66521B11C04250E1DB9F28"
+    },
+    {
+      "artifactId": "unified.native",
+      "kind": "TRACE",
+      "path": "evidence/native.json",
+      "sha256": "1612A7363DF91D44BEFEAD9BE299ADAD1349A7ECCE4023E9EC6C84A2B24BF3C7"
+    },
+    {
+      "artifactId": "unified.rocq",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "evidence/rocq.json",
+      "sha256": "4CCF132ABB26AAB2B8F10F272A3CC2FFF33F4BAF962E429E78ECADFE188E8A05"
+    },
+    {
+      "artifactId": "unified.uppaal",
+      "kind": "FORMAL_ARTIFACT",
+      "path": "evidence/uppaal.json",
+      "sha256": "1DEED28C799152D397FFF1859378458D0F839BA5DA07A9293539B583CE0D19B5"
+    },
+    {
+      "artifactId": "unified.wasm",
+      "kind": "TRACE",
+      "path": "evidence/wasm.json",
+      "sha256": "1612A7363DF91D44BEFEAD9BE299ADAD1349A7ECCE4023E9EC6C84A2B24BF3C7"
+    },
+    {
+      "artifactId": "unified.file.10",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "formal/model.xml",
+      "sha256": "6EE643FF009D22291122506894CF152B73515A68A8EF114D1A1A59E1E19DFB35"
+    },
+    {
+      "artifactId": "unified.file.11",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "formal/queries.q",
+      "sha256": "B7F4BCD124598AA692C59ADEDE155213A0ECCDA73BAD903F01F78494CFBDB982"
+    },
+    {
+      "artifactId": "unified.file.12",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "proof/checker.json",
+      "sha256": "07FBA03B6ED6BEC9EB62890B6415AB62DEE73B109B74CB6C8EAF093A02ED6F20"
+    },
+    {
+      "artifactId": "unified.file.13",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "proof/compile.json",
+      "sha256": "99C82118D3A8109680556F34075D40EF4D8266A9407F719712FB09BBAF2E2BB7"
+    },
+    {
+      "artifactId": "unified.file.14",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "proof/Experiment_11.v",
+      "sha256": "5905F41689B77FCD2B40F7FC1EE48E4A8BFF1098A39EC63937DFAFCEFF578BC1"
+    },
+    {
+      "artifactId": "unified.file.15",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "proof/MissionFacts.v",
+      "sha256": "217CBB42F8674226DDA20EFF46079AAB34481007A5665D0DF9E64C8341839477"
+    },
+    {
+      "artifactId": "unified.file.16",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "proof/MissionObligations.v",
+      "sha256": "BF7C559AC6B108F766A9F1663D9A681FBCF1D90EEA57A38C54DA164E4E4B5D59"
+    },
+    {
+      "artifactId": "unified.requirements",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "requirements.json",
+      "sha256": "86FDF3C10EE301A10D5E8D8077CFBC6F1B7C1AC3F3401635446A6DDFC5B379AE"
+    },
+    {
+      "artifactId": "unified.wasmBinary",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/core.wasm",
+      "sha256": "5C618A1797D71F6042E6778D3191A298B4D22C93E6063B5C0C9D518963EEDCA1"
+    },
+    {
+      "artifactId": "unified.nativeBinary",
+      "kind": "RUNTIME_ARTIFACT",
+      "path": "runtime/native.exe",
+      "sha256": "912E107D46156CA400B879ACE79D57AC64A1B166ED991355A1383A7BA1FB73AE"
+    },
+    {
+      "artifactId": "unified.source",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "source.json",
+      "sha256": "D98FEA1E46F5666024BA720727756F595E20BD6799C868E37E00847BEE253A1D"
+    },
+    {
+      "artifactId": "unified.subject",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "subject.json",
+      "sha256": "05DEFC60E562CA15D0554C8377FFAF9ABF5DB7F7F15EA457B379D72E2321E3C2"
+    },
+    {
+      "artifactId": "unified.abstractProfile",
+      "kind": "PROCESS_EVIDENCE",
+      "path": "profiles/abstract-actions.json",
+      "sha256": "7AB0BC53AF62D47DD4221552ADC82F94946C63736D89ADBE065C6AC595C57D1D"
+    }
+  ],
+  "closureSha256": "81C5733EA4DEA804E4F16081B3D6E0B2AD443F68DC996BFD14A56AE2E4D2CFDC",
+  "exactConfiguration": {
+    "artifactId": "unified.configuration",
+    "kind": "ASSIGNMENT_RESULT",
+    "path": "configuration.json",
+    "sha256": "F015D91B4744AB74B8D393C178A590D36D9E371F579A77F6D0B87F8591D32226"
+  },
+  "materializationStatus": "MATERIALIZED",
+  "missionCanonical": {
+    "artifactId": "unified.authoring",
+    "kind": "CANONICAL_DOCUMENT",
+    "path": "authoring.json",
+    "sha256": "EC5A054AF89FC05315E0508A4B81EB4F50B9DDF63FBDF33F89CFC5EC6B8F145E"
+  },
+  "notes": [
+    "Versioned article profile ARTICLE-UNIFIED-SCRIPT-ACQUISITION-V03",
+    "The exact configuration bytes and all formal subject hashes are unchanged from qualified execution. Profile closure is separately materialized from the same source declarations.",
+    "No external publication or hardware qualification."
+  ],
+  "packageId": "scientific.mission.scientific.seq8d1",
+  "requiredEvidence": [
+    {
+      "artifactId": "unified.verification",
+      "kind": "CONFORMANCE_REPORT",
+      "path": "evidence/unified-verification.json",
+      "sha256": "F5EC9B4D32C1CAC786B3EB6001F55D384C6917546FC9FE71E3A23458379A992D"
+    },
+    {
+      "artifactId": "unified.profileClosure",
+      "kind": "CONFORMANCE_REPORT",
+      "path": "evidence/exact-profile-closure.json",
+      "sha256": "68E51D8C4F209C1C72AB43E1BBCDEF192424A5BB3D8F719B3B2E99EE44285D45"
+    }
+  ],
+  "schemaVersion": "vhp-process-v0.1"
+}

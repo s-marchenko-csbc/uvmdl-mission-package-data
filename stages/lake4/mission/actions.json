@@ -1,0 +1,26 @@
+[
+  {
+    "sourceTaskId": "task.1",
+    "invocationId": "invocation.task.1.action.readRaster",
+    "action": "action.readRaster",
+    "window": 0
+  },
+  {
+    "sourceTaskId": "task.2",
+    "invocationId": "invocation.task.2.action.prepareTensor",
+    "action": "action.prepareTensor",
+    "window": 0
+  },
+  {
+    "sourceTaskId": "task.3",
+    "invocationId": "invocation.task.3.action.classifyLandCover",
+    "action": "action.classifyLandCover",
+    "window": 0
+  },
+  {
+    "sourceTaskId": "task.4",
+    "invocationId": "invocation.task.4.action.writeObservation",
+    "action": "action.writeObservation",
+    "window": 0
+  }
+]

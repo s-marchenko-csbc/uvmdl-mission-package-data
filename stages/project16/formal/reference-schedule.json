@@ -1,0 +1,150 @@
+{
+  "schedule": [
+    {
+      "taskId": "behavior.task.1.action",
+      "invocationId": "invocation.task.1.action.readRaster",
+      "enteredAtMs": 0,
+      "readyAtMs": 57,
+      "exitAtMs": 57,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.2.action",
+      "invocationId": "invocation.task.2.action.prepareTensor",
+      "enteredAtMs": 57,
+      "readyAtMs": 89,
+      "exitAtMs": 89,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.3.action",
+      "invocationId": "invocation.task.3.action.classifyLandCover",
+      "enteredAtMs": 89,
+      "readyAtMs": 1301,
+      "exitAtMs": 1301,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.4.action",
+      "invocationId": "invocation.task.4.action.writeObservation",
+      "enteredAtMs": 1301,
+      "readyAtMs": 1306,
+      "exitAtMs": 1306,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.5.action",
+      "invocationId": "invocation.task.5.action.readRaster",
+      "enteredAtMs": 1306,
+      "readyAtMs": 1310,
+      "exitAtMs": 1310,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.6.action",
+      "invocationId": "invocation.task.6.action.prepareTensor",
+      "enteredAtMs": 1310,
+      "readyAtMs": 1335,
+      "exitAtMs": 1335,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.7.action",
+      "invocationId": "invocation.task.7.action.classifyLandCover",
+      "enteredAtMs": 1335,
+      "readyAtMs": 1909,
+      "exitAtMs": 1909,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.8.action",
+      "invocationId": "invocation.task.8.action.writeObservation",
+      "enteredAtMs": 1909,
+      "readyAtMs": 1914,
+      "exitAtMs": 1914,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.9.action",
+      "invocationId": "invocation.task.9.action.readRaster",
+      "enteredAtMs": 1914,
+      "readyAtMs": 1916,
+      "exitAtMs": 1916,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.10.action",
+      "invocationId": "invocation.task.10.action.prepareTensor",
+      "enteredAtMs": 1916,
+      "readyAtMs": 1929,
+      "exitAtMs": 1929,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.11.action",
+      "invocationId": "invocation.task.11.action.classifyLandCover",
+      "enteredAtMs": 1929,
+      "readyAtMs": 2483,
+      "exitAtMs": 2483,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.12.action",
+      "invocationId": "invocation.task.12.action.writeObservation",
+      "enteredAtMs": 2483,
+      "readyAtMs": 2488,
+      "exitAtMs": 2488,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.13.action",
+      "invocationId": "invocation.task.13.action.readRaster",
+      "enteredAtMs": 2488,
+      "readyAtMs": 2489,
+      "exitAtMs": 2489,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.14.action",
+      "invocationId": "invocation.task.14.action.prepareTensor",
+      "enteredAtMs": 2489,
+      "readyAtMs": 2501,
+      "exitAtMs": 2501,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.15.action",
+      "invocationId": "invocation.task.15.action.classifyLandCover",
+      "enteredAtMs": 2501,
+      "readyAtMs": 3059,
+      "exitAtMs": 3059,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.16.action",
+      "invocationId": "invocation.task.16.action.writeObservation",
+      "enteredAtMs": 3059,
+      "readyAtMs": 3063,
+      "exitAtMs": 3063,
+      "minimumMs": 0,
+      "maximumMs": null
+    }
+  ],
+  "horizonMs": 3065,
+  "origin": "Monotonic completion times from a separate handler-driven reference execution; the packaged host chooses its own times at run time."
+}

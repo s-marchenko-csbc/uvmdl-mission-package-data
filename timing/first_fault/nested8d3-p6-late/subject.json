@@ -1,0 +1,13 @@
+{
+  "profile": "ARTICLE-UNIFIED-SCRIPT-ACQUISITION-V03",
+  "sourceSha256": "d4c1a578bbf06b29251502e821b75d428502998ea10316831d17f4dbca9c16e1",
+  "authoringSha256": "9f6e95a7e930cb7154f7ca28a98f594decbdffbc4a1e3f8fc07d76eec64d522d",
+  "canonicalSha256": "25158265a800cd84239824e366f673403e323b3c31a11af1baf48ca70eb8621c",
+  "artifactSha256": "9845b1f59a42c3b037238a8933ffdfc7805499e1d233b523deaee934a4ce69fe",
+  "configurationSha256": "ccbccdaedee1e9e7ebc30dea64eae8e6e6bc8926d72ded63f428f7b6822e336a",
+  "requirementsSha256": "04892d9cb644b088e2e10a2016789d54bdfcc3a88fb553bcc4c84f345386fe5f",
+  "commandsSha256": "3a5d7bd766f7f25f35b0df73a9b1aeeb4ce9f937524baf035dbc6394feba0347",
+  "nativeSha256": "912e107d46156ca400b879ace79d57ac64a1b166ed991355a1383a7ba1fb73ae",
+  "wasmSha256": "5c618a1797d71f6042e6778d3191a298b4d22c93e6063b5c0c9d518963eedca1",
+  "sourceClosureSha256": "bc6463005ec642272e1bb51e885764b4ecac4c63ec0b45af0094391b446b5273"
+}

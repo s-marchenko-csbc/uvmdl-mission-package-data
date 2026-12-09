@@ -1,0 +1,78 @@
+{
+  "schedule": [
+    {
+      "taskId": "behavior.task.1.action",
+      "invocationId": "invocation.task.1.action.readRaster",
+      "enteredAtMs": 0,
+      "readyAtMs": 60,
+      "exitAtMs": 60,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.2.action",
+      "invocationId": "invocation.task.2.action.prepareTensor",
+      "enteredAtMs": 60,
+      "readyAtMs": 93,
+      "exitAtMs": 93,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.3.action",
+      "invocationId": "invocation.task.3.action.classifyLandCover",
+      "enteredAtMs": 93,
+      "readyAtMs": 1284,
+      "exitAtMs": 1284,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.4.action",
+      "invocationId": "invocation.task.4.action.writeObservation",
+      "enteredAtMs": 1284,
+      "readyAtMs": 1290,
+      "exitAtMs": 1290,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.5.action",
+      "invocationId": "invocation.task.5.action.readRaster",
+      "enteredAtMs": 1290,
+      "readyAtMs": 1295,
+      "exitAtMs": 1295,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.6.action",
+      "invocationId": "invocation.task.6.action.prepareTensor",
+      "enteredAtMs": 1295,
+      "readyAtMs": 1321,
+      "exitAtMs": 1321,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.7.action",
+      "invocationId": "invocation.task.7.action.classifyLandCover",
+      "enteredAtMs": 1321,
+      "readyAtMs": 1886,
+      "exitAtMs": 1886,
+      "minimumMs": 0,
+      "maximumMs": 60000
+    },
+    {
+      "taskId": "behavior.task.8.action",
+      "invocationId": "invocation.task.8.action.writeObservation",
+      "enteredAtMs": 1886,
+      "readyAtMs": 1890,
+      "exitAtMs": 1890,
+      "minimumMs": 0,
+      "maximumMs": null
+    }
+  ],
+  "horizonMs": 1892,
+  "origin": "Monotonic completion times from a separate handler-driven reference execution; the packaged host chooses its own times at run time."
+}

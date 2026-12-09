@@ -1,0 +1,464 @@
+path,bytes,article_section
+offline/action_receipts.csv,31867,3.4
+offline/builds.csv,3512,3.4
+offline/class_scores.csv,17539,3.4
+offline/classes.csv,138,3.4
+offline/formal_checks.csv,1843,3.4
+offline/independent_run_checks.csv,694,3.4
+offline/model_identity.json,191,3.4
+offline/negative_controls.csv,331,3.4
+offline/observations.csv,10446,3.4
+offline/protocol.json,1217,3.4
+offline/recorded/lake16/build-1/native-live-results.json,127895,3.4
+offline/recorded/lake16/build-1/observation-1.json,490,3.4
+offline/recorded/lake16/build-1/observation-2.json,489,3.4
+offline/recorded/lake16/build-1/observation-3.json,491,3.4
+offline/recorded/lake16/build-1/observation-4.json,492,3.4
+offline/recorded/lake16/build-1/wasm-live-results.json,127895,3.4
+offline/recorded/lake16/build-2/native-live-results.json,127893,3.4
+offline/recorded/lake16/build-2/observation-1.json,490,3.4
+offline/recorded/lake16/build-2/observation-2.json,489,3.4
+offline/recorded/lake16/build-2/observation-3.json,491,3.4
+offline/recorded/lake16/build-2/observation-4.json,492,3.4
+offline/recorded/lake16/build-2/wasm-live-results.json,127893,3.4
+offline/recorded/lake16/build-3/native-live-results.json,127904,3.4
+offline/recorded/lake16/build-3/observation-1.json,490,3.4
+offline/recorded/lake16/build-3/observation-2.json,489,3.4
+offline/recorded/lake16/build-3/observation-3.json,491,3.4
+offline/recorded/lake16/build-3/observation-4.json,492,3.4
+offline/recorded/lake16/build-3/wasm-live-results.json,127904,3.4
+offline/recorded/lake4/build-1/native-live-results.json,35617,3.4
+offline/recorded/lake4/build-1/observation-1.json,490,3.4
+offline/recorded/lake4/build-1/wasm-live-results.json,35617,3.4
+offline/recorded/lake4/build-2/native-live-results.json,35626,3.4
+offline/recorded/lake4/build-2/observation-1.json,490,3.4
+offline/recorded/lake4/build-2/wasm-live-results.json,35626,3.4
+offline/recorded/lake4/build-3/native-live-results.json,35617,3.4
+offline/recorded/lake4/build-3/observation-1.json,490,3.4
+offline/recorded/lake4/build-3/wasm-live-results.json,35617,3.4
+offline/recorded/lake8/build-1/native-live-results.json,66243,3.4
+offline/recorded/lake8/build-1/observation-1.json,490,3.4
+offline/recorded/lake8/build-1/observation-2.json,489,3.4
+offline/recorded/lake8/build-1/wasm-live-results.json,66243,3.4
+offline/recorded/lake8/build-2/native-live-results.json,66243,3.4
+offline/recorded/lake8/build-2/observation-1.json,490,3.4
+offline/recorded/lake8/build-2/observation-2.json,489,3.4
+offline/recorded/lake8/build-2/wasm-live-results.json,66243,3.4
+offline/recorded/lake8/build-3/native-live-results.json,66243,3.4
+offline/recorded/lake8/build-3/observation-1.json,490,3.4
+offline/recorded/lake8/build-3/observation-2.json,489,3.4
+offline/recorded/lake8/build-3/wasm-live-results.json,66243,3.4
+offline/recorded/project16/build-1/native-live-results.json,127904,3.4
+offline/recorded/project16/build-1/observation-1.json,484,3.4
+offline/recorded/project16/build-1/observation-2.json,483,3.4
+offline/recorded/project16/build-1/observation-3.json,480,3.4
+offline/recorded/project16/build-1/observation-4.json,487,3.4
+offline/recorded/project16/build-1/wasm-live-results.json,127904,3.4
+offline/recorded/project16/build-2/native-live-results.json,127895,3.4
+offline/recorded/project16/build-2/observation-1.json,484,3.4
+offline/recorded/project16/build-2/observation-2.json,483,3.4
+offline/recorded/project16/build-2/observation-3.json,480,3.4
+offline/recorded/project16/build-2/observation-4.json,487,3.4
+offline/recorded/project16/build-2/wasm-live-results.json,127895,3.4
+offline/recorded/project16/build-3/native-live-results.json,127893,3.4
+offline/recorded/project16/build-3/observation-1.json,484,3.4
+offline/recorded/project16/build-3/observation-2.json,483,3.4
+offline/recorded/project16/build-3/observation-3.json,480,3.4
+offline/recorded/project16/build-3/observation-4.json,487,3.4
+offline/recorded/project16/build-3/wasm-live-results.json,127893,3.4
+offline/reference/lake16.json,2656,3.4
+offline/reference/lake4.json,756,3.4
+offline/reference/lake8.json,1387,3.4
+offline/reference/project16.json,2634,3.4
+offline/scene/lake.tif,3149172,3.4
+offline/scene/lake_metadata.json,1097,3.4
+offline/scene/project_metadata.json,832,3.4
+offline/size_groups.csv,3716,3.4
+release/adapter_comparison.csv,14941,3.1–3.2
+release/build_repeatability.csv,2035,3.1–3.2
+release/by_intervention.csv,318,3.1–3.2
+release/campaign_totals.json,1054,3.1–3.2
+release/delivered_file_comparison.csv,418,3.1–3.2
+release/run_checks.csv,23201,3.1–3.2
+release/subject_field_comparison.csv,125950,3.1–3.2
+release/trace_links.csv,28808,3.2
+scaling/controlled_sizes.csv,1403,3.2
+scaling/depth3_measurements.csv,2933,3.2
+scaling/fresh_process_repeatability.csv,1827,3.2
+scaling/host.json,597,3.2
+scaling/uncached_formal_checks.csv,1793,3.2
+scaling/windows_wsl.csv,40872,3.2
+stages/controlled/guard4d3-safe.source.json,7082,3.1–3.2
+stages/controlled/guard4d3-safe/artifact.json,39798,3.1–3.2
+stages/controlled/guard4d3-safe/authoring.json,37863,3.1–3.2
+stages/controlled/guard4d3-safe/canonical.json,57304,3.1–3.2
+stages/controlled/guard4d3-safe/commands.json,6825,3.1–3.2
+stages/controlled/guard4d3-safe/configuration.json,1248,3.1–3.2
+stages/controlled/guard4d3-safe/evidence/rocq.json,418,3.1–3.2
+stages/controlled/guard4d3-safe/evidence/uppaal_public.json,7441,3.1–3.2
+stages/controlled/guard4d3-safe/formal/model.xml,1732,3.1–3.2
+stages/controlled/guard4d3-safe/formal/queries.q,136,3.1–3.2
+stages/controlled/guard4d3-safe/manifest.json,3965,3.1–3.2
+stages/controlled/guard4d3-safe/proof/Experiment_38.v,1145,3.1–3.2
+stages/controlled/guard4d3-safe/proof/MissionFacts.v,2426,3.1–3.2
+stages/controlled/guard4d3-safe/proof/MissionObligations.v,926,3.1–3.2
+stages/controlled/guard4d3-safe/proof/checker.json,499,3.1–3.2
+stages/controlled/guard4d3-safe/proof/compile.json,101,3.1–3.2
+stages/controlled/guard4d3-safe/requirements.json,991,3.1–3.2
+stages/controlled/guard4d3-safe/source.json,7082,3.1–3.2
+stages/controlled/guard4d3-safe/subject.json,946,3.1–3.2
+stages/controlled/guard8d6-safe/artifact.json,64207,3.1–3.2
+stages/controlled/guard8d6-safe/authoring.json,68864,3.1–3.2
+stages/controlled/guard8d6-safe/canonical.json,67042,3.1–3.2
+stages/controlled/guard8d6-safe/commands.json,13185,3.1–3.2
+stages/controlled/guard8d6-safe/configuration.json,2152,3.1–3.2
+stages/controlled/guard8d6-safe/evidence/rocq.json,418,3.1–3.2
+stages/controlled/guard8d6-safe/evidence/uppaal_public.json,13243,3.1–3.2
+stages/controlled/guard8d6-safe/formal/model.xml,1772,3.1–3.2
+stages/controlled/guard8d6-safe/formal/queries.q,136,3.1–3.2
+stages/controlled/guard8d6-safe/manifest.json,3969,3.1–3.2
+stages/controlled/guard8d6-safe/proof/Experiment_48.v,1497,3.1–3.2
+stages/controlled/guard8d6-safe/proof/MissionFacts.v,3083,3.1–3.2
+stages/controlled/guard8d6-safe/proof/MissionObligations.v,926,3.1–3.2
+stages/controlled/guard8d6-safe/proof/checker.json,498,3.1–3.2
+stages/controlled/guard8d6-safe/proof/compile.json,101,3.1–3.2
+stages/controlled/guard8d6-safe/requirements.json,1415,3.1–3.2
+stages/controlled/guard8d6-safe/source.json,10027,3.1–3.2
+stages/controlled/guard8d6-safe/subject.json,946,3.1–3.2
+stages/controlled/nested8d3-safe/artifact.json,59510,3.1–3.2
+stages/controlled/nested8d3-safe/authoring.json,60675,3.1–3.2
+stages/controlled/nested8d3-safe/canonical.json,64229,3.1–3.2
+stages/controlled/nested8d3-safe/commands.json,13210,3.1–3.2
+stages/controlled/nested8d3-safe/configuration.json,2152,3.1–3.2
+stages/controlled/nested8d3-safe/evidence/rocq.json,418,3.1–3.2
+stages/controlled/nested8d3-safe/evidence/uppaal_public.json,13242,3.1–3.2
+stages/controlled/nested8d3-safe/formal/model.xml,1772,3.1–3.2
+stages/controlled/nested8d3-safe/formal/queries.q,136,3.1–3.2
+stages/controlled/nested8d3-safe/manifest.json,3968,3.1–3.2
+stages/controlled/nested8d3-safe/proof/Experiment_29.v,1497,3.1–3.2
+stages/controlled/nested8d3-safe/proof/MissionFacts.v,2941,3.1–3.2
+stages/controlled/nested8d3-safe/proof/MissionObligations.v,927,3.1–3.2
+stages/controlled/nested8d3-safe/proof/checker.json,498,3.1–3.2
+stages/controlled/nested8d3-safe/proof/compile.json,101,3.1–3.2
+stages/controlled/nested8d3-safe/requirements.json,1416,3.1–3.2
+stages/controlled/nested8d3-safe/source.json,8926,3.1–3.2
+stages/controlled/nested8d3-safe/subject.json,946,3.1–3.2
+stages/controlled/seq16d1-safe/artifact.json,103781,3.1–3.2
+stages/controlled/seq16d1-safe/authoring.json,114379,3.1–3.2
+stages/controlled/seq16d1-safe/canonical.json,79425,3.1–3.2
+stages/controlled/seq16d1-safe/commands.json,25870,3.1–3.2
+stages/controlled/seq16d1-safe/configuration.json,3974,3.1–3.2
+stages/controlled/seq16d1-safe/evidence/rocq.json,418,3.1–3.2
+stages/controlled/seq16d1-safe/evidence/uppaal_public.json,24898,3.1–3.2
+stages/controlled/seq16d1-safe/formal/model.xml,1853,3.1–3.2
+stages/controlled/seq16d1-safe/formal/queries.q,136,3.1–3.2
+stages/controlled/seq16d1-safe/manifest.json,3974,3.1–3.2
+stages/controlled/seq16d1-safe/proof/Experiment_20.v,2215,3.1–3.2
+stages/controlled/seq16d1-safe/proof/MissionFacts.v,4029,3.1–3.2
+stages/controlled/seq16d1-safe/proof/MissionObligations.v,926,3.1–3.2
+stages/controlled/seq16d1-safe/proof/checker.json,499,3.1–3.2
+stages/controlled/seq16d1-safe/proof/compile.json,100,3.1–3.2
+stages/controlled/seq16d1-safe/requirements.json,2277,3.1–3.2
+stages/controlled/seq16d1-safe/source.json,13599,3.1–3.2
+stages/controlled/seq16d1-safe/subject.json,946,3.1–3.2
+stages/controlled/seq4d1-safe/artifact.json,35648,3.1–3.2
+stages/controlled/seq4d1-safe/authoring.json,30723,3.1–3.2
+stages/controlled/seq4d1-safe/canonical.json,54966,3.1–3.2
+stages/controlled/seq4d1-safe/commands.json,6799,3.1–3.2
+stages/controlled/seq4d1-safe/configuration.json,1248,3.1–3.2
+stages/controlled/seq4d1-safe/evidence/rocq.json,416,3.1–3.2
+stages/controlled/seq4d1-safe/evidence/uppaal_public.json,7443,3.1–3.2
+stages/controlled/seq4d1-safe/formal/model.xml,1732,3.1–3.2
+stages/controlled/seq4d1-safe/formal/queries.q,136,3.1–3.2
+stages/controlled/seq4d1-safe/manifest.json,3964,3.1–3.2
+stages/controlled/seq4d1-safe/proof/Experiment_2.v,1145,3.1–3.2
+stages/controlled/seq4d1-safe/proof/MissionFacts.v,2307,3.1–3.2
+stages/controlled/seq4d1-safe/proof/MissionObligations.v,924,3.1–3.2
+stages/controlled/seq4d1-safe/proof/checker.json,484,3.1–3.2
+stages/controlled/seq4d1-safe/proof/compile.json,101,3.1–3.2
+stages/controlled/seq4d1-safe/requirements.json,989,3.1–3.2
+stages/controlled/seq4d1-safe/source.json,6131,3.1–3.2
+stages/controlled/seq4d1-safe/subject.json,946,3.1–3.2
+stages/controlled/seq8d1-safe/artifact.json,58196,3.1–3.2
+stages/controlled/seq8d1-safe/authoring.json,58498,3.1–3.2
+stages/controlled/seq8d1-safe/canonical.json,63066,3.1–3.2
+stages/controlled/seq8d1-safe/commands.json,13135,3.1–3.2
+stages/controlled/seq8d1-safe/configuration.json,2152,3.1–3.2
+stages/controlled/seq8d1-safe/evidence/rocq.json,418,3.1–3.2
+stages/controlled/seq8d1-safe/evidence/unified-verification.json,727,3.1–3.2
+stages/controlled/seq8d1-safe/evidence/uppaal_public.json,13243,3.1–3.2
+stages/controlled/seq8d1-safe/formal/model.xml,1772,3.1–3.2
+stages/controlled/seq8d1-safe/formal/queries.q,136,3.1–3.2
+stages/controlled/seq8d1-safe/mission-package.manifest.json,5789,3.1–3.2
+stages/controlled/seq8d1-safe/proof/Experiment_11.v,1497,3.1–3.2
+stages/controlled/seq8d1-safe/proof/MissionFacts.v,2859,3.1–3.2
+stages/controlled/seq8d1-safe/proof/MissionObligations.v,924,3.1–3.2
+stages/controlled/seq8d1-safe/proof/checker.json,499,3.1–3.2
+stages/controlled/seq8d1-safe/proof/compile.json,100,3.1–3.2
+stages/controlled/seq8d1-safe/requirements.json,1413,3.1–3.2
+stages/controlled/seq8d1-safe/source.json,8599,3.1–3.2
+stages/controlled/seq8d1-safe/subject.json,946,3.1–3.2
+stages/file_index.csv,19125,"3.2, 3.4"
+stages/lake16/config.json,3115,"3.2, 3.4"
+stages/lake16/formal/ConcreteSurvey.v,2439,"3.2, 3.4"
+stages/lake16/formal/MissionFacts.v,4848,"3.2, 3.4"
+stages/lake16/formal/MissionObligations.v,921,"3.2, 3.4"
+stages/lake16/formal/mission.xml,1977,"3.2, 3.4"
+stages/lake16/formal/properties.q,136,"3.2, 3.4"
+stages/lake16/formal/reference-schedule.json,4077,"3.2, 3.4"
+stages/lake16/formal/requirements.json,1008,"3.2, 3.4"
+stages/lake16/formal/rocq.json,862,"3.2, 3.4"
+stages/lake16/formal/subject.json,873,"3.2, 3.4"
+stages/lake16/formal/uppaal.json,1510914,"3.2, 3.4"
+stages/lake16/mission-package.manifest.json,13489,"3.2, 3.4"
+stages/lake16/mission/actions.json,2529,"3.2, 3.4"
+stages/lake16/mission/artifact.json,111570,"3.2, 3.4"
+stages/lake16/mission/authoring.json,120353,"3.2, 3.4"
+stages/lake16/mission/canonical.json,84280,"3.2, 3.4"
+stages/lake16/mission/profile-closure.json,652,"3.2, 3.4"
+stages/lake16/mission/profile.json,648,"3.2, 3.4"
+stages/lake16/mission/source.json,15246,"3.2, 3.4"
+stages/lake4/config.json,2865,"3.2, 3.4"
+stages/lake4/formal/ConcreteSurvey.v,1201,"3.2, 3.4"
+stages/lake4/formal/MissionFacts.v,3126,"3.2, 3.4"
+stages/lake4/formal/MissionObligations.v,919,"3.2, 3.4"
+stages/lake4/formal/mission.xml,1760,"3.2, 3.4"
+stages/lake4/formal/properties.q,136,"3.2, 3.4"
+stages/lake4/formal/reference-schedule.json,1147,"3.2, 3.4"
+stages/lake4/formal/requirements.json,293,"3.2, 3.4"
+stages/lake4/formal/rocq.json,862,"3.2, 3.4"
+stages/lake4/formal/subject.json,871,"3.2, 3.4"
+stages/lake4/formal/uppaal.json,614187,"3.2, 3.4"
+stages/lake4/mission-package.manifest.json,13481,"3.2, 3.4"
+stages/lake4/mission/actions.json,631,"3.2, 3.4"
+stages/lake4/mission/artifact.json,42033,"3.2, 3.4"
+stages/lake4/mission/authoring.json,35132,"3.2, 3.4"
+stages/lake4/mission/canonical.json,58945,"3.2, 3.4"
+stages/lake4/mission/profile-closure.json,652,"3.2, 3.4"
+stages/lake4/mission/profile.json,648,"3.2, 3.4"
+stages/lake4/mission/source.json,7203,"3.2, 3.4"
+stages/lake8/config.json,2948,"3.2, 3.4"
+stages/lake8/formal/ConcreteSurvey.v,1609,"3.2, 3.4"
+stages/lake8/formal/MissionFacts.v,3678,"3.2, 3.4"
+stages/lake8/formal/MissionObligations.v,919,"3.2, 3.4"
+stages/lake8/formal/mission.xml,1832,"3.2, 3.4"
+stages/lake8/formal/properties.q,136,"3.2, 3.4"
+stages/lake8/formal/reference-schedule.json,2119,"3.2, 3.4"
+stages/lake8/formal/requirements.json,529,"3.2, 3.4"
+stages/lake8/formal/rocq.json,862,"3.2, 3.4"
+stages/lake8/formal/subject.json,871,"3.2, 3.4"
+stages/lake8/formal/uppaal.json,913705,"3.2, 3.4"
+stages/lake8/mission-package.manifest.json,13483,"3.2, 3.4"
+stages/lake8/mission/actions.json,1259,"3.2, 3.4"
+stages/lake8/mission/artifact.json,65049,"3.2, 3.4"
+stages/lake8/mission/authoring.json,63432,"3.2, 3.4"
+stages/lake8/mission/canonical.json,67341,"3.2, 3.4"
+stages/lake8/mission/profile-closure.json,652,"3.2, 3.4"
+stages/lake8/mission/profile.json,648,"3.2, 3.4"
+stages/lake8/mission/source.json,9865,"3.2, 3.4"
+stages/project16/config.json,3106,"3.2, 3.4"
+stages/project16/formal/ConcreteSurvey.v,2439,"3.2, 3.4"
+stages/project16/formal/MissionFacts.v,4848,"3.2, 3.4"
+stages/project16/formal/MissionObligations.v,921,"3.2, 3.4"
+stages/project16/formal/mission.xml,1977,"3.2, 3.4"
+stages/project16/formal/properties.q,136,"3.2, 3.4"
+stages/project16/formal/reference-schedule.json,4077,"3.2, 3.4"
+stages/project16/formal/requirements.json,1008,"3.2, 3.4"
+stages/project16/formal/rocq.json,862,"3.2, 3.4"
+stages/project16/formal/subject.json,876,"3.2, 3.4"
+stages/project16/formal/uppaal.json,1485735,"3.2, 3.4"
+stages/project16/mission-package.manifest.json,13489,"3.2, 3.4"
+stages/project16/mission/actions.json,2529,"3.2, 3.4"
+stages/project16/mission/artifact.json,111570,"3.2, 3.4"
+stages/project16/mission/authoring.json,120353,"3.2, 3.4"
+stages/project16/mission/canonical.json,84280,"3.2, 3.4"
+stages/project16/mission/profile-closure.json,652,"3.2, 3.4"
+stages/project16/mission/profile.json,648,"3.2, 3.4"
+stages/project16/mission/source.json,15246,"3.2, 3.4"
+stages/task_lineage.csv,7913,"3.2, 3.4"
+timing/action_requests.csv,1302,3.3
+timing/action_responses.csv,1686,3.3
+timing/first_fault/guard4d3-late/actual-verifier-witness.json,224,3.3
+timing/first_fault/guard4d3-late/browser-wasm.json,25275,3.3
+timing/first_fault/guard4d3-late/commands.json,3434,3.3
+timing/first_fault/guard4d3-late/model.xml,1734,3.3
+timing/first_fault/guard4d3-late/native.json,25275,3.3
+timing/first_fault/guard4d3-late/node-wasm.json,25275,3.3
+timing/first_fault/guard4d3-late/observation.json,499,3.3
+timing/first_fault/guard4d3-late/queries.q,136,3.3
+timing/first_fault/guard4d3-late/subject.json,946,3.3
+timing/first_fault/guard4d3-late/verifyta.json,7470,3.3
+timing/first_fault/guard4d3-p1-late/actual-verifier-witness.json,224,3.3
+timing/first_fault/guard4d3-p1-late/browser-wasm.json,33125,3.3
+timing/first_fault/guard4d3-p1-late/commands.json,5020,3.3
+timing/first_fault/guard4d3-p1-late/model.xml,1734,3.3
+timing/first_fault/guard4d3-p1-late/native.json,33125,3.3
+timing/first_fault/guard4d3-p1-late/node-wasm.json,33125,3.3
+timing/first_fault/guard4d3-p1-late/observation.json,503,3.3
+timing/first_fault/guard4d3-p1-late/queries.q,136,3.3
+timing/first_fault/guard4d3-p1-late/subject.json,946,3.3
+timing/first_fault/guard4d3-p1-late/verifyta.json,10351,3.3
+timing/first_fault/guard4d3-p2-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/guard4d3-p2-late/browser-wasm.json,42776,3.3
+timing/first_fault/guard4d3-p2-late/commands.json,6610,3.3
+timing/first_fault/guard4d3-p2-late/model.xml,1734,3.3
+timing/first_fault/guard4d3-p2-late/native.json,42776,3.3
+timing/first_fault/guard4d3-p2-late/node-wasm.json,42776,3.3
+timing/first_fault/guard4d3-p2-late/observation.json,505,3.3
+timing/first_fault/guard4d3-p2-late/queries.q,136,3.3
+timing/first_fault/guard4d3-p2-late/subject.json,946,3.3
+timing/first_fault/guard4d3-p2-late/verifyta.json,13249,3.3
+timing/first_fault/guard8d6-late/actual-verifier-witness.json,224,3.3
+timing/first_fault/guard8d6-late/browser-wasm.json,25275,3.3
+timing/first_fault/guard8d6-late/commands.json,3434,3.3
+timing/first_fault/guard8d6-late/model.xml,1774,3.3
+timing/first_fault/guard8d6-late/native.json,25275,3.3
+timing/first_fault/guard8d6-late/node-wasm.json,25275,3.3
+timing/first_fault/guard8d6-late/observation.json,499,3.3
+timing/first_fault/guard8d6-late/queries.q,136,3.3
+timing/first_fault/guard8d6-late/subject.json,946,3.3
+timing/first_fault/guard8d6-late/verifyta.json,7469,3.3
+timing/first_fault/guard8d6-p3-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/guard8d6-p3-late/browser-wasm.json,52420,3.3
+timing/first_fault/guard8d6-p3-late/commands.json,8199,3.3
+timing/first_fault/guard8d6-p3-late/model.xml,1772,3.3
+timing/first_fault/guard8d6-p3-late/native.json,52420,3.3
+timing/first_fault/guard8d6-p3-late/node-wasm.json,52420,3.3
+timing/first_fault/guard8d6-p3-late/observation.json,505,3.3
+timing/first_fault/guard8d6-p3-late/queries.q,136,3.3
+timing/first_fault/guard8d6-p3-late/subject.json,946,3.3
+timing/first_fault/guard8d6-p3-late/verifyta.json,16148,3.3
+timing/first_fault/guard8d6-p6-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/guard8d6-p6-late/browser-wasm.json,81394,3.3
+timing/first_fault/guard8d6-p6-late/commands.json,12969,3.3
+timing/first_fault/guard8d6-p6-late/model.xml,1772,3.3
+timing/first_fault/guard8d6-p6-late/native.json,81394,3.3
+timing/first_fault/guard8d6-p6-late/node-wasm.json,81394,3.3
+timing/first_fault/guard8d6-p6-late/observation.json,505,3.3
+timing/first_fault/guard8d6-p6-late/queries.q,136,3.3
+timing/first_fault/guard8d6-p6-late/subject.json,946,3.3
+timing/first_fault/guard8d6-p6-late/verifyta.json,24849,3.3
+timing/first_fault/nested8d3-late/actual-verifier-witness.json,224,3.3
+timing/first_fault/nested8d3-late/browser-wasm.json,21543,3.3
+timing/first_fault/nested8d3-late/commands.json,3441,3.3
+timing/first_fault/nested8d3-late/model.xml,1774,3.3
+timing/first_fault/nested8d3-late/native.json,21543,3.3
+timing/first_fault/nested8d3-late/node-wasm.json,21543,3.3
+timing/first_fault/nested8d3-late/observation.json,500,3.3
+timing/first_fault/nested8d3-late/queries.q,136,3.3
+timing/first_fault/nested8d3-late/subject.json,946,3.3
+timing/first_fault/nested8d3-late/verifyta.json,7468,3.3
+timing/first_fault/nested8d3-p3-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/nested8d3-p3-late/browser-wasm.json,50485,3.3
+timing/first_fault/nested8d3-p3-late/commands.json,8215,3.3
+timing/first_fault/nested8d3-p3-late/model.xml,1772,3.3
+timing/first_fault/nested8d3-p3-late/native.json,50485,3.3
+timing/first_fault/nested8d3-p3-late/node-wasm.json,50485,3.3
+timing/first_fault/nested8d3-p3-late/observation.json,506,3.3
+timing/first_fault/nested8d3-p3-late/queries.q,136,3.3
+timing/first_fault/nested8d3-p3-late/subject.json,946,3.3
+timing/first_fault/nested8d3-p3-late/verifyta.json,16149,3.3
+timing/first_fault/nested8d3-p6-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/nested8d3-p6-late/browser-wasm.json,79477,3.3
+timing/first_fault/nested8d3-p6-late/commands.json,12994,3.3
+timing/first_fault/nested8d3-p6-late/model.xml,1772,3.3
+timing/first_fault/nested8d3-p6-late/native.json,79477,3.3
+timing/first_fault/nested8d3-p6-late/node-wasm.json,79477,3.3
+timing/first_fault/nested8d3-p6-late/observation.json,506,3.3
+timing/first_fault/nested8d3-p6-late/queries.q,136,3.3
+timing/first_fault/nested8d3-p6-late/subject.json,946,3.3
+timing/first_fault/nested8d3-p6-late/verifyta.json,24850,3.3
+timing/first_fault/seq16d1-late/actual-verifier-witness.json,224,3.3
+timing/first_fault/seq16d1-late/browser-wasm.json,21515,3.3
+timing/first_fault/seq16d1-late/commands.json,3427,3.3
+timing/first_fault/seq16d1-late/model.xml,1855,3.3
+timing/first_fault/seq16d1-late/native.json,21515,3.3
+timing/first_fault/seq16d1-late/node-wasm.json,21515,3.3
+timing/first_fault/seq16d1-late/observation.json,498,3.3
+timing/first_fault/seq16d1-late/queries.q,136,3.3
+timing/first_fault/seq16d1-late/subject.json,946,3.3
+timing/first_fault/seq16d1-late/verifyta.json,7469,3.3
+timing/first_fault/seq16d1-p14-late/actual-verifier-witness.json,227,3.3
+timing/first_fault/seq16d1-p14-late/browser-wasm.json,156986,3.3
+timing/first_fault/seq16d1-p14-late/commands.json,25652,3.3
+timing/first_fault/seq16d1-p14-late/model.xml,1853,3.3
+timing/first_fault/seq16d1-p14-late/native.json,156986,3.3
+timing/first_fault/seq16d1-p14-late/node-wasm.json,156986,3.3
+timing/first_fault/seq16d1-p14-late/observation.json,505,3.3
+timing/first_fault/seq16d1-p14-late/queries.q,136,3.3
+timing/first_fault/seq16d1-p14-late/subject.json,946,3.3
+timing/first_fault/seq16d1-p14-late/verifyta.json,48160,3.3
+timing/first_fault/seq16d1-p7-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/seq16d1-p7-late/browser-wasm.json,89027,3.3
+timing/first_fault/seq16d1-p7-late/commands.json,14531,3.3
+timing/first_fault/seq16d1-p7-late/model.xml,1853,3.3
+timing/first_fault/seq16d1-p7-late/native.json,89027,3.3
+timing/first_fault/seq16d1-p7-late/node-wasm.json,89027,3.3
+timing/first_fault/seq16d1-p7-late/observation.json,504,3.3
+timing/first_fault/seq16d1-p7-late/queries.q,136,3.3
+timing/first_fault/seq16d1-p7-late/subject.json,946,3.3
+timing/first_fault/seq16d1-p7-late/verifyta.json,27750,3.3
+timing/first_fault/seq4d1-late/actual-verifier-witness.json,224,3.3
+timing/first_fault/seq4d1-late/browser-wasm.json,21501,3.3
+timing/first_fault/seq4d1-late/commands.json,3420,3.3
+timing/first_fault/seq4d1-late/model.xml,1734,3.3
+timing/first_fault/seq4d1-late/native.json,21501,3.3
+timing/first_fault/seq4d1-late/node-wasm.json,21501,3.3
+timing/first_fault/seq4d1-late/observation.json,497,3.3
+timing/first_fault/seq4d1-late/queries.q,136,3.3
+timing/first_fault/seq4d1-late/subject.json,946,3.3
+timing/first_fault/seq4d1-late/verifyta.json,7469,3.3
+timing/first_fault/seq4d1-p1-late/actual-verifier-witness.json,224,3.3
+timing/first_fault/seq4d1-p1-late/browser-wasm.json,31118,3.3
+timing/first_fault/seq4d1-p1-late/commands.json,5000,3.3
+timing/first_fault/seq4d1-p1-late/model.xml,1734,3.3
+timing/first_fault/seq4d1-p1-late/native.json,31118,3.3
+timing/first_fault/seq4d1-p1-late/node-wasm.json,31118,3.3
+timing/first_fault/seq4d1-p1-late/observation.json,501,3.3
+timing/first_fault/seq4d1-p1-late/queries.q,136,3.3
+timing/first_fault/seq4d1-p1-late/subject.json,946,3.3
+timing/first_fault/seq4d1-p1-late/verifyta.json,10351,3.3
+timing/first_fault/seq4d1-p2-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/seq4d1-p2-late/browser-wasm.json,40757,3.3
+timing/first_fault/seq4d1-p2-late/commands.json,6584,3.3
+timing/first_fault/seq4d1-p2-late/model.xml,1734,3.3
+timing/first_fault/seq4d1-p2-late/native.json,40757,3.3
+timing/first_fault/seq4d1-p2-late/node-wasm.json,40757,3.3
+timing/first_fault/seq4d1-p2-late/observation.json,503,3.3
+timing/first_fault/seq4d1-p2-late/queries.q,136,3.3
+timing/first_fault/seq4d1-p2-late/subject.json,946,3.3
+timing/first_fault/seq4d1-p2-late/verifyta.json,13249,3.3
+timing/first_fault/seq8d1-late/actual-verifier-witness.json,224,3.3
+timing/first_fault/seq8d1-late/browser-wasm.json,21501,3.3
+timing/first_fault/seq8d1-late/commands.json,3420,3.3
+timing/first_fault/seq8d1-late/model.xml,1774,3.3
+timing/first_fault/seq8d1-late/native.json,21501,3.3
+timing/first_fault/seq8d1-late/node-wasm.json,21501,3.3
+timing/first_fault/seq8d1-late/observation.json,497,3.3
+timing/first_fault/seq8d1-late/queries.q,136,3.3
+timing/first_fault/seq8d1-late/subject.json,946,3.3
+timing/first_fault/seq8d1-late/verifyta.json,7469,3.3
+timing/first_fault/seq8d1-p3-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/seq8d1-p3-late/browser-wasm.json,50389,3.3
+timing/first_fault/seq8d1-p3-late/commands.json,8167,3.3
+timing/first_fault/seq8d1-p3-late/model.xml,1772,3.3
+timing/first_fault/seq8d1-p3-late/native.json,50389,3.3
+timing/first_fault/seq8d1-p3-late/node-wasm.json,50389,3.3
+timing/first_fault/seq8d1-p3-late/observation.json,503,3.3
+timing/first_fault/seq8d1-p3-late/queries.q,136,3.3
+timing/first_fault/seq8d1-p3-late/subject.json,946,3.3
+timing/first_fault/seq8d1-p3-late/verifyta.json,16149,3.3
+timing/first_fault/seq8d1-p6-late/actual-verifier-witness.json,226,3.3
+timing/first_fault/seq8d1-p6-late/browser-wasm.json,79327,3.3
+timing/first_fault/seq8d1-p6-late/commands.json,12919,3.3
+timing/first_fault/seq8d1-p6-late/model.xml,1772,3.3
+timing/first_fault/seq8d1-p6-late/native.json,79327,3.3
+timing/first_fault/seq8d1-p6-late/node-wasm.json,79327,3.3
+timing/first_fault/seq8d1-p6-late/observation.json,503,3.3
+timing/first_fault/seq8d1-p6-late/queries.q,136,3.3
+timing/first_fault/seq8d1-p6-late/subject.json,946,3.3
+timing/first_fault/seq8d1-p6-late/verifyta.json,24849,3.3
+timing/first_fault_comparison.csv,3287,3.3
+timing/model_records.csv,8596,3.3
+timing/positional_comparison.csv,499,3.3
+timing/terminal_outcomes.csv,110,3.3

@@ -1,0 +1,6 @@
+control,manifest_refreshed,exit_code,diagnostic,completed,observations_written
+missing-raster,false,1,MISSING_FILE,false,0
+altered-weights,false,1,CONTENT_MISMATCH,false,0
+missing-inference-engine,false,1,MISSING_FILE,false,0
+stale-model-binding,true,1,BINDING_MISMATCH,false,0
+window-outside-map,true,1,WINDOW_OUTSIDE_MAP,false,0

@@ -1,0 +1,38 @@
+{
+  "requiredTaskIds": [
+    "behavior.task.1.action",
+    "behavior.task.2.action",
+    "behavior.task.3.action",
+    "behavior.task.4.action",
+    "behavior.task.5.action",
+    "behavior.task.6.action",
+    "behavior.task.7.action",
+    "behavior.task.8.action",
+    "behavior.task.9.action",
+    "behavior.task.10.action",
+    "behavior.task.11.action",
+    "behavior.task.12.action",
+    "behavior.task.13.action",
+    "behavior.task.14.action",
+    "behavior.task.15.action",
+    "behavior.task.16.action"
+  ],
+  "requiredActions": [
+    "action.readRaster",
+    "action.prepareTensor",
+    "action.classifyLandCover",
+    "action.writeObservation",
+    "action.readRaster",
+    "action.prepareTensor",
+    "action.classifyLandCover",
+    "action.writeObservation",
+    "action.readRaster",
+    "action.prepareTensor",
+    "action.classifyLandCover",
+    "action.writeObservation",
+    "action.readRaster",
+    "action.prepareTensor",
+    "action.classifyLandCover",
+    "action.writeObservation"
+  ]
+}

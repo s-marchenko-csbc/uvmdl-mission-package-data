@@ -1,0 +1,4 @@
+schedule,terminal_status,terminal_ms,first_fault_ms
+early,completed,23,
+upper,completed,26,
+late,failed,15,15

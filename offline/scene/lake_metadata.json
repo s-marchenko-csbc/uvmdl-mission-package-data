@@ -1,0 +1,47 @@
+{
+  "id": "lake-raster",
+  "kind": "georeferenced 8-bit RGB raster",
+  "width": 1024,
+  "height": 1024,
+  "crs": "EPSG:32632",
+  "epsg": 32632,
+  "affine": [
+    10.0,
+    0.0,
+    494880.0,
+    0.0,
+    -10.0,
+    5289750.0
+  ],
+  "bounds": [
+    494880.0,
+    5279510.0,
+    505120.0,
+    5289750.0
+  ],
+  "resolutionMetres": [
+    10.0,
+    10.0
+  ],
+  "bands": [
+    "red",
+    "green",
+    "blue"
+  ],
+  "sha256": "73078e5e21aad777121d7e07372a2f99e3a8f1c1ba7906e8f64678de54b177d5",
+  "source": {
+    "attribution": "Contains modified Copernicus Sentinel-2 data (2024).",
+    "stacId": "S2B_32TMT_20240823_0_L2A",
+    "observationTime": "2024-08-23T10:27:45.974000Z",
+    "asset": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/32/T/MT/2024/8/S2B_32TMT_20240823_0_L2A/TCI.tif",
+    "sourceWindowPixels": [
+      9492,
+      1029,
+      1024,
+      1024
+    ],
+    "nativeScaleMetres": 10,
+    "processing": "Native RGB crop without resampling",
+    "stacItem": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_32TMT_20240823_0_L2A"
+  }
+}

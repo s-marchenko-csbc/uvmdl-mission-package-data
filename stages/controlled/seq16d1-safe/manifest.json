@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "article-unified-candidate-v0.3",
+  "profile": "ARTICLE-UNIFIED-SCRIPT-ACQUISITION-V03",
+  "sourceClosureSha256": "bc6463005ec642272e1bb51e885764b4ecac4c63ec0b45af0094391b446b5273",
+  "files": [
+    {
+      "path": "artifact.json",
+      "sha256": "a482d2e1005657f10274948ea7431133c22640a2bad2b88e673a557b7ae5886b",
+      "bytes": 103781,
+      "role": "artifact"
+    },
+    {
+      "path": "authoring.json",
+      "sha256": "c2c4edfce834452901f7be0a17d4cbbbe84ca63744a617a6c1f0af8cbce7c1b6",
+      "bytes": 114379,
+      "role": "authoring"
+    },
+    {
+      "path": "canonical.json",
+      "sha256": "b35989b090b89945833441c011c74dcaebd41b1cd9d6d0914171d3c990de5cc8",
+      "bytes": 79425,
+      "role": "canonical"
+    },
+    {
+      "path": "commands.json",
+      "sha256": "fc41a569b8c905522af7e19f296f301698eb0f04576df504b90cef168c2fa105",
+      "bytes": 25870,
+      "role": "commands"
+    },
+    {
+      "path": "configuration.json",
+      "sha256": "7efe00d9750b784813a3a274e614955541b38777cfd3ed5ee44c7012a3d489d7",
+      "bytes": 3974,
+      "role": "configuration"
+    },
+    {
+      "path": "evidence/browser.json",
+      "sha256": "747fc8189ca9321dcf5c212c1c47874a02577987662fc6c9b783a0d58120107d",
+      "bytes": 166019,
+      "role": "browser"
+    },
+    {
+      "path": "evidence/native.json",
+      "sha256": "155b23fff104d0d89e4705524944230a89fb873fb02a3256eae2d1e4f87e96c8",
+      "bytes": 155256,
+      "role": "native"
+    },
+    {
+      "path": "evidence/rocq.json",
+      "sha256": "3d4685b503c3bf397c35c393fac58a1ecb8d96a104cea17b0ad3db94e3d92f71",
+      "bytes": 418,
+      "role": "rocq"
+    },
+    {
+      "path": "evidence/uppaal.json",
+      "sha256": "c14414ed2cc779e84d0783f5f3b1f002c0a30621b963164e45a57664a7f88597",
+      "bytes": 25382,
+      "role": "uppaal"
+    },
+    {
+      "path": "evidence/wasm.json",
+      "sha256": "155b23fff104d0d89e4705524944230a89fb873fb02a3256eae2d1e4f87e96c8",
+      "bytes": 155256,
+      "role": "wasm"
+    },
+    {
+      "path": "formal/model.xml",
+      "sha256": "fe022feea10e9bee528ccf2789658b87b5f7a7c677609df76edb968611e354e4",
+      "bytes": 1853
+    },
+    {
+      "path": "formal/queries.q",
+      "sha256": "b7f4bcd124598aa692c59adede155213a0eccda73bad903f01f78494cfbdb982",
+      "bytes": 136
+    },
+    {
+      "path": "proof/checker.json",
+      "sha256": "82621198217b8e211ae5b8d6f137faed9a280a896a0e60684fca7d35f70e8ed1",
+      "bytes": 499
+    },
+    {
+      "path": "proof/compile.json",
+      "sha256": "1f39fb78e4f17efb31463aaf35466a78a6b38993ecf680ffb940434c48aab049",
+      "bytes": 100
+    },
+    {
+      "path": "proof/Experiment_20.v",
+      "sha256": "e2e062262b70dfa2d0a9f711b5be74f124a1340ef45396dcd6ce8387f99c6d48",
+      "bytes": 2215
+    },
+    {
+      "path": "proof/MissionFacts.v",
+      "sha256": "8f278f56b87be5840248483eb7c9052daab5b0c6122cc8de8df53daae18ac4fb",
+      "bytes": 4029
+    },
+    {
+      "path": "proof/MissionObligations.v",
+      "sha256": "d4ebfc577724218ebff76a775eceee2da08c9516c738b77ba1a87b4080ccf9aa",
+      "bytes": 926
+    },
+    {
+      "path": "requirements.json",
+      "sha256": "0b90e348d73b1402ea838f4915aa23ecee28f4cb70be7c15c0f9ffc81dbe6f61",
+      "bytes": 2277,
+      "role": "requirements"
+    },
+    {
+      "path": "runtime/core.wasm",
+      "sha256": "5c618a1797d71f6042e6778d3191a298b4d22c93e6063b5c0c9d518963eedca1",
+      "bytes": 1065609,
+      "role": "wasmBinary"
+    },
+    {
+      "path": "runtime/native.exe",
+      "sha256": "912e107d46156ca400b879ace79d57ac64a1b166ed991355a1383a7ba1fb73ae",
+      "bytes": 685056,
+      "role": "nativeBinary"
+    },
+    {
+      "path": "source.json",
+      "sha256": "5a48966562cc376e574f7eb33c87eb169a016e056a239dcb7a127efc323cb3be",
+      "bytes": 13599,
+      "role": "source"
+    },
+    {
+      "path": "subject.json",
+      "sha256": "445848fc3490f0cc0ed64480e0cfe062bd8c98f1074a5b000c54bbf9ddcb5d00",
+      "bytes": 946,
+      "role": "subject"
+    }
+  ]
+}

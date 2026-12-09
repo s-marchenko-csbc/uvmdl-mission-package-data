@@ -1,0 +1,3023 @@
+{
+  "schemaVersion": "uvmdl-native-temporal-case-v0.1",
+  "ok": true,
+  "code": "OK",
+  "steps": [
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 0,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.1.action",
+        "pendingActions": 0,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.1",
+            "contractId": "tr.1.timeContract",
+            "stateId": "behavior.task.1.action",
+            "activationId": 0,
+            "dueAtMs": 6,
+            "unreachable": false,
+            "order": 0
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.1.action",
+            "enteredAtMs": 0,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.BIND:article-v03:0:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 0,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.1.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+            "invocationId": "invocation.task.1.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.1",
+            "contractId": "tr.1.timeContract",
+            "stateId": "behavior.task.1.action",
+            "activationId": 0,
+            "dueAtMs": 6,
+            "unreachable": false,
+            "order": 0
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.1.action",
+            "enteredAtMs": 0,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0",
+        "action.requested:run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 1,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.1.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+            "invocationId": "invocation.task.1.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.1",
+            "contractId": "tr.1.timeContract",
+            "stateId": "behavior.task.1.action",
+            "activationId": 0,
+            "dueAtMs": 6,
+            "unreachable": false,
+            "order": 0
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.1.action",
+            "enteredAtMs": 0,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 1,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.1.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+            "invocationId": "invocation.task.1.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.1",
+            "contractId": "tr.1.timeContract",
+            "stateId": "behavior.task.1.action",
+            "activationId": 0,
+            "dueAtMs": 6,
+            "unreachable": false,
+            "order": 0
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.1.action",
+            "enteredAtMs": 0,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 2,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.1.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+            "invocationId": "invocation.task.1.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.1",
+            "contractId": "tr.1.timeContract",
+            "stateId": "behavior.task.1.action",
+            "activationId": 0,
+            "dueAtMs": 6,
+            "unreachable": false,
+            "order": 0
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.1.action",
+            "enteredAtMs": 0,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:2"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 2,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.1.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+            "invocationId": "invocation.task.1.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.1",
+            "contractId": "tr.1.timeContract",
+            "stateId": "behavior.task.1.action",
+            "activationId": 0,
+            "dueAtMs": 6,
+            "unreachable": false,
+            "order": 0
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.1.action",
+            "enteredAtMs": 0,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 3,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.1.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+            "invocationId": "invocation.task.1.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.1",
+            "contractId": "tr.1.timeContract",
+            "stateId": "behavior.task.1.action",
+            "activationId": 0,
+            "dueAtMs": 6,
+            "unreachable": false,
+            "order": 0
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.1.action",
+            "enteredAtMs": 0,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:3"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 3,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.2.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1",
+            "invocationId": "invocation.task.2.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.2",
+            "contractId": "tr.2.timeContract",
+            "stateId": "behavior.task.2.action",
+            "activationId": 1,
+            "dueAtMs": 9,
+            "unreachable": false,
+            "order": 2
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.2.action",
+            "enteredAtMs": 3,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "action.succeeded:run:11:article-v03:epoch:0:invocation.task.1.action.inspect#1#1",
+        "candidates:1",
+        "selected:tr.1",
+        "action.requested:run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 4,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.2.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1",
+            "invocationId": "invocation.task.2.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.2",
+            "contractId": "tr.2.timeContract",
+            "stateId": "behavior.task.2.action",
+            "activationId": 1,
+            "dueAtMs": 9,
+            "unreachable": false,
+            "order": 2
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.2.action",
+            "enteredAtMs": 3,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:4"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 4,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.2.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1",
+            "invocationId": "invocation.task.2.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.2",
+            "contractId": "tr.2.timeContract",
+            "stateId": "behavior.task.2.action",
+            "activationId": 1,
+            "dueAtMs": 9,
+            "unreachable": false,
+            "order": 2
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.2.action",
+            "enteredAtMs": 3,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 5,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.2.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1",
+            "invocationId": "invocation.task.2.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.2",
+            "contractId": "tr.2.timeContract",
+            "stateId": "behavior.task.2.action",
+            "activationId": 1,
+            "dueAtMs": 9,
+            "unreachable": false,
+            "order": 2
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.2.action",
+            "enteredAtMs": 3,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:5"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 5,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.2.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1",
+            "invocationId": "invocation.task.2.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.2",
+            "contractId": "tr.2.timeContract",
+            "stateId": "behavior.task.2.action",
+            "activationId": 1,
+            "dueAtMs": 9,
+            "unreachable": false,
+            "order": 2
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.2.action",
+            "enteredAtMs": 3,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 6,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.2.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1",
+            "invocationId": "invocation.task.2.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.2",
+            "contractId": "tr.2.timeContract",
+            "stateId": "behavior.task.2.action",
+            "activationId": 1,
+            "dueAtMs": 9,
+            "unreachable": false,
+            "order": 2
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.2.action",
+            "enteredAtMs": 3,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:6"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 6,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.3.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1",
+            "invocationId": "invocation.task.3.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.3",
+            "contractId": "tr.3.timeContract",
+            "stateId": "behavior.task.3.action",
+            "activationId": 2,
+            "dueAtMs": 12,
+            "unreachable": false,
+            "order": 4
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.3.action",
+            "enteredAtMs": 6,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "action.succeeded:run:11:article-v03:epoch:0:invocation.task.2.action.inspect#2#1",
+        "candidates:1",
+        "selected:tr.2",
+        "action.requested:run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 7,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.3.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1",
+            "invocationId": "invocation.task.3.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.3",
+            "contractId": "tr.3.timeContract",
+            "stateId": "behavior.task.3.action",
+            "activationId": 2,
+            "dueAtMs": 12,
+            "unreachable": false,
+            "order": 4
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.3.action",
+            "enteredAtMs": 6,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:7"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 7,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.3.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1",
+            "invocationId": "invocation.task.3.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.3",
+            "contractId": "tr.3.timeContract",
+            "stateId": "behavior.task.3.action",
+            "activationId": 2,
+            "dueAtMs": 12,
+            "unreachable": false,
+            "order": 4
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.3.action",
+            "enteredAtMs": 6,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 8,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.3.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1",
+            "invocationId": "invocation.task.3.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.3",
+            "contractId": "tr.3.timeContract",
+            "stateId": "behavior.task.3.action",
+            "activationId": 2,
+            "dueAtMs": 12,
+            "unreachable": false,
+            "order": 4
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.3.action",
+            "enteredAtMs": 6,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:8"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 8,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.3.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1",
+            "invocationId": "invocation.task.3.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.3",
+            "contractId": "tr.3.timeContract",
+            "stateId": "behavior.task.3.action",
+            "activationId": 2,
+            "dueAtMs": 12,
+            "unreachable": false,
+            "order": 4
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.3.action",
+            "enteredAtMs": 6,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 9,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.3.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1",
+            "invocationId": "invocation.task.3.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.3",
+            "contractId": "tr.3.timeContract",
+            "stateId": "behavior.task.3.action",
+            "activationId": 2,
+            "dueAtMs": 12,
+            "unreachable": false,
+            "order": 4
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.3.action",
+            "enteredAtMs": 6,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:9"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 9,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.4.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1",
+            "invocationId": "invocation.task.4.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.4",
+            "contractId": "tr.4.timeContract",
+            "stateId": "behavior.task.4.action",
+            "activationId": 3,
+            "dueAtMs": 15,
+            "unreachable": false,
+            "order": 6
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.4.action",
+            "enteredAtMs": 9,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "action.succeeded:run:11:article-v03:epoch:0:invocation.task.3.action.inspect#3#1",
+        "candidates:1",
+        "selected:tr.3",
+        "action.requested:run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 10,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.4.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1",
+            "invocationId": "invocation.task.4.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.4",
+            "contractId": "tr.4.timeContract",
+            "stateId": "behavior.task.4.action",
+            "activationId": 3,
+            "dueAtMs": 15,
+            "unreachable": false,
+            "order": 6
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.4.action",
+            "enteredAtMs": 9,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:10"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 10,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.4.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1",
+            "invocationId": "invocation.task.4.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.4",
+            "contractId": "tr.4.timeContract",
+            "stateId": "behavior.task.4.action",
+            "activationId": 3,
+            "dueAtMs": 15,
+            "unreachable": false,
+            "order": 6
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.4.action",
+            "enteredAtMs": 9,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 11,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.4.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1",
+            "invocationId": "invocation.task.4.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.4",
+            "contractId": "tr.4.timeContract",
+            "stateId": "behavior.task.4.action",
+            "activationId": 3,
+            "dueAtMs": 15,
+            "unreachable": false,
+            "order": 6
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.4.action",
+            "enteredAtMs": 9,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:11"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 11,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.4.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1",
+            "invocationId": "invocation.task.4.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.4",
+            "contractId": "tr.4.timeContract",
+            "stateId": "behavior.task.4.action",
+            "activationId": 3,
+            "dueAtMs": 15,
+            "unreachable": false,
+            "order": 6
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.4.action",
+            "enteredAtMs": 9,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 12,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.4.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1",
+            "invocationId": "invocation.task.4.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.4",
+            "contractId": "tr.4.timeContract",
+            "stateId": "behavior.task.4.action",
+            "activationId": 3,
+            "dueAtMs": 15,
+            "unreachable": false,
+            "order": 6
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.4.action",
+            "enteredAtMs": 9,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:12"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 12,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.5.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.5.action.inspect#5#1",
+            "invocationId": "invocation.task.5.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.5",
+            "contractId": "tr.5.timeContract",
+            "stateId": "behavior.task.5.action",
+            "activationId": 4,
+            "dueAtMs": 18,
+            "unreachable": false,
+            "order": 8
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.5.action",
+            "enteredAtMs": 12,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "action.succeeded:run:11:article-v03:epoch:0:invocation.task.4.action.inspect#4#1",
+        "candidates:1",
+        "selected:tr.4",
+        "action.requested:run:11:article-v03:epoch:0:invocation.task.5.action.inspect#5#1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 13,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.5.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.5.action.inspect#5#1",
+            "invocationId": "invocation.task.5.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.5",
+            "contractId": "tr.5.timeContract",
+            "stateId": "behavior.task.5.action",
+            "activationId": 4,
+            "dueAtMs": 18,
+            "unreachable": false,
+            "order": 8
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.5.action",
+            "enteredAtMs": 12,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:13"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 13,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.5.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.5.action.inspect#5#1",
+            "invocationId": "invocation.task.5.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.5",
+            "contractId": "tr.5.timeContract",
+            "stateId": "behavior.task.5.action",
+            "activationId": 4,
+            "dueAtMs": 18,
+            "unreachable": false,
+            "order": 8
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.5.action",
+            "enteredAtMs": 12,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 14,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.5.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.5.action.inspect#5#1",
+            "invocationId": "invocation.task.5.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.5",
+            "contractId": "tr.5.timeContract",
+            "stateId": "behavior.task.5.action",
+            "activationId": 4,
+            "dueAtMs": 18,
+            "unreachable": false,
+            "order": 8
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.5.action",
+            "enteredAtMs": 12,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:14"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 14,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.5.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.5.action.inspect#5#1",
+            "invocationId": "invocation.task.5.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.5",
+            "contractId": "tr.5.timeContract",
+            "stateId": "behavior.task.5.action",
+            "activationId": 4,
+            "dueAtMs": 18,
+            "unreachable": false,
+            "order": 8
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.5.action",
+            "enteredAtMs": 12,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 15,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.5.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.5.action.inspect#5#1",
+            "invocationId": "invocation.task.5.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.5",
+            "contractId": "tr.5.timeContract",
+            "stateId": "behavior.task.5.action",
+            "activationId": 4,
+            "dueAtMs": 18,
+            "unreachable": false,
+            "order": 8
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.5.action",
+            "enteredAtMs": 12,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:15"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 15,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.6.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.6.action.inspect#6#1",
+            "invocationId": "invocation.task.6.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.6",
+            "contractId": "tr.6.timeContract",
+            "stateId": "behavior.task.6.action",
+            "activationId": 5,
+            "dueAtMs": 21,
+            "unreachable": false,
+            "order": 10
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.6.action",
+            "enteredAtMs": 15,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "action.succeeded:run:11:article-v03:epoch:0:invocation.task.5.action.inspect#5#1",
+        "candidates:1",
+        "selected:tr.5",
+        "action.requested:run:11:article-v03:epoch:0:invocation.task.6.action.inspect#6#1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 16,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.6.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.6.action.inspect#6#1",
+            "invocationId": "invocation.task.6.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.6",
+            "contractId": "tr.6.timeContract",
+            "stateId": "behavior.task.6.action",
+            "activationId": 5,
+            "dueAtMs": 21,
+            "unreachable": false,
+            "order": 10
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.6.action",
+            "enteredAtMs": 15,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:16"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 16,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.6.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.6.action.inspect#6#1",
+            "invocationId": "invocation.task.6.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.6",
+            "contractId": "tr.6.timeContract",
+            "stateId": "behavior.task.6.action",
+            "activationId": 5,
+            "dueAtMs": 21,
+            "unreachable": false,
+            "order": 10
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.6.action",
+            "enteredAtMs": 15,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 17,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.6.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.6.action.inspect#6#1",
+            "invocationId": "invocation.task.6.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.6",
+            "contractId": "tr.6.timeContract",
+            "stateId": "behavior.task.6.action",
+            "activationId": 5,
+            "dueAtMs": 21,
+            "unreachable": false,
+            "order": 10
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.6.action",
+            "enteredAtMs": 15,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:17"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 17,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.6.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.6.action.inspect#6#1",
+            "invocationId": "invocation.task.6.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.6",
+            "contractId": "tr.6.timeContract",
+            "stateId": "behavior.task.6.action",
+            "activationId": 5,
+            "dueAtMs": 21,
+            "unreachable": false,
+            "order": 10
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.6.action",
+            "enteredAtMs": 15,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 18,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.6.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.6.action.inspect#6#1",
+            "invocationId": "invocation.task.6.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.6",
+            "contractId": "tr.6.timeContract",
+            "stateId": "behavior.task.6.action",
+            "activationId": 5,
+            "dueAtMs": 21,
+            "unreachable": false,
+            "order": 10
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.6.action",
+            "enteredAtMs": 15,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:18"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 18,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.7.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.7.action.inspect#7#1",
+            "invocationId": "invocation.task.7.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.7",
+            "contractId": "tr.7.timeContract",
+            "stateId": "behavior.task.7.action",
+            "activationId": 6,
+            "dueAtMs": 24,
+            "unreachable": false,
+            "order": 12
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.7.action",
+            "enteredAtMs": 18,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "action.succeeded:run:11:article-v03:epoch:0:invocation.task.6.action.inspect#6#1",
+        "candidates:1",
+        "selected:tr.6",
+        "action.requested:run:11:article-v03:epoch:0:invocation.task.7.action.inspect#7#1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 19,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.7.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.7.action.inspect#7#1",
+            "invocationId": "invocation.task.7.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.7",
+            "contractId": "tr.7.timeContract",
+            "stateId": "behavior.task.7.action",
+            "activationId": 6,
+            "dueAtMs": 24,
+            "unreachable": false,
+            "order": 12
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.7.action",
+            "enteredAtMs": 18,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:19"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 19,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.7.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.7.action.inspect#7#1",
+            "invocationId": "invocation.task.7.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.7",
+            "contractId": "tr.7.timeContract",
+            "stateId": "behavior.task.7.action",
+            "activationId": 6,
+            "dueAtMs": 24,
+            "unreachable": false,
+            "order": 12
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.7.action",
+            "enteredAtMs": 18,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 20,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.7.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.7.action.inspect#7#1",
+            "invocationId": "invocation.task.7.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.7",
+            "contractId": "tr.7.timeContract",
+            "stateId": "behavior.task.7.action",
+            "activationId": 6,
+            "dueAtMs": 24,
+            "unreachable": false,
+            "order": 12
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.7.action",
+            "enteredAtMs": 18,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:20"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 20,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.7.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.7.action.inspect#7#1",
+            "invocationId": "invocation.task.7.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.7",
+            "contractId": "tr.7.timeContract",
+            "stateId": "behavior.task.7.action",
+            "activationId": 6,
+            "dueAtMs": 24,
+            "unreachable": false,
+            "order": 12
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.7.action",
+            "enteredAtMs": 18,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 21,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.7.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.7.action.inspect#7#1",
+            "invocationId": "invocation.task.7.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.7",
+            "contractId": "tr.7.timeContract",
+            "stateId": "behavior.task.7.action",
+            "activationId": 6,
+            "dueAtMs": 24,
+            "unreachable": false,
+            "order": 12
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.7.action",
+            "enteredAtMs": 18,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:21"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 21,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 0,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "action.succeeded:run:11:article-v03:epoch:0:invocation.task.7.action.inspect#7#1",
+        "candidates:1",
+        "selected:tr.7",
+        "action.requested:run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 22,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:22"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 22,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 1,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 23,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:23"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 23,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 2,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 24,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:24"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 24,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 3,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 25,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 4,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:25"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 25,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 4,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 26,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 5,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:26"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 26,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 5,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "candidates:0"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 27,
+        "paused": false,
+        "terminal": false,
+        "finalStatus": "running",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 1,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [
+          {
+            "occurrenceId": "run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+            "invocationId": "invocation.task.8.action.inspect",
+            "attempt": 1,
+            "timeoutDueAtMs": 0
+          }
+        ],
+        "timers": [],
+        "contractExpiries": [
+          {
+            "transitionId": "tr.8",
+            "contractId": "tr.8.timeContract",
+            "stateId": "behavior.task.8.action",
+            "activationId": 7,
+            "dueAtMs": 27,
+            "unreachable": false,
+            "order": 14
+          }
+        ],
+        "taskObservations": [
+          {
+            "stateId": "behavior.task.8.action",
+            "enteredAtMs": 21,
+            "elapsedMs": 6,
+            "minimumMs": 0,
+            "maximumMs": null,
+            "minimumSatisfied": true,
+            "maximumViolated": false
+          }
+        ]
+      },
+      "trace": [
+        "temporal.clock.ADVANCE:article-v03:0:27",
+        "temporal.contract.window.violated:tr.8.timeContract:behavior.task.8.action:6"
+      ]
+    },
+    {
+      "ok": true,
+      "code": "OK",
+      "state": {
+        "enabled": true,
+        "bound": true,
+        "missionId": "mission.scientific.seq16d1",
+        "canonicalSourceDigest": "C8188E712D8668D11B78D56289DA0DEAEF6CE517232F054853796C23E5CF6B40",
+        "runId": "article-v03",
+        "epoch": 0,
+        "missionTimeMs": 27,
+        "paused": false,
+        "terminal": true,
+        "finalStatus": "failed",
+        "activeStateId": "behavior.task.8.action",
+        "pendingActions": 0,
+        "bufferedInputs": 0,
+        "scheduledRetries": [],
+        "pendingActionDetails": [],
+        "timers": [],
+        "contractExpiries": [],
+        "taskObservations": []
+      },
+      "trace": [
+        "temporal.contract.fault:tr.8.timeContract:tr.8:behavior.task.8.action:27:deadlineMs:5",
+        "action.cancelled_on_contract_fault:run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1",
+        "mission.failed",
+        "temporal.input.cancelled_on_source_exit:run:11:article-v03:epoch:0:invocation.task.8.action.inspect#8#1"
+      ]
+    }
+  ]
+}

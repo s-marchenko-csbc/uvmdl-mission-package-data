@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "uvmdl-mission-profile-v0.1",
+  "profileId": "profile.article.land-cover",
+  "profileVersion": "1.0.0",
+  "profileTypeId": "uvmdl.article.raster-inference",
+  "dependencies": [],
+  "compatibility": [],
+  "payload": {
+    "actionCompletionSource": "VERIFIED_HANDLER_RETURN",
+    "actions": [
+      "action.readRaster",
+      "action.prepareTensor",
+      "action.classifyLandCover",
+      "action.writeObservation"
+    ],
+    "input": "georeferenced RGB raster",
+    "output": "one georeferenced class observation per sampled window",
+    "execution": "stationary offline geospatial analysis",
+    "physicalActuators": []
+  }
+}

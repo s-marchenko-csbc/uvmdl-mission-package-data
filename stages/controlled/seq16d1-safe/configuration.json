@@ -1,0 +1,156 @@
+{
+  "schemaVersion": "article-unified-exact-environment-v0.3",
+  "variant": "SAFE",
+  "profile": "BOUNDED_ACYCLIC_STATIC_TASK_COMPLETION_WINDOWS",
+  "schedule": [
+    {
+      "taskId": "behavior.task.1.action",
+      "invocationId": "invocation.task.1.action.inspect",
+      "enteredAtMs": 0,
+      "readyAtMs": 3,
+      "exitAtMs": 3,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.2.action",
+      "invocationId": "invocation.task.2.action.inspect",
+      "enteredAtMs": 3,
+      "readyAtMs": 6,
+      "exitAtMs": 6,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.3.action",
+      "invocationId": "invocation.task.3.action.inspect",
+      "enteredAtMs": 6,
+      "readyAtMs": 9,
+      "exitAtMs": 9,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.4.action",
+      "invocationId": "invocation.task.4.action.inspect",
+      "enteredAtMs": 9,
+      "readyAtMs": 12,
+      "exitAtMs": 12,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.5.action",
+      "invocationId": "invocation.task.5.action.inspect",
+      "enteredAtMs": 12,
+      "readyAtMs": 15,
+      "exitAtMs": 15,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.6.action",
+      "invocationId": "invocation.task.6.action.inspect",
+      "enteredAtMs": 15,
+      "readyAtMs": 18,
+      "exitAtMs": 18,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.7.action",
+      "invocationId": "invocation.task.7.action.inspect",
+      "enteredAtMs": 18,
+      "readyAtMs": 21,
+      "exitAtMs": 21,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.8.action",
+      "invocationId": "invocation.task.8.action.inspect",
+      "enteredAtMs": 21,
+      "readyAtMs": 24,
+      "exitAtMs": 24,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.9.action",
+      "invocationId": "invocation.task.9.action.inspect",
+      "enteredAtMs": 24,
+      "readyAtMs": 27,
+      "exitAtMs": 27,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.10.action",
+      "invocationId": "invocation.task.10.action.inspect",
+      "enteredAtMs": 27,
+      "readyAtMs": 30,
+      "exitAtMs": 30,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.11.action",
+      "invocationId": "invocation.task.11.action.inspect",
+      "enteredAtMs": 30,
+      "readyAtMs": 33,
+      "exitAtMs": 33,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.12.action",
+      "invocationId": "invocation.task.12.action.inspect",
+      "enteredAtMs": 33,
+      "readyAtMs": 36,
+      "exitAtMs": 36,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.13.action",
+      "invocationId": "invocation.task.13.action.inspect",
+      "enteredAtMs": 36,
+      "readyAtMs": 39,
+      "exitAtMs": 39,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.14.action",
+      "invocationId": "invocation.task.14.action.inspect",
+      "enteredAtMs": 39,
+      "readyAtMs": 42,
+      "exitAtMs": 42,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.15.action",
+      "invocationId": "invocation.task.15.action.inspect",
+      "enteredAtMs": 42,
+      "readyAtMs": 45,
+      "exitAtMs": 45,
+      "minimumMs": 2,
+      "maximumMs": 5
+    },
+    {
+      "taskId": "behavior.task.16.action",
+      "invocationId": "invocation.task.16.action.inspect",
+      "enteredAtMs": 45,
+      "readyAtMs": 48,
+      "exitAtMs": 48,
+      "minimumMs": 0,
+      "maximumMs": null
+    }
+  ],
+  "stopAtMs": 48,
+  "horizonMs": 50,
+  "runId": "article-v03",
+  "observation": "ADVANCE_THEN_STEP_EACH_INTEGER_MS",
+  "missionClock": "UVMDL-MISSION-LOGICAL-MONOTONIC-MS-V01@0.1.0"
+}

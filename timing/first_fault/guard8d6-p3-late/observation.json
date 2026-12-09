@@ -1,0 +1,14 @@
+{
+  "dataset": "position-20261122-r01",
+  "id": "guard8d6-p3-late",
+  "group": "79f427a6e8de64062325",
+  "repetition": 0,
+  "artifactSha256": "dd040f9062d5df1a8ef3430d8694d89e26fe1e81b7db37960884dce995a4e4fc",
+  "commandsSha256": "2e530a74c80ff2dc5ac408224d754f0e1be89aa154efb92817a35f6a10147465",
+  "actualVerifierTimestampMs": 15,
+  "actualNativeFaultTimestampMs": 15,
+  "conformant": true,
+  "rawResultsRetained": true,
+  "actualBrowserVersion": "157.0.8103.79",
+  "additionalPublicationAttempts": 0
+}

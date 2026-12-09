@@ -1,0 +1,13 @@
+{
+  "case": "project16",
+  "missionId": "mission.landcover.n16",
+  "executableIrDigest": "5E393388C7667CB16E8BA52C51678E6B783351DD9EE7A0AFBEF5DE324583614F",
+  "canonicalSourceDigest": "B1CE3ED62377198D9190E7412A201D117DFB121ED81BBA955FB69B2813164DA5",
+  "canonicalSha256": "c07881e27d3762e6ecf1e6780274f080132e172e6147ffa646402004e4196017",
+  "executableSha256": "d243f6286ff8d54190667b54234b22245541e8af73b8286d68ab6ec5e35ca945",
+  "configurationSha256": "0d5e4d6e80a70b6be7ed90c7eb6dc6bf6b5a7f284b59409d80c09fbaea64ac85",
+  "modelSha256": "167cdd2e055d4b257ffa58de83bb67d6c8f51c5f11e2e1e4315d1c7c8d54ec0f",
+  "rasterSha256": "a16f08f735c25c86ff973854c973b9a7bc0cd6d809cebc431db451b4f3335485",
+  "requirementsSha256": "75c14cbb7f61d7eb8ed6b93aa2546fb69b2f5aa961a4638b1e243c28fcc0c3ff",
+  "scheduleSha256": "353b32a7cd0b0f0ea36cbab249842778e539eb61f5bf4429781ee4662adac594"
+}

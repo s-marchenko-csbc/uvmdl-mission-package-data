@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "article-unified-candidate-v0.3",
+  "profile": "ARTICLE-UNIFIED-SCRIPT-ACQUISITION-V03",
+  "sourceClosureSha256": "bc6463005ec642272e1bb51e885764b4ecac4c63ec0b45af0094391b446b5273",
+  "files": [
+    {
+      "path": "artifact.json",
+      "sha256": "c964e9bafa962b323427f9b194b277537412108e694abac62ebc1316d5e1c361",
+      "bytes": 39798,
+      "role": "artifact"
+    },
+    {
+      "path": "authoring.json",
+      "sha256": "67be0b9cd0d9c534fe49a8ec64b09b5047292e3e182e2f40ccc67fbccfdfcd26",
+      "bytes": 37863,
+      "role": "authoring"
+    },
+    {
+      "path": "canonical.json",
+      "sha256": "db2bbe386aa078186305a69207a1d27865cd572d05e5bcf55b6b7706deb5a161",
+      "bytes": 57304,
+      "role": "canonical"
+    },
+    {
+      "path": "commands.json",
+      "sha256": "8b301b909ddd7f8fa8aab17f3624af6540a8fbb4a20e18bb4c689697c61f0847",
+      "bytes": 6825,
+      "role": "commands"
+    },
+    {
+      "path": "configuration.json",
+      "sha256": "3acec5ca85380ba165a9e0fe86b77ad8a61d1b686f76c618d4aaccd8bf368920",
+      "bytes": 1248,
+      "role": "configuration"
+    },
+    {
+      "path": "evidence/browser.json",
+      "sha256": "0ccb177801d56d784628402bbc0868d99b692c49b39bac3f5f79012c03b00fe5",
+      "bytes": 44120,
+      "role": "browser"
+    },
+    {
+      "path": "evidence/native.json",
+      "sha256": "66d1ad428bec02de4b0c2b5dbee0406f30953e4190f8867028008f8ffc9ada2c",
+      "bytes": 41079,
+      "role": "native"
+    },
+    {
+      "path": "evidence/rocq.json",
+      "sha256": "8f418d316dbd4c3f3ac319a68281c0e700d698f94967da266f39106e2909e275",
+      "bytes": 418,
+      "role": "rocq"
+    },
+    {
+      "path": "evidence/uppaal.json",
+      "sha256": "39f96545bc201302a6bfb316575c59e853f5bb122329e79218f2c25d532ff93c",
+      "bytes": 7929,
+      "role": "uppaal"
+    },
+    {
+      "path": "evidence/wasm.json",
+      "sha256": "66d1ad428bec02de4b0c2b5dbee0406f30953e4190f8867028008f8ffc9ada2c",
+      "bytes": 41079,
+      "role": "wasm"
+    },
+    {
+      "path": "formal/model.xml",
+      "sha256": "a110fb52c9061f35feaea1a35aa785a2e792d357ab82f3e060875a6288c40b40",
+      "bytes": 1732
+    },
+    {
+      "path": "formal/queries.q",
+      "sha256": "b7f4bcd124598aa692c59adede155213a0eccda73bad903f01f78494cfbdb982",
+      "bytes": 136
+    },
+    {
+      "path": "proof/checker.json",
+      "sha256": "37f8896254c932a9b2ead93b5736bb23011bb9d75339a708a4de1df6d5dad6c3",
+      "bytes": 499
+    },
+    {
+      "path": "proof/compile.json",
+      "sha256": "d5461e23464c0c08051ba5292e8c943d3d7443882118538dd473180cf6d0c24d",
+      "bytes": 101
+    },
+    {
+      "path": "proof/Experiment_38.v",
+      "sha256": "b74ea67bcc244f7369f0f0a78ff19bdcfca2a89e7841e876fd767f0bd0297c1d",
+      "bytes": 1145
+    },
+    {
+      "path": "proof/MissionFacts.v",
+      "sha256": "8279f13efa57d82a91a667293b052449ee7c4abe70ac1a1fffdc14101bbfde22",
+      "bytes": 2426
+    },
+    {
+      "path": "proof/MissionObligations.v",
+      "sha256": "fefd7b6d9b708800e79f8d5f92ece4393c769432f0390a173a8f514bcefaf4f8",
+      "bytes": 926
+    },
+    {
+      "path": "requirements.json",
+      "sha256": "91f11512cd43a4d5146835beff04d90b004fc6016b22d1fe0e44e65715a5e3ef",
+      "bytes": 991,
+      "role": "requirements"
+    },
+    {
+      "path": "runtime/core.wasm",
+      "sha256": "5c618a1797d71f6042e6778d3191a298b4d22c93e6063b5c0c9d518963eedca1",
+      "bytes": 1065609,
+      "role": "wasmBinary"
+    },
+    {
+      "path": "runtime/native.exe",
+      "sha256": "912e107d46156ca400b879ace79d57ac64a1b166ed991355a1383a7ba1fb73ae",
+      "bytes": 685056,
+      "role": "nativeBinary"
+    },
+    {
+      "path": "source.json",
+      "sha256": "c408cefc82e24b9178621216f9510e31d2c4642fe21a2e69eb0d0ea7f7ff1e6a",
+      "bytes": 7082,
+      "role": "source"
+    },
+    {
+      "path": "subject.json",
+      "sha256": "37b54b45a4b00278758a42e804f2af95ca7bedbd6076ecc50a423e28bd45426b",
+      "bytes": 946,
+      "role": "subject"
+    }
+  ]
+}
